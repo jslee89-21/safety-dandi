@@ -729,6 +729,56 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 }
 .check-start-card:hover { background: rgba(6,214,160,.16); }
 .chk-split-card { margin-bottom: 14px; }
+/* 산업안전보건관리비 질의회시 */
+.gw-entry { width: 100%; display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 14px 14px; min-height: 64px; border-radius: 14px; border: 1.5px solid var(--c-border); background: var(--c-card); color: var(--c-text); font-family: inherit; text-align: left; cursor: pointer; }
+.gw-entry-ic { font-size: 28px; flex-shrink: 0; }
+.gw-entry-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.gw-entry-tx b { font-size: 16px; font-weight: 800; }
+.gw-entry-tx small { font-size: 13px; color: var(--c-muted); }
+.gw-entry-go { font-size: 22px; color: var(--c-muted); flex-shrink: 0; }
+#scHome .scroll-body { padding-bottom: 110px; }
+.gw-searchbox { position: relative; margin-bottom: 10px; }
+.gw-searchbox input { width: 100%; box-sizing: border-box; min-height: 52px; padding: 12px 44px 12px 14px; border-radius: 12px; border: 2px solid var(--c-border); background: var(--c-bg); color: var(--c-text); font-size: 16px; font-family: inherit; outline: none; -webkit-appearance: none; appearance: none; }
+.gw-searchbox input:focus { border-color: var(--c-orange); }
+.gw-x { position: absolute; right: 4px; top: 4px; width: 44px; height: 44px; border: none; background: none; color: var(--c-muted); font-size: 18px; cursor: pointer; }
+.gw-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.gw-chip { min-height: 38px; padding: 6px 12px; border-radius: 19px; border: 1.5px solid var(--c-border); background: none; color: var(--c-text); font-size: 13.5px; font-weight: 700; font-family: inherit; cursor: pointer; }
+.gw-chip.on { background: var(--c-orange); border-color: var(--c-orange); color: #0f1117; }
+.gw-chip.yes:not(.on) { border-color: rgba(6,214,160,.7); color: var(--c-green); }
+.gw-chip.no:not(.on) { border-color: rgba(239,69,101,.7); color: var(--c-red); }
+.gw-pdf { display: flex; align-items: center; min-height: 44px; margin: 0 0 10px; padding: 8px 12px; border-radius: 10px; border: 1.5px solid var(--c-border); color: var(--c-orange); font-size: 14px; font-weight: 700; text-decoration: none; }
+.gw-pg { color: var(--c-text); font-weight: 800; }
+.gw-ref { border-left: 4px solid var(--c-orange); }
+.gw-ref-row { margin: 8px 0; padding: 10px; border: 1px solid var(--c-border); border-radius: 8px; font-size: 14px; line-height: 1.65; overflow-wrap: anywhere; }
+.gw-ref-row div { margin-top: 6px; color: var(--c-muted); }
+.dur-text { font-size: 12.5px; color: var(--c-muted); margin: -4px 0 12px; line-height: 1.5; }
+.dur-text.ok { color: var(--c-green); font-weight: 700; }
+.dur-text.bad { color: var(--c-red); font-weight: 700; }
+.gw-count { font-size: 13px; color: var(--c-muted); margin: 4px 0 8px; }
+.gw-grp { font-size: 13px; font-weight: 800; color: var(--c-muted); margin: 16px 0 6px; padding-top: 4px; border-top: 1px solid var(--c-border); }
+.gw-grp.yes { color: var(--c-green); } .gw-grp.no { color: var(--c-red); }
+.gw-item { border: 1px solid var(--c-border); border-radius: 12px; margin-bottom: 8px; background: var(--c-card); overflow: hidden; }
+.gw-item.yes { border-left: 4px solid var(--c-green); } .gw-item.no { border-left: 4px solid var(--c-red); }
+.gw-head { width: 100%; display: flex; flex-direction: column; gap: 3px; text-align: left; padding: 12px 36px 12px 14px; background: none; border: none; color: var(--c-text); font-family: inherit; cursor: pointer; position: relative; min-height: 56px; }
+.gw-meta { font-size: 12px; color: var(--c-muted); }
+.gw-title { font-size: 15.5px; font-weight: 800; line-height: 1.45; overflow-wrap: anywhere; }
+.gw-snip { font-size: 13px; color: var(--c-muted); line-height: 1.5; overflow-wrap: anywhere; }
+.gw-arr { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 22px; color: var(--c-muted); transition: transform .15s; }
+.gw-item.open .gw-arr { transform: translateY(-50%) rotate(90deg); }
+.gw-body { display: none; padding: 0 14px 14px; }
+.gw-item.open .gw-body { display: block; }
+.gw-lbl { font-size: 12px; font-weight: 800; color: var(--c-orange); margin: 10px 0 4px; }
+.gw-a .gw-lbl { color: var(--c-green); }
+.gw-p { font-size: 14.5px; line-height: 1.7; margin-bottom: 6px; overflow-wrap: anywhere; word-break: keep-all; }
+.gw-p1, .gw-p2 { display: flex; gap: 6px; }
+.gw-p2 { padding-left: 16px; }
+.gw-bul { flex-shrink: 0; color: var(--c-muted); }
+.gw-p span:last-child { min-width: 0; }
+.gw-p3 { color: var(--c-muted); font-size: 13.5px; }
+.gw-cite { margin-top: 8px; font-size: 12.5px; color: var(--c-muted); text-align: right; overflow-wrap: anywhere; }
+.gw-item mark, .gw-snip mark { background: rgba(255,209,102,.35); color: inherit; border-radius: 3px; padding: 0 1px; }
+.gw-note { margin-top: 18px; padding: 12px 14px; border-radius: 12px; border: 1px dashed var(--c-border); font-size: 12.5px; line-height: 1.7; color: var(--c-muted); }
+
 /* 최초 위험성평가 일괄 작성 */
 .ibk-step { font-size: 15px; font-weight: 800; margin-bottom: 10px; }
 .ibk-bundles { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 10px; }
@@ -776,6 +826,8 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .wx-title { font-size: 17px; font-weight: 800; line-height: 1.35; overflow-wrap: anywhere; }
 .wx-card.hot .wx-title { color: var(--c-red); }
 .wx-desc { font-size: 13.5px; color: var(--c-muted); line-height: 1.5; margin-top: 2px; overflow-wrap: anywhere; }
+.wx-card.wx-plain { padding: 10px 14px; }
+.wx-mini .wx-icon { font-size: 24px; }
 .wx-desc.wx-nums { color: var(--c-text); font-size: 15px; }
 .wx-desc.wx-nums b { color: var(--c-text); font-weight: 800; }
 .chk-wx-line b { font-weight: 800; }
@@ -1350,6 +1402,11 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
         <p>등록된 현장이 없습니다.<br>아래 <b>현장추가</b> 버튼을 눌러 현장을 추가하세요.</p>
       </div>
     </div>
+    <button type="button" class="gw-entry" onclick="openGwanri()">
+      <span class="gw-entry-ic">📑</span>
+      <span class="gw-entry-tx"><b>산업안전보건관리비</b><small>관련 질의회시 검색 (99건)</small></span>
+      <span class="gw-entry-go">›</span>
+    </button>
   </div>
   <button class="fab" onclick="openModal('modalNewSite')"><span style="font-size:26px;line-height:1;">+</span> 현장추가</button>
 </div>
@@ -1657,6 +1714,19 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
           </select>
         </div>
       </div>
+      <div id="mtgTimeField" style="display:none;">
+        <div class="field-row">
+          <div class="field">
+            <label>시작 시각 *</label>
+            <input type="time" id="rInpStart" oninput="timePairStart('rInpStart','rInpEnd','mtgDurText')">
+          </div>
+          <div class="field">
+            <label>종료 시각 *</label>
+            <input type="time" id="rInpEnd" oninput="timePairEnd('rInpStart','rInpEnd','mtgDurText')">
+          </div>
+        </div>
+        <div class="dur-text" id="mtgDurText">💡 시작 시각을 넣으면 종료 시각도 같은 시각으로 채워집니다. 종료 시각만 고쳐 주세요.</div>
+      </div>
     </div>
 
     <div id="riskHazardSection">
@@ -1666,7 +1736,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
           <div style="display:flex;align-items:flex-start;gap:10px;">
             <span style="font-size:22px;">📋</span>
             <div style="flex:1;min-width:0;">
-              <div id="presetBannerTitle" style="font-size:13px;font-weight:700;margin-bottom:2px;">KOSHA 기준 위험요인 자동 입력</div>
+              <div id="presetBannerTitle" style="font-size:13px;font-weight:700;margin-bottom:2px;">위험요인 예시 자동 입력</div>
               <div id="presetBannerDesc" style="font-size:11px;color:var(--c-muted);line-height:1.5;"></div>
             </div>
           </div>
@@ -1894,10 +1964,6 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
       </div>
       <div class="field-row">
         <div class="field">
-          <label>교육 시간 (분) *</label>
-          <input type="number" id="inpDuration" placeholder="예: 30" min="5">
-        </div>
-        <div class="field">
           <label>교육 형태 *</label>
           <select id="inpEduType">
             <option>집합교육 (대면)</option>
@@ -1908,6 +1974,17 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
           </select>
         </div>
       </div>
+      <div class="field-row">
+        <div class="field">
+          <label>시작 시각 *</label>
+          <input type="time" id="inpEduStart" oninput="timePairStart('inpEduStart','inpEduEnd','eduDurText')">
+        </div>
+        <div class="field">
+          <label>종료 시각 *</label>
+          <input type="time" id="inpEduEnd" oninput="timePairEnd('inpEduStart','inpEduEnd','eduDurText')">
+        </div>
+      </div>
+      <div class="dur-text" id="eduDurText">💡 시작 시각을 넣으면 종료 시각도 같은 시각으로 채워집니다. 종료 시각만 고쳐 주세요.</div>
       <div class="field">
         <label>강사 / 교육 담당자</label>
         <input type="text" id="inpInstructor" placeholder="예: 안전관리자 홍길동 (또는 현장소장)">
@@ -2083,7 +2160,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
       대구지방고용노동청 건설산재예방감독과 제작·배포<br>
       중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261102_18 · jslee89</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261115_01 · jslee89</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
     </div>
@@ -3392,7 +3469,7 @@ function goNewEdu() {
   document.getElementById('newEduLawBox').innerHTML =
     wt.law.map((l,i) => `<span style="color:var(--c-orange);font-weight:700;font-size:11px;">${i+1}.</span> ${l}`).join('<br>');
   document.getElementById('inpEduDate').value = todayStrDash();
-  document.getElementById('inpDuration').value = '';
+  timePairSet('inpEduStart','inpEduEnd','eduDurText','','');
   document.getElementById('inpInstructor').value = '';
   document.getElementById('inpExtra').value = '';
   document.getElementById('attendeeInputName').value = '';
@@ -3421,7 +3498,8 @@ function goEditEducation() {
   document.getElementById('newEduLawBox').innerHTML =
     wt.law.map((l,i) => `<span style="color:var(--c-orange);font-weight:700;font-size:11px;">${i+1}.</span> ${l}`).join('<br>');
   document.getElementById('inpEduDate').value    = dotToDash(r.reportDate) || todayStrDash();
-  document.getElementById('inpDuration').value   = r.duration || '';
+  timePairSet('inpEduStart','inpEduEnd','eduDurText',r.startTime,r.endTime);
+  if (!r.startTime && r.duration) { const o=document.getElementById('eduDurText'); o.className='dur-text'; o.textContent='ℹ️ 이전 기록은 교육 시간 '+r.duration+'분으로 저장돼 있습니다. 시각을 넣지 않으면 그대로 유지됩니다.'; }
   document.getElementById('inpEduType').value    = r.eduType || '집합교육 (대면)';
   document.getElementById('inpInstructor').value = r.instructor || '';
   document.getElementById('inpExtra').value      = r.extra || '';
@@ -3720,13 +3798,24 @@ function savePhotoDateEdit() {
 
 /* save */
 function saveEducation() {
-  const duration   = document.getElementById('inpDuration').value.trim();
+  const startTime  = document.getElementById('inpEduStart').value;
+  const endTime    = document.getElementById('inpEduEnd').value;
   const eduType    = document.getElementById('inpEduType').value;
   const instructor = document.getElementById('inpInstructor').value.trim();
   const extra      = document.getElementById('inpExtra').value.trim();
   const eduDateVal = document.getElementById('inpEduDate').value;
 
-  if (!duration) { toast('❌ 교육 시간을 입력하세요'); return; }
+  let duration = '';
+  if (startTime || endTime || !_editingReportId) {
+    if (!startTime || !endTime) { toast('❌ 시작·종료 시각을 입력하세요'); return; }
+    const dm = timeDiff(startTime, endTime);
+    if (dm <= 0) { toast('❌ 종료 시각이 시작 시각보다 늦어야 합니다'); return; }
+    duration = String(dm);
+  } else {
+    const old = DB.reports.find(x => x.id === _editingReportId);
+    duration = old && old.duration ? String(old.duration) : '';
+    if (!duration) { toast('❌ 시작·종료 시각을 입력하세요'); return; }
+  }
   if (!eduDateVal) { toast('❌ 교육일자를 입력하세요'); return; }
 
   // ⚠️ 이전에는 사진 촬영일(EXIF/파일일시)을 보고서 날짜로 자동 사용했으나,
@@ -3742,7 +3831,7 @@ function saveEducation() {
     reportDate,
     photos: newEduPhotos,
     attendees: [...newEduAttendees],
-    duration, eduType, instructor, extra,
+    duration, startTime, endTime, eduType, instructor, extra,
     updatedAt: nowIso,
     savedAt: nowIso  // 하위호환용
   };
@@ -3823,7 +3912,7 @@ function buildReportDoc(r) {
           <td class="lbl">안전관리자</td><td>${site.hasSafetyManager===false?'안전관리자 없음':escapeHtml(site.safetyLabel||site.safety)||'—'}</td></tr>
       <tr><td class="lbl">교육 공종</td><td><strong>${wt.icon} ${wt.name}</strong></td>
           <td class="lbl">교육 형태</td><td>${escapeHtml(r.eduType) || '—'}</td></tr>
-      <tr><td class="lbl">교육 시간</td><td>${r.duration}분</td>
+      <tr><td class="lbl">교육 시간</td><td>${r.startTime && r.endTime ? timeRangeText(r.startTime, r.endTime) : r.duration + '분'}</td>
           <td class="lbl">강사/담당자</td><td>${escapeHtml(r.instructor) || '—'}</td></tr>
       <tr><td class="lbl">참석 인원</td><td colspan="3"><strong>${(r.attendees||[]).length}명</strong></td></tr>
     </table>
@@ -4311,7 +4400,7 @@ function setPresetBanner(rtype) {
   const bulk = document.getElementById('presetBulkBtn'), open = document.getElementById('presetOpenBtn'), tt = document.getElementById('presetBannerTitle');
   if (bulk) bulk.style.display = ini ? '' : 'none';
   if (open) { open.textContent = ini ? '공종·위험요인 직접 고르기' : '📋 자동 입력'; open.className = ini ? 'btn btn-outline btn-sm' : 'btn btn-primary btn-sm'; }
-  if (tt) tt.textContent = ini ? '착공 전 전체 공종을 한 번에 평가' : 'KOSHA 기준 위험요인 자동 입력';
+  if (tt) tt.textContent = ini ? '착공 전 전체 공종을 한 번에 평가' : '위험요인 예시 자동 입력';
   if (d) d.textContent = rtype === 'periodic'
     ? '새로 시작하거나 바뀐 작업에 해당하는 공종만 골라, 필요한 위험요인만 불러오세요.'
     : '건축(아파트·주택·근생) 또는 토목(도로·하천·댐)을 고르면 위험요인과 예정 감소대책이 한 번에 작성됩니다. 해당 없는 공종만 빼면 됩니다.';
@@ -4401,6 +4490,7 @@ function goNewRisk() {
   riskPlanMode = (curRiskType === 'initial'); hazardGroupOpen = {};
   _editingRiskId = null;
   selectedSharedRiskIds = [];
+  timePairSet('rInpStart','rInpEnd','mtgDurText','','');
   // linkedSourceId는 여기서 초기화하지 않음 — 호출자(selectLinkedRisk, goActionFromReport 등)가
   // 미리 설정해둔 연계 정보를 유지해야 하므로, 초기화는 각 호출부에서 책임짐
   actionEvidenceItems = [];
@@ -4474,6 +4564,8 @@ function applyActionKindFields(isAction) {
   const dateInput  = document.getElementById('rInpDate');
   const sharedSection = document.getElementById('sharedRiskSection');
   const actionTypeField = document.getElementById('actionTypeField');
+  const mtgTime = document.getElementById('mtgTimeField');
+  if (mtgTime) mtgTime.style.display = (isAction && (curActionKind === 'meeting' || curActionKind === 'share')) ? '' : 'none';
 
   if (isAction && (curActionKind === 'meeting' || curActionKind === 'share')) {
     // 회의·공유 — 작업공정명/장소는 선택사항으로, 평가실시자는 진행자/공유자로
@@ -4783,7 +4875,7 @@ function renderHazardSuggestions(i, value) {
   if (!matchedCats.length) { box.style.display = 'none'; box.innerHTML = ''; return; }
 
   const existingChecks = new Set(hazardRows[i].checks || []);
-  let html = `<div class="hz-suggest-title">💡 관련 KOSHA 이행 항목 추천</div>`;
+  let html = `<div class="hz-suggest-title">💡 관련 이행 항목 예시</div>`;
   matchedCats.slice(0, 3).forEach(cat => {
     // 해당 카테고리의 모든 위험요인에서 체크항목 수집 (중복 제거), 최대 6개
     const allChecks = [];
@@ -4876,6 +4968,11 @@ function saveRisk() {
   if (!isRemediation && !document.getElementById('rInpDate').value) {
     toast('❌ 날짜를 입력하세요'); return;
   }
+  if (isMeetingOrShare) {
+    const st = document.getElementById('rInpStart').value, en = document.getElementById('rInpEnd').value;
+    if (!st || !en) { toast('❌ 시작·종료 시각을 입력하세요'); return; }
+    if (timeDiff(st, en) <= 0) { toast('❌ 종료 시각이 시작 시각보다 늦어야 합니다'); return; }
+  }
 
   // 조치결과(action)인데 위험요인이 있고 시정 후 사진이 하나도 없으면 확인 요청
   if (curRiskType === 'action' && actionEvidenceItems.length > 0) {
@@ -4892,6 +4989,7 @@ function saveRiskConfirmed() {
   let workName = document.getElementById('rInpWork').value.trim();
   if (curRiskType === 'initial' && riskPlanMode && !workName) workName = planWorkName();   // 일괄 작성은 "건축공사 전 공종" 등이 이미 채워짐, 직접 고르기는 공종 이름으로 대신
   const actionTypeVal = curRiskType === 'action' ? document.getElementById('rInpActionType').value : null;
+  const isMtgShareNow = curRiskType === 'action' && (curActionKind === 'meeting' || curActionKind === 'share');
   // 회의·공유에서 주제를 비워두면 유형명을 기본 표시명으로 사용
   if (!workName && curRiskType === 'action' && (curActionKind === 'meeting' || curActionKind === 'share')) {
     workName = actionTypeVal || (curActionKind === 'meeting' ? '안전회의' : '근로자공유(TBM)');
@@ -4919,6 +5017,8 @@ function saveRiskConfirmed() {
     evaluator:   document.getElementById('rInpEvaluator').value.trim(),
     supervisor:  document.getElementById('rInpSupervisor').value.trim(),
     actionType:  curRiskType==='action' ? document.getElementById('rInpActionType').value : null,
+    startTime:   isMtgShareNow ? document.getElementById('rInpStart').value : '',
+    endTime:     isMtgShareNow ? document.getElementById('rInpEnd').value : '',
     plan:        curRiskType==='initial' ? !!riskPlanMode : false,
     hazards:     curRiskType!=='action' ? hazardRows.map(h=>({...h, checkedItems:[...(h.checkedItems||[])]})) : [],
     actionEvidence: curRiskType==='action' ? serializeActionEvidence() : [],
@@ -5180,6 +5280,7 @@ function buildRiskReportDoc(r) {
               <td class="lbl">장소</td><td>${escapeHtml(r.location)||'—'}</td></tr>
           <tr><td class="lbl">진행자/공유자</td><td>${escapeHtml(r.evaluator)||'—'}</td>
               <td class="lbl">구분</td><td>${escapeHtml(r.actionType)||'—'}</td></tr>
+          <tr><td class="lbl">시간</td><td colspan="3">${r.startTime && r.endTime ? timeRangeText(r.startTime, r.endTime) : '—'}</td></tr>
           <tr><td class="lbl">참석 인원</td><td colspan="3">${(r.attendees||[]).length}명</td></tr>`;
         }
         return `
@@ -5752,6 +5853,7 @@ function goEditRisk() {
   if (r.rtype === 'action' && r.actionType) {
     document.getElementById('rInpActionType').value = r.actionType;
   }
+  timePairSet('rInpStart','rInpEnd','mtgDurText',r.startTime,r.endTime);
   const isAction = r.rtype === 'action';
   _editingRiskId = curRiskId;  // applyActionKindFields(→renderSharedRiskSelector)보다 먼저 설정해야
                                 // 수정 중인 기록 자신이 선택 목록에 나타나지 않음
@@ -6093,7 +6195,7 @@ function selectWorkTypeForNew(workId) {
 
 /* ══════════════════════════════════════════════════════
    KOSHA 건설업 위험성평가 기준 공종별 기본 위험요인 DB
-   출처: 산업안전보건공단 위험성평가 지침 (KOSHA GUIDE G-30-2023)
+   출처: KOSHA 위험성평가 자료를 참고해 정리한 예시(원문 대조 전). 평가 방식(3×3)만 KOSHA GUIDE G-30-2023 기준
          건설업 위험성평가 실시 가이드 / 건설업 안전보건관리체계 구축 자료
    빈도(F): 1거의없음 2가끔 3자주 4매우자주
    강도(S): 1경미 2보통 3중대 4치명적
@@ -6104,9 +6206,9 @@ const KOSHA_HAZARDS = [
     keywords:['비계','틀비계','강관비계','이동식비계','PT비계','달비계','작업발판','안전난간','개구부','고소작업','추락','안전대','발판'],
     hazards:[
       { desc:'비계 발판 단부 미설치 또는 불량으로 인한 근로자 추락', f:3, s:4,
-        checks:['작업발판 단부 안전난간(상부·중간·발끝막이) 설치','작업발판 폭 40cm 이상 확보','발판 틈새 3cm 이하 유지','낙하물 방지망 설치'] },
+        checks:['작업발판 단부 안전난간(상부·중간·발끝막이) 설치','작업발판 폭 40cm 이상 확보(규칙 제56조)','발판 틈새 3cm 이하 유지(규칙 제56조)','낙하물 방지망 설치'] },
       { desc:'비계 최상부 작업 중 안전난간 미설치로 인한 추락', f:3, s:4,
-        checks:['최상부 안전난간(높이 90cm 이상) 설치','작업 전 안전난간 점검','안전대 부착설비(로프·고리) 설치','2인 1조 작업 실시'] },
+        checks:['최상부 안전난간(상부 난간대 높이 90cm 이상) 설치(규칙 제13조)','작업 전 안전난간 점검','안전대 부착설비(로프·고리) 설치','2인 1조 작업 실시'] },
       { desc:'안전대 미착용 또는 안전대 부착설비 불량으로 인한 추락', f:3, s:4,
         checks:['안전대 착용 의무화 및 착용 여부 점검','안전대 부착설비 충분한 강도 확보','안전대 지급 및 관리대장 비치','TBM 시 착용 확인'] },
       { desc:'비계 조립·해체 중 자재 낙하로 인한 하부 근로자 피재', f:3, s:3,
@@ -6118,9 +6220,9 @@ const KOSHA_HAZARDS = [
       { desc:'이동식 비계 바퀴 잠금 해제 상태에서 이동·전도', f:2, s:3,
         checks:['작업 전 바퀴(caster) 잠금 확인','수평·수직도 확인','과부하 금지 표지 부착','이동 시 근로자 탑승 금지'] },
       { desc:'강풍·폭우 시 비계 위 작업 중 추락 또는 비계 전도', f:2, s:4,
-        checks:['풍속 10m/s 이상 시 작업 중지','기상 예보 사전 확인','강풍 대비 비계 결박 보강','악천후 대피 절차 수립'] },
+        checks:['강풍 등 악천후 시 작업 중지(안전보건규칙 규칙 제37조·풍속 기준은 작업계획서에 정함)','기상 예보 사전 확인','강풍 대비 비계 결박 보강','악천후 대피 절차 수립'] },
       { desc:'비계 위 자재 과적으로 인한 발판 파손·추락', f:2, s:3,
-        checks:['발판 적재하중(250kg/m²) 초과 금지','자재 분산 적재','발판 파손 여부 점검','작업 하중 계산서 비치'] },
+        checks:['작업발판 최대적재하중을 정하고 초과 적재 금지(규칙 제55조)','자재 분산 적재','발판 파손 여부 점검','작업 하중 계산서 비치'] },
       { desc:'개구부 덮개 미설치·불량으로 인한 추락', f:3, s:4,
         checks:['개구부 덮개(하중 2배 이상) 설치','덮개 고정 및 이탈 방지','개구부 위험 표지 부착','야간 조명 설치'] },
     ]
@@ -6160,7 +6262,7 @@ const KOSHA_HAZARDS = [
       { desc:'굴착 진행 중 흙막이 변위·인접 구조물 침하 징후 방치로 인한 붕괴', f:2, s:4,
         checks:['굴착 단계별 계측(경사계·지하수위계·균열계) 실시','관리기준치 초과 시 작업 중지 및 보강','인접 건물·도로 사전 조사 및 상시 점검','굴착 깊이별 지보공(버팀대·앵커) 설치 후 다음 단계 굴착'] },
       { desc:'굴착 구간 사다리·가설계단 불량으로 인한 승강 중 추락', f:3, s:3,
-        checks:['굴착 깊이 1.5m 이상 시 안전한 승강로(가설계단·사다리) 설치','사다리 상단 60cm 이상 돌출·고정','승강로 주변 정리정돈','우천 후 미끄럼 방지 조치'] },
+        checks:['굴착 구간에 안전한 승강로(가설계단·사다리) 설치(높이·깊이 2m 초과 장소는 승강설비, 규칙 제46조)','사다리 상단 60cm 이상 돌출·고정(규칙 제24조)','승강로 주변 정리정돈','우천 후 미끄럼 방지 조치'] },
     ]
   },
   {
@@ -6222,7 +6324,7 @@ const KOSHA_HAZARDS = [
       { desc:'활선 상태에서 전기 기계·기구 점검·정비 중 감전', f:2, s:4,
         checks:['반드시 전원 차단 후 작업(LOTO)', '검전기로 무전압 확인', '절연장갑 착용', '작업 중 임의 복전 금지 표지 부착'] },
       { desc:'임시 분전함 방호 불량·누전으로 인한 감전', f:3, s:4,
-        checks:['임시 분전함 잠금장치 설치', '누전차단기(30mA, 0.03초) 설치', '우천 시 분전함 방수 덮개 설치', '주기적 절연저항 측정'] },
+        checks:['임시 분전함 잠금장치 설치', '누전차단기(30mA 이하, 0.03초 이내) 설치(규칙 제304조)', '우천 시 분전함 방수 덮개 설치', '주기적 절연저항 측정'] },
       { desc:'전선 피복 손상 상태로 사용 중 감전', f:3, s:4,
         checks:['전선 피복 손상 여부 매일 점검', '손상 전선 즉시 절연테이프 처리 또는 교체', '전선 지상 방치 금지(공중 포설)', '작업 전 전기 안전 점검표 작성'] },
       { desc:'습윤 장소(비·물 등) 전기기구 사용 중 감전', f:3, s:4,
@@ -6248,7 +6350,7 @@ const KOSHA_HAZARDS = [
       { desc:'굴삭기 작업 반경 내 근로자 충돌·협착', f:3, s:4,
         checks:['작업 반경 내 출입금지 구역 설정 및 표지', '신호수 배치 및 신호 방법 교육', '후방 카메라·경보장치 설치·작동 확인', '야간 작업 시 유도등 및 신호봉 사용'] },
       { desc:'크레인 인양 중 달기구 파단으로 인한 중량물 낙하', f:2, s:4,
-        checks:['달기구(슬링·샤클·훅) 사용 전 점검', '정격하중 표시 및 준수', '슬링 각도 60° 이내 유지', '화물 하부 근로자 통제'] },
+        checks:['달기구(슬링·샤클·훅) 사용 전 점검', '정격하중 표시 및 준수', '슬링 각도 제한 준수(제조사·작업계획서 기준)', '화물 하부 근로자 통제'] },
       { desc:'과부하 인양으로 인한 크레인 전도·붕괴', f:2, s:4,
         checks:['정격하중 초과 인양 금지', '인양 전 하중 계산 확인', '지반 지지력 확인(지반 보강)', '아웃트리거 완전 전개 확인'] },
       { desc:'지게차 포크 위 탑승 근로자 추락', f:2, s:4,
@@ -6256,13 +6358,13 @@ const KOSHA_HAZARDS = [
       { desc:'중장비 후진 시 유도자 미배치로 인한 근로자 충돌', f:3, s:4,
         checks:['후진 시 유도자 배치 의무화', '후방 경보장치 작동 확인', '후진 경로 근로자 통제', '야간 후광등 설치'] },
       { desc:'경사지 운행 중 중장비 전도로 인한 운전원 협착', f:2, s:4,
-        checks:['경사도 기준(굴삭기 30°, 로더 20°) 준수', '경사지 진입 전 지반 확인', '안전벨트 착용 의무화', '전도 시 탈출 방향 교육'] },
+        checks:['경사도 한계(제조사 사양·작업계획서) 준수', '경사지 진입 전 지반 확인', '안전벨트 착용 의무화', '전도 시 탈출 방향 교육'] },
       { desc:'장비 선회 중 지상 고정물·구조물 접촉으로 인한 도괴', f:2, s:3,
         checks:['선회 반경 내 장애물 사전 제거', '선회 구역 표시', '신호수 지시에 따른 작업', '작업 전 주변 현황 확인'] },
       { desc:'차량계 건설기계 브레이크 불량으로 인한 충돌', f:2, s:4,
         checks:['매일 작업 전 제동장치 점검', '정기 안전점검 실시(월 1회)', '경사지 주차 시 고임목 설치', '브레이크 이상 시 즉시 운행 중지'] },
       { desc:'작업 중 충전 전로 접촉으로 인한 감전', f:2, s:4,
-        checks:['충전 전로 이격 거리(154kV: 2m 이상) 확인', '감시인 배치', '충전부 방호 울타리 설치', '작업 계획서 전로 접근 제한 반영'] },
+        checks:['충전전로 접근한계거리 확인(규칙 제321조 표, 예: 154kV는 170cm)', '감시인 배치', '충전부 방호 울타리 설치', '작업 계획서 전로 접근 제한 반영'] },
       { desc:'엔진 점검·수리 중 끼임(팬벨트 등) 협착', f:2, s:3,
         checks:['엔진 정지 후 점검', '잠금 태그 부착', '팬벨트·풀리 등 가드 개방 시 경고 표지', '2인 1조 정비 작업'] },
     ]
@@ -6282,13 +6384,13 @@ const KOSHA_HAZARDS = [
       { desc:'중장비를 이용한 압쇄 작업 중 분진 비산으로 인한 호흡기 장해', f:4, s:2,
         checks:['살수차 이용 분진 억제', '방진마스크 착용', '인근 주민 비산먼지 민원 방지 가림막 설치', '풍속 강한 날 옥외 분쇄 금지'] },
       { desc:'해체 작업 중 고소 부위에서 안전대 미착용으로 인한 추락', f:3, s:4,
-        checks:['안전대 부착설비 설치', '안전대 착용 의무화', '2m 이상 고소 작업 발판 설치', '추락 방지망 설치'] },
+        checks:['안전대 부착설비 설치', '안전대 착용 의무화', '2m 이상 고소 작업 발판 설치(규칙 제56조)', '추락 방지망 설치'] },
       { desc:'소음·진동 과다 발생으로 인한 청력 손실·진동 장해', f:4, s:2,
-        checks:['귀마개(NRR 25dB 이상) 착용', '방진장갑 착용', '연속 작업 제한(1시간 작업 10분 휴식)', '소음 측정 및 기록'] },
+        checks:['소음 수준에 맞는 차음성능의 귀마개 착용', '방진장갑 착용', '연속 작업 제한(작업·휴식 시간 조정)', '소음 측정 및 기록'] },
       { desc:'해체 폐기물 처리 중 날카로운 철근에 의한 찔림', f:4, s:2,
         checks:['찔림방지 안전화 착용', '두꺼운 가죽장갑 착용', '철근 단부 정리 후 이동', '보행 동선과 작업 구역 분리'] },
       { desc:'강풍 시 해체 작업 중 구조물 예상치 못한 붕괴', f:2, s:4,
-        checks:['풍속 10m/s 이상 시 작업 중지', '기상 조건 사전 확인', '구조물 안정성 사전 검토', '임시 보강재 설치'] },
+        checks:['강풍 등 악천후 시 작업 중지(안전보건규칙 규칙 제37조·풍속 기준은 작업계획서에 정함)', '기상 조건 사전 확인', '구조물 안정성 사전 검토', '임시 보강재 설치'] },
       { desc:'야간·악천후 해체 작업 시 조명 불량으로 인한 재해', f:2, s:3,
         checks:['조도 75럭스 이상 확보', '반사조끼 착용 의무화', '야간 작업 최소화 원칙', '악천후 시 야외 해체 중지'] },
     ]
@@ -6306,13 +6408,13 @@ const KOSHA_HAZARDS = [
       { desc:'비계 최상부 조립 중 발판 미설치 상태 작업으로 추락', f:3, s:4,
         checks:['선행 발판 설치 후 상부 작업','임시 안전난간 설치','안전대 부착설비 확보','작업 순서 준수 교육'] },
       { desc:'악천후(강풍) 중 비계 조립·해체로 인한 전도·추락', f:2, s:4,
-        checks:['풍속 10m/s 이상 시 작업 중지','기상 예보 사전 확인','강풍 대비 임시 결속 보강','작업 중지 기준 게시'] },
+        checks:['강풍 등 악천후 시 작업 중지(안전보건규칙 규칙 제37조·풍속 기준은 작업계획서에 정함)','기상 예보 사전 확인','강풍 대비 임시 결속 보강','작업 중지 기준 게시'] },
       { desc:'과부하 자재 적재로 인한 비계 발판 파손·추락', f:2, s:3,
-        checks:['발판 적재하중(250kg/m²) 초과 금지','자재 분산 적재','적재 하중 표지 부착','작업 전 발판 상태 점검'] },
+        checks:['작업발판 최대적재하중을 정하고 초과 적재 금지(규칙 제55조)','자재 분산 적재','적재 하중 표지 부착','작업 전 발판 상태 점검'] },
       { desc:'비계 기둥 침하로 인한 비계 변형·붕괴', f:2, s:4,
         checks:['비계 기초 지반 다짐 및 받침판 설치','기둥 수직도 점검','침하 발생 시 즉시 보강','우기 전후 지반 점검'] },
       { desc:'비계 작업 발판 틈새로 공구 낙하로 인한 하부 피재', f:3, s:2,
-        checks:['발판 틈새 3cm 이하 유지','공구 낙하 방지 줄 사용','하부 통제구역 설정','바닥 그물망 설치'] },
+        checks:['발판 틈새 3cm 이하 유지(규칙 제56조)','공구 낙하 방지 줄 사용','하부 통제구역 설정','바닥 그물망 설치'] },
     ]
   },
   {
@@ -6362,11 +6464,11 @@ const KOSHA_HAZARDS = [
     keywords:['밀폐공간','맨홀','피트','탱크','산소결핍','질식','유해가스','황화수소','환기'],
     hazards:[
       { desc:'산소 결핍 밀폐공간 진입으로 인한 질식·사망', f:2, s:4,
-        checks:['진입 전 산소 농도 18% 이상 확인', '강제 환기 실시 후 진입', '작업 허가서 발급', '공기호흡기 비치 및 착용'] },
+        checks:['진입 전 산소 농도 18% 이상 확인(규칙 제618조 적정공기)', '강제 환기 실시 후 진입', '작업 허가서 발급', '공기호흡기 비치 및 착용'] },
       { desc:'황화수소(H₂S)·일산화탄소(CO) 등 유해가스 질식·중독', f:2, s:4,
         checks:['복합가스 측정기로 사전 측정', 'TLV 기준 초과 시 진입 금지', '방독마스크 또는 공기호흡기 착용', '연속 환기 실시'] },
       { desc:'가연성 가스 축적 밀폐공간 내 폭발', f:1, s:4,
-        checks:['가연성 가스 농도 측정(LEL 10% 이하)', '점화원 제거(방폭형 기기 사용)', '강제 환기 실시', '폭발 위험 장소 표시'] },
+        checks:['가연성 가스 농도 측정(인화하한계의 25% 이상이면 즉시 대피, 규칙 제296조)', '점화원 제거(방폭형 기기 사용)', '강제 환기 실시', '폭발 위험 장소 표시'] },
       { desc:'출입 전 산소·가스 농도 미측정으로 인한 질식', f:2, s:4,
         checks:['가스 측정 의무화 및 기록', '측정 결과 출입허가서에 기재', '측정기 교정 주기 확인', '측정자 지정 및 교육'] },
       { desc:'밀폐공간 환기 불량으로 인한 산소 결핍', f:3, s:4,
@@ -6386,7 +6488,7 @@ const KOSHA_HAZARDS = [
       { desc:'정격하중 초과 인양으로 인한 크레인 전도·붕괴', f:2, s:4,
         checks:['인양 전 중량 확인(계산서)', '정격하중 스티커 부착 및 준수', '과부하 방지장치 작동 확인', '인양 계획서 작성 및 공유'] },
       { desc:'와이어로프·슬링벨트 파단으로 인한 인양물 낙하', f:2, s:4,
-        checks:['달기구 사용 전 점검(마모율 7% 이하)', '슬링 각도 준수', '킹크·손상부 발견 시 즉시 교체', '안전계수(6 이상) 확인'] },
+        checks:['달기구 사용 전 점검(와이어로프 지름 감소가 공칭지름의 7% 초과면 사용 금지, 규칙 제63조)', '슬링 각도 준수', '킹크·손상부 발견 시 즉시 교체', '안전계수 확인(탑승 운반구 지지 10 이상, 화물 직접 지지 5 이상, 규칙 제163조)'] },
       { desc:'인양물 편하중으로 인한 흔들림·충돌', f:3, s:3,
         checks:['무게중심 확인 및 균형 잡기', '유도 로프 사용', '신호수와 운전원 신호 체계 확립', '위험 구역 출입 통제'] },
       { desc:'타워크레인 마스트 볼트 불량으로 인한 붕괴', f:1, s:4,
@@ -6396,7 +6498,7 @@ const KOSHA_HAZARDS = [
       { desc:'달기구(샤클·훅) 노후·변형으로 인한 이탈·낙하', f:2, s:4,
         checks:['안전 고리(후크) 잠금 장치 확인', '변형·균열 발견 시 즉시 폐기', '관리 대장 비치', '사용 전 육안 점검'] },
       { desc:'강풍 시 인양 작업 중 화물 흔들림·낙하', f:2, s:4,
-        checks:['풍속 10m/s 이상 크레인 작업 중지', '기상 조건 사전 확인', '인양물 임시 고정 후 대기', '풍속계 설치 및 기준 게시'] },
+        checks:['타워크레인: 순간풍속 10m/s 초과 시 설치·해체 중지, 15m/s 초과 시 운전 중지(규칙 제37조)', '기상 조건 사전 확인', '인양물 임시 고정 후 대기', '풍속계 설치 및 기준 게시'] },
       { desc:'이동식 크레인 아웃트리거 미전개로 인한 전도', f:2, s:4,
         checks:['아웃트리거 완전 전개 후 작업', '지반 지지력 확인(철판 보강)', '경사면 수평 확인', '작업 전 안정성 점검'] },
       { desc:'건설용 리프트 과속·과부하로 인한 추락', f:2, s:4,
@@ -6418,7 +6520,7 @@ const KOSHA_HAZARDS = [
       { desc:'방수재(우레탄 등) 경화제 피부·눈 접촉으로 인한 화학화상', f:3, s:2,
         checks:['고글·보호면 착용', '화학 물질 저항성 장갑 착용', '피부 노출 즉시 세척 (15분 이상)', 'MSDS 비치 및 주지'] },
       { desc:'고소 도장 작업 중 안전대 미착용으로 인한 추락', f:3, s:4,
-        checks:['안전대 착용 의무화', '안전대 부착 설비 설치', '2m 이상 작업 발판 또는 달비계 설치', 'TBM 시 착용 확인'] },
+        checks:['안전대 착용 의무화', '안전대 부착 설비 설치', '2m 이상 작업 발판 또는 달비계 설치(규칙 제56조)', 'TBM 시 착용 확인'] },
       { desc:'에어리스 스프레이 고압 분사로 인한 피부 관통 부상', f:2, s:3,
         checks:['스프레이 총구 신체 향하지 않기', '작업 전 압력 안전 확인', '보호장갑 착용', '고압 호스 손상 여부 점검'] },
       { desc:'도장 작업 중 장기 유기용제 노출로 인한 직업성 질환', f:4, s:2,
@@ -6432,7 +6534,7 @@ const KOSHA_HAZARDS = [
     keywords:['항타기','항발기','파일','기초','케이싱','천공'],
     hazards:[
       { desc:'항타기 작업 중 붐대 전도로 인한 근로자 충돌·협착', f:2, s:4,
-        checks:['붐대 인양 전 지반 지지력 확인', '아웃트리거 완전 전개', '작업 반경 내 근로자 통제', '풍속 10m/s 이상 작업 중지'] },
+        checks:['붐대 인양 전 지반 지지력 확인', '아웃트리거 완전 전개', '작업 반경 내 근로자 통제', '강풍 등 악천후 시 작업 중지(안전보건규칙 규칙 제37조·풍속 기준은 작업계획서에 정함)'] },
       { desc:'파일 인양·건입 시 파일 전도로 인한 근로자 협착', f:2, s:4,
         checks:['파일 하부 고임목 설치', '유도 로프 사용', '인양 구역 근로자 통제', '파일 세우기 전 지지 확인'] },
       { desc:'항타기 작업 반경 내 근로자 진입으로 인한 충돌', f:3, s:4,
@@ -6454,7 +6556,7 @@ const KOSHA_HAZARDS = [
     keywords:['조적','미장','타일','벽돌','시멘트','줄눈'],
     hazards:[
       { desc:'고소 조적 작업 중 작업발판 불량으로 인한 추락', f:3, s:4,
-        checks:['작업발판 폭 40cm 이상', '안전난간 설치', '이동식 비계 잠금 확인', '안전대 부착설비 설치'] },
+        checks:['작업발판 폭 40cm 이상(규칙 제56조)', '안전난간 설치', '이동식 비계 잠금 확인', '안전대 부착설비 설치'] },
       { desc:'조적 자재(벽돌 등) 낙하로 인한 하부 근로자 피재', f:3, s:3,
         checks:['낙하물 방지망 설치', '하부 출입 통제', '자재 과적 금지', '안전모 착용'] },
       { desc:'시멘트 장기 접촉으로 인한 피부염·화학화상', f:4, s:2,
@@ -6464,9 +6566,9 @@ const KOSHA_HAZARDS = [
       { desc:'타일 절단 시 파편 비산으로 인한 눈 부상', f:3, s:2,
         checks:['보안경 착용 의무화', '절단기 보호 덮개 설치', '절단 방향 주변 근로자 통제', '집진 기능 절단기 사용'] },
       { desc:'중량 자재(타일 박스 등) 인력 운반으로 인한 요통', f:4, s:2,
-        checks:['2인 1조 운반', '보조 장비 활용', '올바른 들기 자세 교육', '중량물 취급 제한(25kg 기준)'] },
+        checks:['2인 1조 운반', '보조 장비 활용', '올바른 들기 자세 교육', '중량물 취급 기준 설정(기준 중량 초과 시 2인 이상·보조장비)'] },
       { desc:'외벽 마감 고소 작업 중 강풍에 의한 추락', f:2, s:4,
-        checks:['풍속 10m/s 이상 외벽 작업 중지', '안전대 착용', '비계 결박 상태 확인', '기상 예보 사전 확인'] },
+        checks:['강풍 시 외벽 작업 중지(규칙 제37조)', '안전대 착용', '비계 결박 상태 확인', '기상 예보 사전 확인'] },
     ]
   },
   {
@@ -6494,7 +6596,7 @@ const KOSHA_HAZARDS = [
     keywords:['사다리','통로','계단','정리정돈','넘어짐','미끄러짐','조명','못','적치'],
     hazards:[
       { desc:'사다리 전도·미끄러짐으로 인한 추락', f:3, s:3,
-        checks:['사다리 고정(미끄럼방지·결속) 확인','사다리 윗부분 60cm 이상 돌출','2인 1조 또는 하부 지지자 배치','파손·변형 사다리 사용 금지'] },
+        checks:['사다리 고정(미끄럼방지·결속) 확인','사다리 윗부분 60cm 이상 돌출(규칙 제24조)','2인 1조 또는 하부 지지자 배치','파손·변형 사다리 사용 금지'] },
       { desc:'임시 계단·통로 난간 미설치로 인한 추락', f:3, s:4,
         checks:['임시 계단·통로 안전난간 설치','계단 디딤판 상태 점검','미끄럼 방지 조치','개구부 덮개·표지 설치'] },
       { desc:'통로·작업장 바닥 자재 방치로 인한 넘어짐·걸림', f:4, s:2,
@@ -8180,6 +8282,133 @@ function inappDismiss() {
   if (go) go.textContent = i.ios && !i.kakao ? '🌐 Safari에서 열기 방법' : i.android || i.kakao ? '🌐 ' + (i.android ? '크롬' : '브라우저') + '에서 열기' : '🌐 브라우저에서 열기';
 })();
 
+const GW_DATA = {"cats":[["c1","제1장 총칙","총칙·적용범위"],["c2","제2장 계상","계상의무·기준"],["s1","제3장 사용기준","안전·보건관리자 임금"],["s2","제3장 사용기준","안전시설비·스마트장비"],["s3","제3장 사용기준","보호구"],["s4","제3장 사용기준","안전보건진단비"],["s5","제3장 사용기준","안전보건교육비"],["s6","제3장 사용기준","건강장해예방비"],["s7","제3장 사용기준","본사 전담조직 임금"],["s8","제3장 사용기준","위험성평가 등으로 사용 가능"],["s9","제3장 사용기준","사용불가 항목"],["s10","제3장 사용기준","공정률·관계수급인"],["c4","제4장 감액·반환","감액·반환·정산"],["c5","제5장 사용내역","사용내역 작성·확인"],["c6","제6장 안전관리자","안전관리자 제도"]],"items":[[0,1,"단가 계약형태의 모든 공사는 산업안전보건관리비를 계상해야 하는지",75,[[0,"전기 및 정보통신공사가 아니더라도 연간 단가계약으로 이루어지는 모든 공사도 산업안전보건관리비를 계상해야 하는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제3조에 따라 단가계약으로 이루어지는 총계약금액이 2천만원 이상인 모든 건설공사는 산업안전보건 관리비를 계상하여야 함."],[2,"참고로 2025년 1월 1일 이전에는 전기공사, 정보통신공사에 한정하여 계상토록 하였으나, 2025년 1월 1일 이후부터 계약을 체결하는 모든 건설공사에 적용함."]],"(건설산재예방정책과-3073, 2024.10.07.)"],[0,2,"2개 현장의 산업안전보건관리비를 통합하여 사용 가능한지",76,[[0,"EPC공사로서 기존 현장과 동일한 장소에서 진행되며 발주자와 시공자가 같은 경우에는 하나의 사업장으로 보고 산업안전보건관리비 통합 사용 가능한지"]],[[1,"산업안전보건관리비는 계약에 의해 행하는 제도로서 개별공사의 공사도급 내역서상 총공사금액이 2천만 원 이상인 공사에 그 의무를 두고 있으므로 별도의 계약에 의해 행해지는 공사의 산업안전보건관리비는 각각 별개로 계상되고 사용되어야 함."],[2,"다만, 건설공사에 있어 사업장의 개념은 주로 장소적 관념에 따라 결정되는 것으로 장소적으로 분산되어 있으면 별개의 사업장으로 보는 것이 원칙이나 장소적으로 서로 인접하면서 동일한 관리조직 및 체계하에서 시공되고 있는 경우라면 이를 하나의 사업장으로 볼 수도 있으므로"],[2,"귀 질의의 EPC 공사현장이 기존 현장과 동일한 장소에서 진행되며 발주자와 시공자가 같은 경우에는 하나의 사업장으로 볼 수 있으므로 산업안전보건관리비를 통합하여 사용이 가능할 것으로 사료됨."],[1,"참고로 산업안전보건관리비를 통합하여 사용할 경우 사전에 발주자와 협의가 필요할 것으로 사료됨."]],"(2024년 산업안전보건관리비 해설집)"],[0,3,"용역 계약도 산업안전보건관리비를 계상해야 하는지",77,[[0,"건설공사발주자는 총공사금액 2천만원 이상일 경우 산업안전보건관리비를 계상하도록 하고 있습니다. 용역이나 기타 도급의 경우에도 계상 의무가 있는지"]],[[1,"「산업안전보건법」 제2조제11호에 따른 건설공사 중 총공사금액 2천만원 이상인 경우 같은 법 제72조 및 「건설업산업안전보건관리비 계상 및 사용 기준」에 따라 산업안전보건관리비를 계상하여야 함."],[2,"따라서, 건설공사가 아닌 용역계약 등의 경우 동 조항에 해당하지 않아 산업안전보건관리비를 계상할 의무가 없음."],[1,"참고로 산업안전보건법 제2조(정의) 11호에 따른 \"건설공사\"란 다음 각 목의 어느 하나에 해당하는 공사를 말함."],[0,"가. 「건설산업기본법」 제2조제4호에 따른 건설공사"],[0,"나. 「전기공사업법」 제2조제1호에 따른 전기공사"],[0,"다. 「정보통신공사업법」 제2조제2호에 따른 정보통신공사"],[0,"라. 「소방시설공사업법」에 따른 소방시설공사"],[0,"마. 「국가유산수리 등에 관한 법률」에 따른 국가유산수리공사."]],"(건설산재예방정책과-3075, 2024.10.07.)"],[0,4,"해외 건설공사도 산업안전보건관리비를 계상해야 하는지",78,[[0,"해외에서 진행되는 건설공사의 경우 국내법을 그대로 적용하여 산업안전보건관리비를 계상해야 하는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제3조에 따라 「산업안전보건법」 제2조제11호에 따른 건설공사 중 총공사금액 2천만원 이상인 국내 공사에 한정하고 있음."],[2,"따라서, 해외 건설공사는 적용 대상이 아니며, 동 조항에 해당되는 건설공사가 진행되는 국내 현장에 대해서는 「건설업 산업안전보건관리비 계상 및 사용기준」 제4조에 따라 건설공사 발주자에게 계상 의무 등 산업안전보건법상 각종 의무가 부과됨."]],"(건설산재예방정책과-780, 2024.02.29.)"],[1,1,"완제품에 해당하는 물품이 무엇인지",80,[[0,"완제품 형태로 제작·납품되는 물품이란 구체적으로 어떤 물품이 해당 되는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제4조에 따라 발주자가 재료를 제공하거나 완제품의 형태로 제작 또는 납품되어 설치되는 경우 해당 재료비 또는 완제품의 가액을 대상액에 포함시킬 때의 산업안전보건관리비와 해당 재료비 또는 완제품의 가액을 포함시키지 않은 때의 산업안전보건 관리비의 1.2배를 비교하여 작은 금액 이상으로 계상토록 하고 있음."],[2,"제4조에서 규정하고 있는 “완제품”이란 일정한 조건에 알맞게 제작 공정을 완전히 마친 제품으로 특정 제품 또는 작업방법상의 해석이 아닌 해당 공사내역상 제조원가로 구성되어 현장에 제작ㆍ납품되는지 여부에 따라 판단되어야 할 것으로,"],[2,"시멘트, 벽돌, 배관, 볼트 등 일반 건설자재와 같이 공사목적물의 기본적 구성형태를 이루는 물품이 아닌 터빈발전기 및 고압급수가열기, 보일러 등과 같이 최종 목적물에 원형대로 부착되어 그 일부분이 되는 완성된 물품을 말함."]],"(2024년 산업안전보건관리비 해설집)"],[1,2,"발주자가 제공하는 관급자재비를 제외하고 계상하면 되는지",81,[[0,"발주자가 관급자재를 지급하는 경우 관급자재비를 제외하고 산업안전보건관리비를 계상하면 되는지"]],[[1,"발주자가 제공하는 물품 또는 완제품을 가지고 별도의 설치업체가 직접 시공까지 함께 진행할 경우 해당 재료비 및 완제품 가액은 대상액에 포함되지 않으나,"],[2,"발주자가 제공한 재료 또는 완제품을 도급사가 직접 설치하는 경우에는 다음과 같이 대상액에 포함하여 산업안전보건관리비를 계상하면 됨.1. 대상액이 5억미만 또는 50억원 이상 공사"],[0,"가) 공사내역이 구분되어 있는 경우 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① (직접재료비+간접재료비+직접노무비+발주자제공재료비+완제품가액)×비율"],[0,"② (직접재료비+간접재료비+직접노무비)×비율×1.2"],[0,"나) 공사내역이 구분되어 있지 않은 경우 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① {총공사금액(부가가치세 포함)×70%｝×비율"],[0,"② [{총공사금액(부가가치세 포함)×70%}-(발주자제공재료비+완제품가액)]×비율×1.22. 대상액이 5억이상 50억원 미만 공사"],[0,"가) 공사내역이 구분되어 있는 경우 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① (직접재료비+간접재료비+직접노무비+발주자제공재료비+완제품가액)×비율+기초액"],[0,"② {(직접재료비+간접재료비+직접노무비)×비율+기초액}×1.2"],[0,"나) 공사내역이 구분되어 있지 않은 경우 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① {총공사금액(부가가치세 포함)×70%｝×비율+기초액"],[0,"② [{총공사금액(부가가치세 포함)×70%-(발주자제공재료비+완제품가액)}×비율 +기초액]×1.2"]],"(건설산재예방정책과-153, 2024.01.11.)"],[1,3,"EPC 공사는 총공사금액으로 계상하는지",83,[[0,"EPC 공사는 총공사비에 설계비, 구입비도 포함되어 있는데 이를 포함하여 계상하는지"]],[[1,"전체 EPC 공사금액 중 설계비를 제외한 금액을 기준으로 산업안전보건 관리비를 계상하면 됨"],[2,"다만, 구입 및 시공의 재료비 중 물품이 완제품의 형태로 제작 또는 납품되어 도급자가 직접 설치하는 경우라면 아래와 같이 대상액에 포함하여 계상해야 함.1. 대상액이 5억미만 또는 50억원 이상 공사"],[0,"가) 공사내역이 구분되어 있는 경우 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① (직접재료비+간접재료비+직접노무비+발주자제공재료비+완제품가액)×비율"],[0,"② (직접재료비+간접재료비+직접노무비)×비율×1.2"],[0,"나) 공사내역이 구분되어 있지 않은 경우 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① {총공사금액(부가가치세 포함)×70%｝×비율"],[0,"② [{총공사금액(부가가치세 포함)×70%}-(발주자제공재료비+완제품가액)]×비율×1.22. 대상액이 5억이상 50억원 미만 공사"],[0,"가) 공사내역이 구분되어 있는 경우 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① (직접재료비+간접재료비+직접노무비+발주자제공재료비+완제품가액)×비율+기초액"],[0,"② {(직접재료비+간접재료비+직접노무비)×비율+기초액}×1.2"],[0,"나) 공사내역이 구분되어 있지 않은 경우 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① {총공사금액(부가가치세 포함)×70%｝×비율+기초액"],[0,"② [{총공사금액(부가가치세 포함)×70%-(발주자제공재료비+완제품가액)}×비율 +기초액]×1.2"]],"(건설산재예방정책과-3074, 2024.10.07.)"],[1,4,"공사내역이 구분되어 있지 않은 경우 계상방법은",85,[[0,"공사내역이 재료비, 노무비 등으로 구분되어 있지 않은 경우 계상을 어떻게 하는지"]],[[1,"공사내역이 구분되어 있지 않은 경우라면 아래의 방법으로 대상액을 산정하여 「산업안전보건관리비 계상 및 사용기준」 [별표1]을 참고하여 해당 비율을 적용하여 계상하면 됨"],[0,"가) 대상액이 5억미만 또는 50억원 이상 공사 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① {총공사금액(부가가치세 포함)×70%｝×비율"],[0,"② [{총공사금액(부가가치세 포함)×70%}-(발주자제공재료비+완제품가액)]×비율×1.2"],[0,"나) 대상액이 5억이상 50억원 미만 공사 : ①와 ②를 비교하여 작은 값 이상의 금액으로 계상"],[0,"① {총공사금액(부가가치세 포함)×70%｝×비율+기초액"],[0,"② [{총공사금액(부가가치세 포함)×70%-(발주자제공재료비+완제품가액)}×비율 +기초액]×1.2"]],"(2024년 산업안전보건관리비해설집)"],[1,5,"차수분 계약도 ’25.1.1부터 적용하는 비율을 적용해도 되는지",86,[[0,"’25.1.1.부터 산업안전보건관리비 비율이 확대 적용되는데 ’25.1.1.이전에 착공하여 진행중인 장기계속공사의 경우 ’25년 차수분 계약부터 적용 가능한지"]],[[1,"'24.9.19. 「건설업 산업안전보건관리비 계상 및 사용기준 (제2024-53호')」이 개정되면서 별표1 공사종류 및 규모별 산업안전보건관리비 계상 비율이 변경되었으나, 단서 조항을 통해 '25.1.1. 이후 새로이 계약을 체결하는 건설공사부터 적용되므로, 장기계속공사의 차수분 계약은 해당 되지 않음."],[2,"따라서 귀 현장은 계약 당시의 「건설업 산업안전보건관리비 계상 및 사용기준」 [별표1]에 따른 비율을 적용하여 산업안전보건관리비를 계상하여야 하고, 설계변경 등으로 대상액의 변동이 있는 경우라도 계약 당시의 고시의 비율을 적용하여 재계상하여야 함."]],"(건설산재예방정책과-3073, 2024.10.07.)"],[1,6,"5억원 이상 50억원 미만 구간에 기초액을 두는 사유",87,[[0,"산업안전보건관리비 계상 시 대상액이 5억원 이상 50억원 미만 구간에 기초액을 두는 사유"]],[[1,"「산업안전보건관리비 계상 및 사용기준」 [별표1]에서 대상액별로 비율을 정하고 있으며, 대상액이 5억원 이상 50억원 미만의 경우 별도 기초액을 더하도록 하고 있음."],[2,"기초액을 적용하는 사유는 대상액 5억원 미만과 50억원 이상의 비율 차이가 상이함에 따라 발생하는 차이를 보정하기 위한 것임."]],"(2024년 산업안전보건관리비해설집)"],[1,7,"수의계약의 경우 산업안전보건관리비를 공지하는 방법은",88,[[0,"건설공사 발주자가 계상된 산업안전보건관리비를 입찰에 참가하고자 하는 자에게 알려야 한다고 규정되어 있는데, 수의계약 등 입찰공고를 하지 않는 경우에 어떠한 방법으로 알려야 하는지"]],[[1,"공공공사는 수의계약이라 하더라도 ｢국가를 당사자로 하는 계약에 관한 법률 시행령｣ 제33조(입찰공고) 등 기관별 적용되는 입찰ㆍ계약관련 규정에 따라 전자조달시스템(나라장터 등), 필요한 경우 일간신문 등을 통해 산업안전보건관리비를 입찰에 참가하고자 하는 자에게 미리 알려주면 됨."],[2,"다만, 입찰공고의 의무가 없는 민간공사로서 수의계약으로 공사계약을 체결할 경우 산업안전보건관리비 계상금액 고지방법에 대해서는 특별히 정하고 있지 않으므로, 구두 또는 서면에 의한 고지 등 어떠한 형태로든 산업안전보건관리비를 입찰에 참가하고자 하는 자에게 미리 알려주면 됨."]],"(2024년 산업안전보건관리비해설집)"],[1,8,"산업안전보건관리비에 낙찰률 적용이 가능한지",89,[[0,"발주자가 계상한 산업안전보건관리비를 입찰 과정에서 낙찰률을 적용하는 것이 가능한지"]],[[1,"2019년 1월 1일 이후부터 발주하는 건설공사는 예정가격 작성 시 계상한 산업안전보건관리비를 조정 없이 계약금액에 반영하도록 하고 있음."],[2,"아울러, 발주자는 「건설업 산업안전보건관리비 계상 및 사용기준」 제4조 제2항 및 제3항에 따라 입찰참가자에게 계상한 산업안전보건관리비를 입찰공고 등을 통해 미리 알려야 하고, 공사도급계약서에 별도 표시하도록 하고 있음"]],"(건설산재예방정책과-2668, 2023.7.11.)"],[1,9,"산업안전보건관리비 계상 대상 건설공사의 종류 및 담당 기관은",90,[[0,"산업안전보건법 제2조제11호에 따라 산업안전보건관리비를 계상해야 하는 건설공사 종류와 해당 공사의 법률을 담당하는 기관이 어디인지"]],[[1,"「산업안전보건법」 제2조제11호 “건설공사“란 다음 각 목의 어느 하나에 해당하는 공사를 말함."],[0,"가. 「건설산업기본법」 제2조제4호에 따른 건설공사"],[0,"나. 「전기공사업법」 제2조제1호에 따른 전기공사"],[0,"다. 「정보통신공사업법」 제2조제2호에 따른 정보통신공사"],[0,"라. 「소방시설공사업법」에 따른 소방시설공사"],[0,"마. 「국가유산수리 등에 관한 법률」에 따른 국가유산 수리공사"],[1,"위 법을 담당하는 소관 부처는 (가목) 국토교통부, (나목) 산업통상자원부, (다목) 과학기술정보통신부, (라목) 소방청, (마목) 국가유산청임."]],"(건설산재예방정책과-2876, 2024.09.11.)"],[1,10,"반도체공장 건설공사는 공사종류 중에 어디에 해당 되는지",91,[[0,"고시 [별표5]의 건설공사의 종류 예시표 중에 '반도체 공장' 건설공사는 어디에 해당 되는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 [별표5] 건설공사 종류 예시표는 「건설산업기본법 시행령」 [별표1]에서 규정하는 건설업의 업종, 업종별 업무 분야 및 업무내용을 준용하고 있어 이에 대한 해석은 소관부처에서 가능함."],[2,"따라서 귀 질의의 '반도체 공장' 건설공사가 건축 또는 토목공사에 해당되는지 여부에 대해서는 「건설산업기본법」을 소관하는 국토교통부에 문의하여 적용 하기 바람."]],"(건설산재예방정책과-781, 2025.01.08.)"],[1,11,"주된 공사와 부대하는 공사, 시간적·장소적으로 독립하는 공사의 기준이 무엇인지",92,[[0,"건축공사, 토목공사 현장에서 이루어지는 전문공사는 건축공사로, 토목공사는 토목공사로 구분 하는지, 또한 시간적·장소적으로 독립된다는 기준은 무엇인지"]],[[1,"주된 공사와 부대하여 현장내에서 함께 진행되는 전문공사의 경우 주된 공사가 건축일 경우에는 건축 비율을, 토목일 경우에는 토목 비율을 적용하면 될 것이며,"],[2,"주된 공사 준공 후 유지보수 또는 하자보수 공사와 같이 시간·공간적으로 분리되어 시행되는 공사의 경우 주된 공사의 종류와 상관없이 건축 또는 토목에 해당되는 비율을 적용함."],[1,"시간적·장소적으로 독립된다는 의미는 주된 공사가 준공된 후 유지보수 공사 또는 하자보수 공사가 수행되는 것처럼 시간적으로 독립되거나, 주된 공사와 이루어지는 현장이 아닌 독립적으로 분리된 장소에서 수행되는 공사의 경우를 말함."]],"(건설산재예방정책과-781, 2024.02.29.)"],[1,12,"설계변경시 당초 대상액(설계금액&낙찰금액) 기준이 무엇인지",93,[[0,"예정가격 작성기준으로 산업안전보건관리비가 계상되었으나, 도급내역서에는 낙찰률이 반영되었고 그 후 설계변경 시 「건설업 산업안전보건관리비 계상 및 사용기준」 [별표 1의3]에 따라 조정·계상 시 대상액을 무엇으로 산정하는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제4조제5항에 따라 설계변경 등으로 대상액의 변동이 있는 경우 별표 1의3에 따라 지체없이 산업안전보건관리비를 조정·계상하여야 함."],[2,"이때, 대상액 산정은 예정가격 작성시의 금액이 아닌 낙찰율이 적용된 설계변경 전·후의 도급계약서상의 대상금액을 말함."]],"(건설산재예방정책과-485, 2025.02.11.)"],[1,13,"공사종류 개편(’24.7.1)이전 공사의 설계변경시 비율 적용은",94,[[0,"공사종류 개편 이전부터 진행 중인 공사에서 2024년 7월 1일 이후 계약금액 조정(설계변경 또는 물가변동) 발생 시 산업안전보건관리비 비율적용은"]],[[1,"’23.10.5일 개정된 「건설업 산업안전보건관리비 계상 및 사용기준(고시 제2023-49호)」에서는 공사종류 및 규모별 산업안전보건관리비 계상 기준표와 건설공사의 종류 예시를 새로 정하면서 부칙 제2조에서 ’24.7.1. 이후 새로이 계약을 체결하는 건설공사에 적용한다고 규정하고 있으므로,"],[2,"귀 질의와 같이 공사종류 개편 이전부터 진행 중인 공사에 대해서는 해당 공사가 준공할 때까지 착공 당시 적용 했던 고시 [별표1(공사종류 및 규모별 산업안전보건관리비 계상기준표)]의 비율을 적용하여 산업안전보건관리비를 재계상 하면 됨."]],"(건설산재예방정책과-781, 2024.07.19.)"],[1,14,"50억원 미만 공사가 설계변경으로 50억원 이상 공사로 변경된 경우 계상방법은",95,[[0,"50억원 미만 공사에서 설계변경 후 50억원 이상으로 증액되어 산업안전보건 관리비를 조정 계상할 때, 고시 [별표1]을 보면 대상액이 50억원 미만과 50억원 이상 적용비율이 다른데 어떤 비율을 적용하면 되는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제4조제5항에 따라 설계변경 등으로 대상액의 변동이 있는 경우 [별표 1의3]의 조정‧계상 방법에 따라 대상액의 증감 비율을 산정하여 계상하면 됨."],[2,"다만, 800억원 미만 공사가 800억원 이상으로 증액되는 경우에는 「건설업 산업안전보건관리비 계상 및 사용기준」 [별표1]의 비율을 적용하여 재계상해야 하며, 그 외에는 증감 비율만 적용함."]],"(건설산재예방정책과-4500, 2023.11.28.)"],[1,15,"공사금액이 800억원 이상으로 변경된 경우 설계당시 금액,공정률도 고려해서 재계상 하는지",96,[[0,"1) 설계변경으로 공사금액이 800억원 이상으로 증액된 경우, 발주 당시 설계금액을 기준으로 하는지, 아니면 도급금액을 기준으로 하는지"],[0,"2) 설계변경으로 공사금액이 증가되어 보건관리자 선임대상 건설공사로 변경된 경우, 공정율(10%)을 연계하여 재계상하는지"]],[[0,"1) 「건설업 산업안전보건관리비 계상 및 사용기준」 제4조제5항에 따라 설계변경 등으로 대상액의 변동이 있는 경우 별표1의3에 따라 대상액의 증감율을 반영하여 재계상하도록 정하고 있음."],[2,"다만, 공사금액이 800억원 이상으로 증액된 경우에는 대상액에 800억원 이상 공사금액의 비율을 적용하고, 대상액은 예정가격 작성시의 대상액(설계금액)이 아닌 설계변경 전‧후의 도급계약서상의 대상액을 말함."],[0,"2) 공사 공정률과 연계하는 것이 아닌 전체 증액된 공사금액의 도급내역서상 대상액을 기준으로 「건설업 산업안전보건관리비 계상 및 사용기준」 [별표1] 비율을 적용하여 재계상하여야 함."]],"(건설산재예방정책과-1267, 2024.04.15.)"],[1,16,"토목공사는 설계변경으로 공사비가 1,000억원 이상 증액시 요율표를 참고하여 재계상 하면 되는지",97,[[0,"산업안전보건법 시행령 별표5에 보면 토목공사의 경우 보건관리자 선임기준이 공사금액 1000억원 이므로, 고시 제4조제5항의 “설계변경으로 공사금액이 800억 이상으로 증액된 경우”라고 규정하고 있는데, 토목공사는 1,000억원을 기준으로 재계상 하는게 맞는지"]],[[1,"토목공사의 경우 설계변경으로 공사금액이 1,000억원 이상으로 증액된 경우에는 증액된 대상액을 기준으로 건설업 산업안전보건관리비 계상 및 사용기준 제4조제1항에 따라 재계상하면 됨."]],"(건설산재예방정책과-446, 2025.02.07.)"],[1,17,"턴키공사에서 산업안전보건관리비가 과소 계상되었을 경우 추가계상이 가능한지",98,[[0,"일괄입찰(Turn Key) 계약 후, 산업안전보건관리비 과소 계상되었을 때 발주자에게 추가지급을 요구할 수 있는지"]],[[1,"「산업안전보건법」 제72조제1항 및 건설업 「산업안전보건관리비 계상 및 사용기준」 제4조에 따라 발주자는 산업안전보건관리비를 계상하여야 할 의무가 있으며, 미계상 또는 부족계상이 발생된 경우 이에 대한 책임은 발주자에게 부여하고 있음."],[2,"일괄입찰 계약의 경우 계약상대자가 총 공사 산출내역서의 비목별 내역을 작성하여 발주자에 제출하기 전까지는 발주자는 세부내역을 확인할 수 없는 특성이 있으나, 「산업안전보건법」에 따라 발주자는 산정된 산업안전보건관리비가 적정한지 확인할 의무가 있음."],[1,"이에 따라, 발주자는 과소계상된 금액에 대해서는 산업안전보건관리비를 추가 지급하는 등 산업안전보건관리비를 재계상하여야 함."]],"(건설산재예방정책과-3603, 2024.11.21.)"],[2,1,"안전관리자 임금 지급 기준일을 언제로 보면 되는지",100,[[0,"안전관리자로 선임되면 지방고용노동관서 선임 보고와 관계없이 안전·보건 관리자 임금 항목으로 사용 가능한지"]],[[1,"｢건설업 산업안전보건관리비 계상 및 사용기준｣ 제7조제1항제1호 가목 및 나목에 따라 안전관리자 등에게 지급하는 임금은 지방고용노동관서에 선임 보고한 날부터 발생한 비용에 한정하므로, 선임보고일로부터 실제 근무를 시작한 날 기준으로 일할 계산하여 사용하면 될 것임."]],"(건설산재예방정책과-1840, 2023.05.08.)"],[2,2,"안전관리자 임금에 포함되는 건강보험료 등도 안전·보건관리자 임금 항목으로 사용 가능한지",101,[[0,"안전관리자의 임금에 건강보험료 등이 포함되어 있는데 안전·보건관리자 임금 항목으로 사용하는게 맞는지"]],[[1,"산업안전보건관리비는 발주자가 해당 현장 근로자의 산업재해 예방을 위해 시공사에게 지급하는 비용으로, 「산업안전보건법」 제17조 및 제18조에 따라 선임된 안전·보건관리자 임금과 출장비는 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제1호 가목 또는 나목에 따라 사용이 가능함."],[2,"동 규정에서 말하는 '임금'은 「근로기준법」 제2조에 따라 근로의 대가로 근로자에게 지급하는 임금, 봉급, 그 밖에 어떠한 명칭으로든지 지급하는 모든 금품을 말하는 것으로, 이때 임금은 제세공과금의 공제 전 금액을 말함"],[1,"따라서, 귀 질의의 국민연금, 건강보험료 등 제세공과금의 근로자 부담분은 근로자의 근로의 대가인 임금에서 원천징수하는 것으로, 각종 제세공과금이 포함된 임금 전액이 해당되므로 안전‧보건관리자 임금 항목으로 사용이 가능함."],[2,"다만, 제세공과금의 사업주 부담분은 「근로기준법」상 임금이 아니므로 안전‧보건관리자 임금 항목으로 사용이 불가함."]],"(건설산재예방정책과-2283, 2024.07.19.)"],[2,3,"안전관리자 퇴직금을 안전·보건관리자 임금 항목으로 사용가능한지",102,[[0,"현장에서 퇴직하는 안전관리자의 퇴직급여를 안전·보건관리자 임금 항목으로 사용할 수 있는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제1호에서의 임금에는 「근로기준법」에 따른 임금 및 당해 건설공사 현장에서 근무한 기간 동안의 퇴직금 또는 퇴직급여충당금 등이 모두 포함될 것이므로 안전관리자의 퇴직급여를 안전·보건관리자 임금 항목으로 사용하는 것은 가능함."],[2,"다만, 당해 건설공사 현장에서 근무한 기간에 한정하지 않고 다른 건설공사 현장 등에서 근무한 기간까지 합산하여 사용하는 것은 불가함."],[0,"< 퇴직근로자 급여 지급 예시 >"],[3,"※ A 현장에서 퇴직하는 안전관리자의 퇴직금이 2천만 원이고, 총 재직기간이 10년이며 A현장에서 1년 근무한 경우☞ A현장 산업안전보건관리비에서 최대 2백만 원까지 사용 가능"]],"(2024년 산업안전보건관리비 해설집)"],[2,4,"안전관리자 연차수당 정산은 근무한 현장에서 하는게 맞는지",103,[[0,"연차수당 정산 시 해당 연차수당이 발생된 현장에서 정산하는지, 아니면 현재 근무중인 현장에서 정산하는지"]],[[1,"「산업안전보건법」 제72조 및 「산업안전보건법 시행규칙」 제89조에 따라 산업안전보건관리비는 당해 현장에 대하여 계상 및 사용하도록 하고 있음."],[2,"따라서, 연차수당은 연차가 발생된 현장에서 지급되어야 하는바, 해당 기간에 안전관리자로 근무한 현장에서 안전‧보건관리자 임금 항목으로 사용·정산 되어야 할 것으로 판단됨."]],"(건설산재예방정책과-627, 2025.02.25.)"],[2,5,"안전관리자를 공동 선임하였을 경우 현장별 임금 분담 비율은",104,[[0,"토목공사현장으로 같은 부지내에 A현장(99억원), B현장(58억원)에 대해 안전관리자 1명을 겸임으로 공동선임(A+B 현장) 하였을 경우, 2개 현장의 안전관리자 인건비 분담 비율을 어떻게 하면 되는지"]],[[1,"A,B 현장의 안전관리자로 공동 선임된 경우라 하더라도 「건설업 산업안전 보건관리비 계상 및 사용기준」 제7조제1항제1호 나목에 따라 안전관리자의 임금을 안전·보건관리자 임금 항목으로 사용이 가능함."],[2,"다만, 전담 안전관리자가 아닌 경우 임금의 2분의 1에 해당하는 비용만 사용이 가능하므로, A,B 각 현장에서 공사금액 비율대로 분담하여 안전관리자 임금의 50%에 해당하는 금액을 안전·보건관리자 임금 항목으로 사용하면 될 것으로 판단됨."]],"(건설산재예방정책과-335, 2024.01.24.)"],[2,6,"관계수급인(100억원 미만)이 안전관리자를 선임한 경우 임금을 안전·보건관리자 임금 항목으로 사용 가능한지",105,[[0,"당 현장에서는 공사금액 100억 미만의 관계수급인(공사금액 56억)이 도급사의 승인을 받은 뒤, 안전관리자를 선임하여 안전관리자 선임 보고서를 관할 지방노동관서에 제출완료 후, 안전관리 업무만을 전담하여 수행하였습니다. 해당 안전관리자의 인건비를 안전·보건관리자 임금 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제1호에서는 산업안전보건법 제17조제3항 및 법 제18조제3항에 따라 안전관리 또는 보건관리 업무만을 전담하는 안전관리자 또는 보건관리자의 임금과 출장비 전액은 사용이 가능하다고 규정하고 있음."],[2,"따라서, 귀 건설현장에서 안전관리자를 전담으로 선임하고 관할 지방관서에 「산업안전보건법 시행규칙」 별지 제3호 서식을 제출하여 안전관리자 선임보고를 하였다면 해당 근로자의 임금은 안전·보건관리자 임금 항목으로 사용이 가능함."]],"(건설산재예방정책과-2283, 2024.11.04.)"],[2,7,"안전보조원 교육 출장시 임금 및 출장비를 안전·보건관리자 임금 항목으로 사용 가능한지",106,[[0,"안전보조원이 안전보건교육을 참석할 경우 발생되는 임금 및 출장비를 안전·보건관리자 임금 항목으로 사용 가능한지"]],[[1,"안전보조원 업무가 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조 제1항제1호 다목에 해당되어 안전·보건관리자 임금 항목으로 임금을 지급 하고 있는 경우라면, 제5호에 따른 안전보건교육을 참석하는 경우에는 안전·보건관리자 임금 항목으로 사용이 가능하나, 출장비는 불가할 것으로 판단됨."]],"(건설산재예방정책과-298, 2025.01.24.)"],[2,8,"안전관리자 선임 의무가 없는 현장에서 화재감시자 등 임금을안전·보건관리자 임금 항목으로 사용 가능한지",107,[[0,"안전관리자 선임 의무가 없는 현장에서 안전관리자를 선임하지 않았을 경우 작업지휘자, 유도자, 신호수, 화재감시자 등의 임금을 안전·보건관리자 임금 항목으로 사용할 수 있는지"]],[[1,"안전관리자 선임 의무가 없는 현장에서는 안전관리자 선임 여부와는 상관없이 산업재해 예방 업무만을 수행하는 작업지휘자, 유도자, 신호수, 화재감시자 등의 임금을 안전‧보건관리자 임금 항목으로 사용이 가능함."],[2,"다만, 안전관리자 선임 의무가 있는 현장에서 안전관리자를 선임하지 않았을 경우 작업지휘자, 유도자, 신호수, 화재감시자 등의 임금은 안전·보건관리자 임금 항목으로 사용이 불가함."]],"(건설산재예방정책과-2341, 2023.06.14.)"],[2,9,"임금을 받고 있는 근로자가 산재예방업무를 일부 수행한 경우 해당 기간에 대한 임금을 안전‧보건관리자 임금 항목으로 사용 가능한지",108,[[0,"채용된 근로자에게 월 단위의 임금을 지급하고 있는 상황에서 1개월 중 3일은 산재예방업무만을 수행하였다면 3일에 대하여 안전·보건관리자 임금 항목으로 사용할 수 있는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제1호 다목에 따라 산업재해 예방 업무만을 수행하는 작업지휘자, 유도자, 신호자 등의 임금전액을 안전·보건관리자 임금 항목으로 사용할 수 있음."],[2,"다만, 귀 질의내용만으로 구체적인 사실관계를 알 수 없어 정확한 답변을 드리기 어려우나, 해당 근로자의 임금 중 안전시설물 설치 등 산업재해 예방 업무를 수행한 기간에 대해서는 안전·보건관리자 임금 항목으로 사용 가능할 것이나, 당초 지급하는 임금과 중복하여 지급하는 것은 불가함."]],"(건설산재예방정책과-3558, 2024.11.13.)"],[2,10,"작업지휘자 임금을 발주자가 인정하는 작업내용에 대해서만 안전·보건관리자 임금 항목으로 사용 가능한지",109,[[0,"작업계획서에 따라 작업지휘자가 실제로 배치되었다 하더라도, 작업 전체가 아닌 발주자가 작업지휘자 투입의 필요성에 대해 인정하는 일부 작업(인력과 장비의 투입이 많고 동선이 복잡하여 위험성이 높은 작업 등)에 대해서만 해당 인력의 임금을 안전·보건관리자 임금 항목으로 정산하는 것이 관련 규정 등에 적합한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제1호 다목에 따라 안전관리자를 선임한 건설공사 현장에서 산업재해 예방 업무만을 수행한 작업지휘자 등 임금은 안전‧보건관리자 임금 항목으로 사용하도록 하고 있음."],[2,"다만, 귀 질의내용만으로 구체적인 사실관계를 알 수 없어 정확한 답변을 드리기 어려우나, 해당 근로자의 임금을 안전‧보건관리자 임금 항목으로 사용이 가능하다는 것이지 반드시 사용해야 하는 것은 아니므로, 작업내용에 따라 정산하는 것에 대해서는 발주자와 협의하여 결정할 사안일 것으로 판단됨."]],"(건설산재예방정책과-154, 2024.1.12.)"],[2,11,"관리감독자 업무수당 지급을 위한 기준이 있는지",110,[[0,"안전보건업무를 직접 지휘하는 관리감독자의 업무의 연속성, 업무시간, 수당 소급 적용, 증빙서류 등에 대하여 기준이 있는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제1호에 따라 [별표 1의2]에 해당하는 작업을 직접 지휘·감독하는 직·조·반장 등 관리 감독자의 직위에 있는 자가 「산업안전보건법 시행령」 제10조제1항에서 정하는 업무를 수행하는 경우, 업무수당(월 급여액의 10% 이내)은 안전· 보건관리자 임금 항목으로 사용이 가능할 것이나, 수행하는 업무의 연속성 및 시간 등에 대한 제한은 별도로 규정하고 있지 않음."],[2,"아울러, 관리감독자의 안전보건업무 수행 시 지급하는 수당의 소급 여부는 따로 법으로 정하고 있지 않음으로 발주자와 시공사가 관련 계약법령을 참고하여 처리하시면 될 것으로 사료됨."],[2,"관리감독자의 안전보건업무 수행 시 지급하는 수당의 증빙서류의 종류 또한 법으로 정하고 있지 않으므로 해당 수당의 지급 여부를 객관적으로 증빙할 수 있는 자료를 준비하면 될 것으로 판단됨."]],"(2024년 산업안전보건관리비 해설집)"],[3,1,"추락안전매트 설치비용을 안전시설비 항목으로 사용 가능한지",112,[[0,"고소작업대 작업중 추락사고 예방을 위해 추락안전매트를 설치할 경우 설치비용을 안전시설비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제2호 가목에 따라 근로자 산업재해예방을 목적으로 안전시설의 구입·임대 및 설치 등을 위해 소요되는 비용은 안전시설비 항목으로 사용이 가능함."],[2,"따라서, 귀 질의의 '추락안전매트'가 고소작업대 작업 중 추락으로 발생할 수 있는 재해를 예방하기 위한 목적으로만 사용되는 경우라면 이에 소요되는 비용은 안전시설비 항목으로 사용이 가능함."]],"(건설산재예방정책과-2334, 2024.07.24.)"],[3,2,"전산볼트용 추락방지대 구입비를 안전시설비 항목으로 사용 가능한지",113,[[0,"전기업체의 케이블트레이 설치 등 모든 상부작업시 전산볼트용 추락방지대가 있으면 보다 안전하게 작업을 진행할 수 있는데, 전산볼트용 추락방지대 구입비를 안전시설비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제2호 가목에 따라 근로자 산업재해 예방을 목적으로 안전시설의 구입·임대 및 설치 등을 위해 소요되는 비용은 안전시설비 항목으로 사용이 가능함."],[2,"따라서, 귀 질의의 전산볼트용 추락방지대가 원활한 공사수행이나 관련 법에 따라 의무적으로 설치해야 하는 품목이 아닌 근로자의 추락을 방지하기 위하여 설치하는 것이라면 이에 소요되는 비용은 안전시설비 항목으로 사용이 가능함."]],"(건설산재예방정책과-534, 2024.02.08.)"],[3,3,"PHC 말뚝 상부 덮개 구입비를 안전시설비 항목으로 사용 가능한지",114,[[0,"토목현장에서 PHC 파일 작업 시 발빠짐으로 인한 근로자의 넘어짐 사고를 예방하기 위하여 PHC 말뚝 상부에 덮개를 설치하려고 합니다. 이 덮개 구입비를 안전시설비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제2호 가목에 따라 근로자 산업재해 예방을 목적으로 안전시설의 구입·임대 및 설치 등을 위해 소요되는 비용은 안전시설비 항목으로 사용이 가능함."],[2,"따라서 귀 질의의 PHC 말뚝 상부 덮개가 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제2항에 해당되지 않고 근로자의 산업재해 예방 목적으로만 활용된다면 이에 소요되는 비용은 안전시설비 항목으로 사용이 가능함."]],"(건설산재예방정책과-534, 2024.02.08.)"],[3,4,"텅스텐 논슬립 구입비를 안전시설비 항목으로 사용 가능한지",115,[[0,"근로자가 A형 사다리 승하강시 미끄럼 방지를 위해 텅스텐 논슬립을 구입하여 설치하는 경우 안전시설비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제2호 가목에 따라 근로자 산업재해 예방을 목적으로 안전시설의 구입·임대 및 설치 등을 위해 소요되는 비용은 안전시설비 항목으로 사용이 가능함."],[2,"귀 질의의 텅스텐 논슬립을 근로자의 전도 및 추락방지 등을 위한 목적으로 A형 사다리에 추가로 설치하는 것이라면 안전시설비 항목으로 사용이 가능함."]],"(건설산재예방정책과-534, 2025.02.25.)"],[3,5,"전기, 정보통신 등의 공사에서 교통안전표지판 설치비용을 안전시설비 항목으로 사용 가능한지",116,[[0,"건설기술진흥법에 따른 안전관리비가 공사내역에 반영되지 않는 전기, 정보통신, 문화재, 소방 공사의 경우 도로 등에서의 작업 및 중장비에 의한 사고예방을 위해 교통안전표지판 및 시설물을 설치하는 비용을 안전시설비 항목으로 사용 가능한지"]],[[1,"「건설산업기본법」 제2조제4호에 해당하는 건설공사는 건설기술진흥법 제63조에 따라 의무적으로 안전관리비를 계상하여야 하며, 계상된 안전 관리비는 사고예방을 위한 주의표지판, PE휀스 등 교통안전 시설에 대해서는 사용이 가능하므로 「산업안전보건법」에 의한 산업안전보건관리비 사용이 불가함."],[2,"다만, 전기, 정보통신, 소방시설, 국가유산 수리공사 등은 관련 법 및 계약예규에 따라 공사금액에 반영된 안전관리비가 없는 공사의 경우 도로 등 작업 중 근로자를 보호하기 위한 목적의 교통안전시설물 등은 산업안전 보건관리비(안전시설비 항목)로 사용이 가능함"],[3,"* 공사금액에 안전관리비가 반영되어 있는 경우라면 해당 시설 설치비용에 대해서는 산업안전보건관리비 사용이 불가함"]],"(2024년 산업안전보건관리비 해설집)"],[3,6,"지게차 방호장치 설치비를 안전시설비 항목으로 사용 가능한지",117,[[0,"지게차의 LED 라인빔 및 후방 음성 감지기 등 방호장치와 설치 인건비를 안전시설비 항목으로 사용 가능한지"]],[[1,"지게차 방호장치가 근로자와 건설장비의 충돌, 협착 등 재해를 방지하기 위한 접근방지 용도로만 사용되는 경우라면 방호장치 구입 및 설치에 필요한 인건비는 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제2호 가목에 따라 안전시설비 항목으로 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집)"],[3,7,"경보·유도시설 설치비용을 안전시설비 항목으로 사용 가능한지",118,[[0,"위험구간 등에 근로자 접근방지 목적으로 경보 및 유도시설을 설치하는 경우 소요되는 비용을 안전시설비 항목으로 사용 가능한지"]],[[1,"건설현장 내 추락, 질식 등 재해 위험이 있는 장소에 근로자가 접근하거나 위험상황 발생 시 동 장소의 위험을 해당 근로자에게 예보 또는 경보해 주는 목적을 가진 장비의 구입 및 임대에 소요되는 비용은 안전시설비 항목으로 사용이 가능함."],[2,"다만, 동 장비가 단순히 해당 현장의 시설물 보호, 근로자 외 외부인의 출입 금지 등 현장 근로자 재해예방 목적 외 다른 목적이 포함되어 있을 경우 이에 소요되는 비용은 사용이 불가함."]],"(2024년 산업안전보건관리비 해설집)"],[3,8,"안전용역팀 투입시 용역비를 안전시설비 항목으로 사용 가능한지",119,[[0,"사면절토 구간의 추락위험 방지를 위하여 웨빙띠 설치를 위해 안전용역팀을 투입하여 안전시설물을 설치한 경우 용역팀 용역비를 안전시설비 항목으로 사용 가능한지"]],[[1,"산업재해예방을 위하여 안전시설물 설치 용역업체와 계약 후 안전용역팀을 투입하여 안전시설물 등을 설치한 경우 소요비용은 「건설업 산업 안전보건관리비 계상 및 사용기준」 제7조제1항제2호가목에 따른 안전시설비 항목으로 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집)"],[3,9,"안전시설물을 설치할 때 용역으로 하는 경우와 안전보조원이 하는 경우 비용처리 항목은",120,[[0,"현장에서 추락위험 방지시설 설치와 관련하여 설치대행 용역(인건비 포함)을 통해 시행한 경우와 산업재해예방 업무만을 위해 고용한 안전보조원이 설치한 경우 비용을 어떻게 처리하는지"]],[[1,"추락위험 방지시설 설치를 대행 용역을 통해 설치한 경우(설치금액에 인건비 포함)에는 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조 제1항제2호 가목에 따라 안전시설비 항목으로 사용 가능하고,"],[2,"산업재해 예방 업무만을 수행하기 위해 직접 고용한 안전보조원이 설치한 경우라면 안전보조원의 인건비는 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제1호 다목에 따라 안전‧보건관리자 임금 항목으로 사용이 가능할 것으로 판단됨."]],"(건설산재예방정책과-276, 2025.01.23.)"],[3,10,"안전시설물 설치‧해체 용역시 이윤 등 기타비용도 인정 가능 한지",121,[[0,"용역업체를 통하여 안전지킴이를 제공받고 비용을 지급하는 경우 순수한 인건비 외 이윤 등 기타 비용도 안전시설비 항목으로 사용 가능한지"]],[[1,"용역업체를 통하여 안전지킴이 서비스를 제공받을 경우 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조 제1항제2호 가목에 따라 인건비 외 부가적으로 발생되는 이윤(10% 초과할 수 없음)에 대해서도 안전시설비 항목으로 사용이 가능함."]],"(건설산재예방정책과-276, 2024.11.21.)"],[3,11,"에어백 조끼 구입비를 안전시설비 항목으로 사용 가능한지",122,[[0,"근로자 추락 시 이를 감지하여 내장된 에어백이 작동하는 조끼를 구입하는 경우 안전시설비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제2호 나목에서는 「산업재해예방시설자금 융자금 지원사업 및 클린사업장 조성지원사업 운영규정」 제2조제5호에 따른 스마트안전장비 지원사업” 및 「건설기술진흥법」 제62조의3에 따른 스마트 안전장비 구입·임대 비용의 70%에 해당하는 비용(다만 산업안전보건관리비 총액의 10분의 2를 초과할 수 없음)은 사용할 수 있다고 규정하고 있는바,"],[2,"해당 에어백 조끼가 상기 규정에 해당되는 경우에는 구입·임대비용을 안전시설비 항목으로 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집)"],[3,12,"안전관리 솔루션(Web/App)을 안전시설비 항목으로 사용 가능한지",123,[[0,"안전관리 솔루션(Web/App) 사용료(월별 구독료 & 현장 시스템 구축비)를 안전 시설비 항목으로 사용 가능한지"]],[[1,"질의 내용만으로 구체적인 시스템을 알 수 없어 정확한 답변을 드리기 어려우나, 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제2호 나목에 따른 스마트 안전장비에 해당하는 경우라면 구입·임대 비용의 70%에 해당 하는 비용(산업안전보건관리비 총액의 10분의 2를 초과할 수 없음)은 안전 시설비 항목으로 사용이 가능함."],[2,"다만, 상기 품목에 해당되지 않더라도 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제9호에 따라 건설현장 유해·위험 요인 개선을 위해 필요하다고 판단하여 위험성평가 등을 거쳐 산업안전보건위원회 등에서 결정한 경우에는 산업안전보건관리비 총액의 100분의 15 범위 내에서 제한적으로 사용할 수 있음을 참고하기 바람."],[0,"< 스마트 안전장비 해당여부 확인가능 기관 >"],[0,"1. 「산업재해예방시설자금 융자금 지원사업 및 클린사업장 조성지원사업 운영규정」 : 안전보건공단 중소기업지원실 지원계획부2. 「건설기술진흥법」 제62조의3 : 국토안전관리원 건설안전관리실"]],"(건설산재예방정책과-209, 2024.01.15.)"],[3,13,"근로자 안전사고 예방플랫폼 구축 비용을 안전시설비 항목으로 사용 가능한지",124,[[0,"근로자가 작업 전 휴대폰으로 현장에 비치된 QR코드 접속 시 관리자가 휴대폰으로 현장출입을 확인하고, 근로자는 작업내용, 안전수칙 확인하고 AI관리자에게 알려주는 기능이 있는 모바일앱을 사용할 경우 구축 비용을 안전시설비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제2호 나목에 따른 스마트 안전장비에 해당하는 경우에는 구입·임대 비용의 70%에 해당하는 비용(다만, 산업안전보건관리비 총액의 10분의 2를 초과할 수 없음)은 안전 시설비 항목으로 사용이 가능함."],[1,"다만, 상기 품목에 해당되지 않더라도 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제9호에 따라 건설현장 유해·위험 요인 개선을 위해 필요하다고 판단하여 위험성평가 등을 거쳐 산업안전보건위원회 등에서 결정한 경우에는 산업안전보건관리비 총액의 100분의 15 범위 내에서 제한적으로 사용할 수 있음을 참고하기 바람."],[0,"< 스마트 안전장비 해당여부 확인가능 기관 >"],[0,"1. 「산업재해예방시설자금 융자금 지원사업 및 클린사업장 조성지원사업 운영규정」 : 안전보건공단 중소기업지원실 지원계획부2. 「건설기술진흥법」 제62조의3 : 국토안전관리원 건설안전관리실"]],"(건설산재예방정책과-233, 2024.01.16.)"],[3,14,"유해가스 모니터링시스템 구축비용을 안전시설비 항목으로 사용 가능한지",125,[[0,"동절기 양생구간, 밀폐공간 유해가스 등 작업현장의 유해가스 측정기를 설치하고 실시간으로 모니터링하여 긴급상황 발생 시 경광등 시스템 및 어플알림 등 스마트 안전장비 구축 비용을 안전시설비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제2호 나목에 따른 스마트 안전장비에 해당하는 경우에는 구입·임대 비용의 70%에 해당하는 비용(다만, 산업안전보건관리비 총액의 10분의 2를 초과할 수 없음)은 안전 시설비 항목으로 사용이 가능함."],[1,"다만, 상기 품목에 해당되지 않더라도 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제9호에 따라 건설현장 유해·위험 요인 개선을 위해 필요하다고 판단하여 위험성평가 등을 거쳐 산업안전보건위원회 등에서 결정한 경우에는 산업안전보건관리비 총액의 100분의 15 범위 내에서 제한적으로 사용할 수 있음을 참고하기 바람."],[0,"< 스마트 안전장비 해당여부 확인가능 기관 >"],[0,"1. 「산업재해예방시설자금 융자금 지원사업 및 클린사업장 조성지원사업 운영규정」 : 안전보건공단 중소기업지원실 지원계획부2. 「건설기술진흥법」 제62조의3 : 국토안전관리원 건설안전관리실"]],"(2024년 산업안전보건관리비 해설집)"],[3,15,"소화기 구입·임대비용을 안전시설비 항목으로 사용 가능한지",126,[[0,"공사용 분전반, 건설현장 건물 내 화재 예방을 위해 휴게실, 사무실 등에 설치하는 소화기도 안전시설비 항목으로 사용이 가능한지"]],[[1,"화재 위험작업(용접, 전기, 인화성물질 취급 등) 중 근로자 보호 목적이 아닌 분전반, 사무실 등에 설치하기 위해 구입하는 소화기에 대해서는 안전시설비 항목으로 사용이 불가할 것이나,"],[2,"「건설업 산업안전보건관리비 계상 및 사용기준 제7조제1항제2호 다목에 따른 용접작업 등 화재 위험작업 시 사용하는 소화기의 구입·임대 비용은 안전시설비 항목으로 사용이 가능함"]],"(건설산재예방정책과-534, 2025.02.25.)"],[4,1,"차광보안경 구입비용을 보호구 항목으로 사용 가능한지",128,[[0,"용접, 옥외 근로자를 위해 시력 보호용 차광보안경을 구입할 경우 비용을 보호구 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제3호 가목에 따라 「산업안전보건법 시행령」 제74조제1항제3호 및 제77조제1항 제3호에 따른 보호구의 구입·수리·관리 등에 소요되는 비용에 한하여 사용이 가능함."],[2,"따라서, 귀 질의의 차광보안경이 위 규정에 해당하는 제품인 경우라면 보호구 항목으로 사용이 가능함."],[0,"< 안전인증 보호구 및 자율안전확인 대상 보호구 항목 >"],[0,"<산업안전법 시행령 제74조제1항제3호>"],[3,"※ (안전인증 보호구) 가. 추락 및 감전 위험방지용 안전모 / 나. 안전화 /"],[0,"다. 안전장갑 / 라. 방진마스크 / 마. 방독마스크 / 바. 송기마스크 /"],[0,"사. 전동식 호흡보호구 / 아. 보호복 / 자. 안전대 / 차. 차광 및 비산물 위험방지용 보안경 / 카. 용접용 보안면 / 타. 방음용 귀마개 또는 귀덮개<산업안전법 시행령 제77조제1항제3호>"],[3,"※ (자율안전확인 보호구) 가. 안전모 / 나. 보안경 / 다. 보안면"]],"(건설산재예방정책과-225, 2024.07.17.)"],[4,2,"방안화 구입비용을 보호구 항목으로 사용 가능한지",129,[[0,"안전화와 성능과 겉감의 재질이 동일한 방한화를 구입할 경우 보호구 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제3호 가목에서는 「산업안전보건법 시행령」 제74조제1항제3호에 해당하는 보호구의 구입·수리· 관리 등에 소요되는 비용은 보호구 항목으로 사용이 가능함."],[2,"안전화의 경우 명칭, 재질 등에 구분 없이 「산업안전보건법」 제84조에 따라 안전인증을 받은 경우라면 보호구 항목으로 사용이 가능함."],[0,"< 안전인증 보호구 및 자율안전확인 대상 보호구 항목 >"],[0,"<산업안전법 시행령 제74조제1항제3호>"],[3,"※ (안전인증 보호구) 가. 추락 및 감전 위험방지용 안전모 / 나. 안전화 /"],[0,"다. 안전장갑 / 라. 방진마스크 / 마. 방독마스크 / 바. 송기마스크 /"],[0,"사. 전동식 호흡보호구 / 아. 보호복 / 자. 안전대 / 차. 차광 및 비산물 위험방지용 보안경 / 카. 용접용 보안면 / 타. 방음용 귀마개 또는 귀덮개<산업안전법 시행령 제77조제1항제3호>"],[3,"※ (자율안전확인 보호구) 가. 안전모 / 나. 보안경 / 다. 보안면"]],"(건설산재예방정책과-219, 2024.01.15.)"],[4,3,"개인소유 안전순찰차량 유지비를 보호구 항목으로 사용 가능한지",130,[[0,"안전관리자가 개인 소유한 차량을 안전순찰차량으로 사용할 경우 이에 소요되는 보험료, 수리비 등 유지비를 보호구 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제3호 라목에 따라 안전관리자가 선임된 현장의 안전관리자용 안전순찰차량의 유류비, 수리비, 보험료에 해당하는 비용은 사용이 가능함."],[2,"이때, 안전순찰차량이라 함은 안전관리자가 안전순찰을 위하여 사용하는 차량을 말하는 것으로 반드시 회사 소속 차량에 한정하고 있지 않음."],[2,"따라서, 귀 질의의 차량이 안전순찰차량에 사용되는 경우라면 그 소유 여부와 상관없이 위에서 규정하고 있는 비용은 보호구 항목으로 사용이 가능함."],[2,"그러나, 차량보험료의 경우는 차량에 대해 실제 주행거리 등과 상관없이 보험기간에 대해 보험료가 부과되므로, 회사소유 차량 및 임대차량이 안전 순찰을 목적으로 사용된다면 당해 기간의 비용을 보호구 항목으로 사용할 수 있으나, 개인소유 차량의 경우는 차량의 소유로 인한 보험료는 사용할 수 없고 동 차량을 안전순찰업무에 활용함으로써 추가되는 보험료가 있는 경우 추가 부분에 대해서는 보호구 항목으로 사용할 수 있을 것으로 사료됨."],[2,"또한 동 차량의 수리비의 경우 안전순찰 업무와 개인 출퇴근 업무가 혼재되어 있어, 그 인과관계가 명확하지 않음으로 차량에 이상이 발생했을 때 안전순찰 용도와의 인과관계가 객관적으로 입증이 될 경우에 한하여 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집)"],[4,4,"방염복 구입비용을 보호구 항목으로 사용 가능한지",131,[[0,"고압이상의 충전전로 작업을 위하여 방염복을 구입하여 작업자에게 착용시키는 경우 구입비용을 보호구 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제3호에 따른 보호복 구입비용으로 인정하고 있는 품목은 「보호구 안전인증 고시」에서 규정하고 있는 방열복 및 화확물질용 보호복만 인정하고 있어 보호구 항목으로 사용하는 것은 불가함."],[2,"다만, 「산업안전보건기준에 관한 규칙」 제310조제2항에 따라 불꽃 또는 아크에 의한 화상우려가 있는 고압 이상의 충전전로 작업을 위하여 근로자에게 착용시키는 방염복에 한정하여 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제6호가목*에 따른 근로자 건강장해예방비 항목으로 사용이 가능함"],[3,"* 법·영·규칙에서 규정하거나 그에 준하여 필요로 하는 각종 근로자의 건강장해 예방에 필요한 비용"]],"(건설산재예방정책과-1581, 2025.05.16.)"],[5,1,"위험성평가 컨설팅 비용을 안전보건진단비 항목으로 사용 가능한지",133,[[0,"당 현장에서 시행 예정인 위험성평가 컨설팅 비용을 안전보건진단비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제2항제2호 및 제3호에서 정하고 있는 바와 같이 다른 법령에서 규정된 의무사항 이행(정기검사 등)을 위해 수행되거나, 기계장치의 원활한 작동 등 다른 목적을 포함하고 있는 검사는 불가하며,"],[2,"건설현장 근로자의 산재예방을 목적으로 추가 실시하는 각종 안전 진단 및 검사 등에 해당되는 경우라면 소요되는 비용은 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제4호 라목에 따라 안전보건진단비 항목으로 사용이 가능함."]],"(건설산재예방정책과-2352, 2024.07.24.)"],[5,2,"타워크레인 안전검사 비용을 안전보건진단비 항목으로 사용 가능한지",134,[[0,"건설현장에서 타워크레인 안전검사를 실시할 경우 검사비용을 안전보건진단비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제2항제2호 및 제3호 에서 정하고 있는 바와 같이 「건설기계관리법」 등 다른 법령에서 규정된 의무사항 이행(정기검사 등)을 위해 수행되거나, 기계장치의 원활한 작동 등 다른 목적을 포함하고 있는 검사는 불가하며,"],[2,"건설현장 근로자의 산재예방을 목적으로 추가 실시하는 각종 안전 진단 및 검사 등에 해당하는 경우라면 소요되는 비용은 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제4호 라목에 따라 안전보건진단비 항목으로 사용이 가능함."]],"(건설산재예방정책과-3229, 2023.08.14.)"],[5,3,"전기시설 정밀안전진단 비용을 안전보건진단비 항목으로 사용 가능한지",135,[[0,"전기공사업법, 전기사업법 등에 정밀안전진단을 받아야 한다는 규정은 없으나, 전기 수전을 받을 때와 부하 측으로 전기를 공급할 때 전기시설공사 근로자, 시설운용 중 운용 근로자의 안전 보호차원에서 정밀안전진단을 받고자 할 경우 진단비용을 안전보건진단비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제2항제2호 및 제3호에서 정하고 있는 바와 같이 전기안전관리법 등 다른 법령에서 규정된 의무사항 이행(정기점사 등)을 위해 수행되거나, 기계장치의 원활한 작동 등 다른 목적을 포함하고 있는 진단 및 검사는 불가하며,"],[2,"건설현장 근로자의 산재예방을 목적으로 추가 실시하는 각종 안전 진단 및 검사 등에 해당하는 경우라면 소요되는 비용은 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제4호 라목에 따라 안전보건 진단비 항목으로 사용이 가능함."]],"(건설산재예방정책과-892, 2024.03.12.)"],[6,1,"산업재해 예방을 위한 다른 법령상 의무교육만 안전보건교육비 항목으로 사용 가능 한지",137,[[0,"산업재해 예방을 위한 안전교육 중 다른 법령상 의무교육인 경우에만 안전보건교육비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」이 종전에는 “산업재해 예방 목적을 가진 다른 법령상 의무 교육”으로 한정하였으나, ’25.2.12.부터 “산업재해 예방이 주된 목적인 교육”으로 개정되어 이와 관련된 교육비용은 안전보건교육비 항목으로 사용이 가능함."]],"(건설산재예방정책과-620, 2025.02.25.)"],[6,2,"안전관리자 선임 대상 현장이 아니어도 안전보건 관련 도서 구입 비용을 안전보건교육비 항목으로 사용 가능한지",138,[[0,"안전보건관리책임자, 안전관리자, 보건관리자가 선임 대상이 아닌 현장에서도 근로자 안전보건교육을 위해 안전보건 관련 도서를 구입한 경우 비용을 안전보건관리비 항목으로 사용 가능한지"]],[[1,"안전보건 관련 도서가 현장 근로자에게 안전보건교육을 실시하기 위해 구입 및 사용되는 경우라면 동 구입 비용은 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제5호 가목 및 나목에 따라 안전보건교육비 항목으로 사용이 가능함."]],"(건설산재예방정책과-2067, 2024.07.02.)"],[6,3,"안전기원제 행사 기념품 비용을 안전보건교육비 항목으로 사용 가능한지",139,[[0,"건설공사 현장에서 안전기원제 등 행사시 지급한 기념품(수건), 식음료비 등으로 지출된 비용을 안전보건교육비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제5호 마목에 따른 안전기원제 등 산업재해 예방을 기원하는 행사를 개최하기 위해 소요되는 비용은 안전보건교육비 항목으로 사용이 가능함."],[2,"따라서 해당 안전기원제가 근로자 재해예방을 위한 안전보건행사에 해당하고 동 행사에 참여한 근로자에 한해 기념품 및 식음료가 제공되었다면 안전보건교육비 항목으로 사용이 가능할 것으로 판단됨."],[2,"다만, 근로자에게 일률적으로 지급하거나 현장 외부에서 진행하는 안전기원제 등 사회통념에 맞지 않는 행사비 등은 안전보건교육비 항목으로 사용이 불가함."]],"(2024년 산업안전보건관리비 해설집)"],[7,1,"배치전 건강진단 비용을 건강장해예방비 항목으로 사용 가능한지",141,[[0,"일용직 근로자의 배치전 건강진단 비용을 건강장해예방비 항목으로 사용 가능한지"]],[[1,"「산업안전보건법 시행규칙」 [별표22]에서 정하고 있는 특수건강진단 대상 유해인자를 취급하거나 노출될 우려가 있어 산업안전보건법령에서 규정하는 배치전 / 특수건강진단을 실시하는 경우 이에 소요되는 비용은 건강장해 예방비 항목으로 사용이 가능함"],[2,"다만, 해당 현장에 소속된 근로자에 한하여 사용이 가능함"]],"(건설산재예방정책과-269, 2024.01.18.)"],[7,2,"산소캔 구입비를 건강장해예방비 항목으로 사용 가능한지",142,[[0,"건설현장에서 밀폐공간 작업자들을 위해 산소캔을 구입하는 경우 건강장해 예방비 항목으로 사용 가능한지"]],[[1,"건설현장 밀폐공간 작업자의 긴급피난 또는 질식･중독 등을 예방하기 위한 목적으로 산소캔을 구비 및 사용하는 경우라면 이에 소요되는 비용은 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제6호에 따라 건강장해 예방비 항목으로 사용이 가능함."]],"(건설산재예방정책과-2050, 2023.05.19.)"],[7,3,"작업용 우의 구입비용을 건강장해예방비 항목으로 사용 가능한지",143,[[0,"콘크리트 타설 작업시 작업자용 우의를 구입할 경우 비용을 건강장해예방비 항목으로 사용 가능한지"]],[[1,"건설현장에서 근로자가 우천 시 착용하는 우의의 경우 작업의 편리성이나 효율성을 향상시키기 위한 목적이 포함된 것으로 보이는바 건강장해예방비 항목으로 사용이 불가할 것이나,"],[2,"콘크리트 타설 작업 등 우의 착용이 반드시 필요한 특정 환경의 작업에서 해당 근로자의 피부질환 등 건강장해 예방 목적으로 지급하는 경우라면 건강장해예방비 항목으로 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집)"],[7,4,"안전화 건조기 구입비용을 건강장해예방비 항목으로 사용 가능한지",144,[[0,"근로자의 안전화 장기 사용에 따른 무좀, 습진 등을 예방하기 위하여 안전화 건조기를 구입할 경우 구입비용을 건강장해예방비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제6호 가목에 따라 법ㆍ영ㆍ규칙에서 규정하거나 그에 준하여 필요로 하는 각종 근로자의 건강장해예방에 소요되는 비용은 건강장해예방비 항목으로 사용이 가능 함."],[2,"따라서, 장시간 안전화 착용 시 발생될 수 있는 무좀, 습진 등을 예방하기 위하여 안전화 건조기를 구입할 경우 구입비용은 건강장해예방비 항목으로 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집)"],[7,5,"작업장 방역 비용을 건강장해예방비 항목으로 사용 가능한지",145,[[0,"건설현장에서 방역비 및 방제관련 제품(방제기, 보호복 등) 구입비용을 건강장해예방비로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제6호 가목에 따라 법·영·규칙에서 규정하거나 그에 준하여 필요로 하는 각종 근로자 건강장해 예방에 필요한 비용은 사용이 가능하다고 규정하는바,"],[2,"건설현장 내 작업장 방역을 위한 비용 및 방제관련 제품(보호복, 보호장비 등) 구입비용은 건강장해예방비 항목으로 사용이 가능할 것으로 판단되나, 건설 현장 작업장 외 사무실, 기숙사 등 방역을 위한 비용은 사용이 불가함."]],"(건설산재예방정책과-208, 2024.01.15.)"],[7,6,"건강장해예방비 항목으로 구입 가능한 약품의 종류는",146,[[0,"건강장해예방비 항목으로 구입 가능한 구급약품, 일반의약품 종류에는 어떤 것들이 있는지"]],[[1,"건강장해예방비 항목으로 구입 가능한 구급약품은 「산업안전보건기준에 관한 규칙」 제82조에서 규정하는 구급용구에 한하여 사용이 가능하며, 해당 품목은 아래와 같습니다."],[2,"아 래 -"],[0,"1) 붕대재료ㆍ탈지면ㆍ핀셋 및 반창고"],[0,"2) 외상용 소독약"],[0,"3) 지혈대ㆍ부목 및 들것"],[0,"4) 화상약(고열물체를 취급하는 작업장이나 그 밖에 화상의 우려가 있는 작업장에만 해당)"],[2,"한편, 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제2항제1호에 따라 「(계약예규) 예정가격작성기준」 제19조제3항제11호에서 정하는 의료위생약품대 등 작업조건 유지에 직접 관련되는 복리후생비는 공사원가에 반영토록하고 있어 건강장해예방비 항목으로 사용이 불가함."]],"(2024년 산업안전보건관리비 해설집)"],[7,7,"건강관리실 설치비용을 건강장해예방비 항목으로 사용 가능한지",147,[[0,"보건관리자가 선임된 현장에서 건강관리실 설치 시 해당 비용을 건강장해예방비 항목으로 사용 가능한지"]],[[1,"「산업안전보건법 시행령」 제22조제3항에서는 사업주는 보건관리자가 업무를 원활하게 수행할 수 있도록 권한·시설·장비·예산, 그 밖의 업무수행에 필요한 지원을 해야 한다고 규정하고 있음."],[2,"따라서, 보건관리자의 자격이 「의료법」에 따른 의사 또는 간호사에 해당하는 경우 건강관리실을 설치하는 비용은 건강장해예방비 항목으로 사용이 가능함."]],"(건설산재예방정책과-2064, 2024.07.02.)"],[7,8,"KF94 마스크 구입비용을 건강장해예방비 항목으로 사용 가능한지",148,[[0,"미세먼지 주의보 및 경보 발령 시 KF94 마스크 등 보건마스크 구입에 소요되는 비용을 건강장해예방비 항목으로 사용 가능한지"]],[[1,"「산업안전보건기준에 관한 규칙」 제605조제1호에서는 황사, 미세먼지 (PM-10, PM-2.5)를 포함하여 분진으로 정의하고 있으며, 규칙 제617조제1항 및 규칙 [별표16] 제26호에 따라 「기상법 시행령」 제8조제2항제8호에 따른 황사 경보 발령지역 또는 「대기환경보전법 시행령」 제2조제3항제1호 및 제2호에 따른 미세먼지(PM-10, PM-2.5) 경보발령 지역에서의 옥외 작업 등 분진작업시 사업주는 해당 작업에 종사하는 근로자에게 적절한 호흡용 보호구를 지급하여야 한다고 규정하는바,"],[2,"미세먼지 주의보 및 경보 발령 시 건설현장 옥외 근로자의 호흡기 및 뇌심혈관 질환 등 각종 질병을 예방하기 위하여 KF94 보건마스크를 지급하는 경우라면 동 비용은 건강장해예방비 항목으로 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집)"],[8,1,"시공능력 200위 이내일 경우 토목건축공사업 외 다른 업종은 본사 전담조직 근로자 임금 항목 사용이 가능한지",150,[[0,"당 현장은 시공능력 200위 이내인 토목건축공사로서 토목건축공사업이 아닌 산업환경설비공사 현장의 안전보건관리를 위하여 본사 전담조직을 구성하여 운영할 경우 본사 전담조직의 임금 및 출장비를 현장의 산업안전보건관리비로 사용이 가능한지"]],[[1,"토목건축공사 시공능력 200위 이내의 건설사는 「중대재해처벌법」 제4조 및 같은법 시행령 제4조에 따라 안전·보건업무를 총괄·관리하는 전담조직을 두도록 규정하여 이와 관련된 본사 조직 임금 등은 산업안전보건관리비 사용이 불가함."],[2,"다만, 위에 해당하지 않는 산업환경설비 사업장의 안전‧보건업무를 총괄·관리하기 위해 전담조직을 두는 경우라면 해당 사업장에 계상된 산업안전보건관리비 총액의 20분의 1 범위 내에서 사용이 가능함."]],"(건설산재예방정책과-3428, 2024.10.21.)"],[8,2,"본사 전담조직 임금을 현장별로 나누어 사용 가능한지",151,[[0,"본사 전담조직 임금을 산업안전보건관리비로 사용 가능하다면 본사 관리 현장이 5개일 경우 전담조직에 대한 임금을 5개 현장에서 나누어 사용해야 하는지, 아니면 하나의 현장에서 전체 사용해야 하는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제8호에서 정하고 있는 비용은 「중대재해 처벌 등에 관한 법률」 시행령 제4조제2호 나목에 해당하는 건설 사업자(시공능력 순위 상위 200위 이내)가 아닌 자가 운영하는 사업에서 안전보건 업무를 총괄·관리하는 3명 이상으로 구성된 본사 전담조직에 소속된 근로자의 임금 및 업무 수행 출장비 등을 말하고 있는 것인바,"],[2,"시공능력 순위가 상위 200위를 초과하는 건설사의 경우라면 본사 전담조직의 임금을 산업안전보건관리비로 사용이 가능함."],[2,"다만, 본사 전담 안전조직에 대한 임금을 한 현장에서만 지급 시 산업안전보건관리비의 부족분이 발생할 우려가 있으므로 여러 현장에서 적절하게 배분하여 지급하는 것이 바람직하다고 판단되며 동 조항에 따라 개별 현장에 계상된 산업안전보건관리비 총액의 20분의 1을 초과하지 않는 범위에서만 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집)"],[9,1,"위험성평가 등을 통해 사용할 수 있는 품목이 무엇인지",153,[[0,"각반, 장화, 턱끈 등 품목을 위험성 평가를 통해 노사협의체에서 사용하기로 결정하면 산업안전보건관리비 사용이 가능한지"]],[[1,"원칙적으로 산업안전보건관리비로 사용이 불가하나, 「건설업 산업안전보건 관리비 계상 및 사용기준」 제7조제1항제9호에 따라 개별 건설현장 특성에 따라 유해·위험요인 개선을 위해 필요하다고 판단하여 위험성 평가 등을 통해 노사협의체* 등에서 결정한 경우에는 예외적으로 사용이 가능함"],[3,"* 노사협의체가 없는 현장의 경우에는 「산업안전보건법」 제64조에 따른 안전 및 보건에 관한 협의체에서 결정한 사항"],[2,"따라서, 「건설업 산업안전보건관리비 계상 및 사용기준」에서 정하고 있는 산업안전보건관리비 사용가능 한계를 크게 벗어나지 않고 사회통념상 허용 가능한 범위라면 계상된 산업안전보건관리비의 100분의 15 범위 내에서 해당 건설현장 특성상 근로자 재해예방을 위한 품목에 대하여 사용이 가능할 것임."]],"(건설산재예방정책과-3339, 2024.10.30.)"],[9,2,"위험성 평가 및 노사협의 등을 통해 산업안전보건관리비 사용을 결정하는 절차는",154,[[0,"위험성 평가 또는 유해·위험요인 개선 및 노사협의 등을 통해 산업안전보건관리비 사용을 결정하는 절차에 대해 알고 싶음"]],[[1,"「산업안전보건법」 제36조 위험성평가 또는 「중대재해처벌법시행령」 제4조제3호 유해·위험요인 개선을 통해 발굴한 품목에 대해 「산업안전보건법」에 따른 산업안전보건위원회나 노사협의체에서의 결정한 사항은 산업안전보건관리비를 사용할 수 있음."],[2,"산업안전보건위원회나 노사협의체 등 구성 의무가 없는 120억 원 미만 중소규모 현장의 경우에는 근로자 의견을 들어 「산업안전보건법」 제64조에 따른 안전 및 보건에 관한 협의체에서 결정이 가능하며"],[1,"위험성 평가 등을 통해 결정하는 절차는 아래와 같으며, 계상된 산업안전보건관리비의 100분의 15 범위 내에서 사용이 가능함."],[0,"①산안법 제24조 산업안전보건산안법 제36조 “위험성평가” 위원회에서 사용 결정또는사용가능"],[0,"②산안법 제75조 노사협의체에서품목발굴사용 결정중처법시행령 제4조3호"],[0,"③산안법 제64조 안전 및 보건에 “유해ㆍ위험요인 개선”관한 협의체에서 사용 결정"]],"(2024년 산업안전보건관리비 해설집)"],[9,3,"미인증 보호구 구입비용을 위험성평가 등을 통해 사용 가능한지",155,[[0,"안전인증 대상 보호구가 아닌 미인증 보호구 지급이 필요한 경우 위험성평가 등을 통해 비용 사용이 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제3호 가목에 따라 「산업안전보건법 시행령」 제74조제1항제3호 및 제77조제1항제3호에 따른 보호구에 대하여 구입·수리·관리 등에 소요되는 비용은 보호구 항목으로 사용이 가능함."],[2,"다만, 동 조항에 해당되지 않는 보호구의 경우에는 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제9호에 따라 건설현장 유해·위험 요인 개선을 위해 필요하다고 판단하여 위험성평가 등을 거쳐 산업안전보건위원회 등에서 결정한 경우에는 산업안전보건관리비 총액의 100분의 15 범위 이내로 사용할 수 있을 것임."],[0,"<안전인증 보호구 및 자율안전확인 대상 보호구 항목>"],[0,"<산업안전법 시행령 제74조제1항제3호>"],[3,"※ (안전인증 보호구) 가. 추락 및 감전 위험방지용 안전모 / 나. 안전화 /"],[0,"다. 안전장갑 / 라. 방진마스크 / 마. 방독마스크 / 바. 송기마스크 /"],[0,"사. 전동식 호흡보호구 / 아. 보호복 / 자. 안전대 / 차. 차광 및 비산물 위험방지용 보안경 / 카. 용접용 보안면 / 타. 방음용 귀마개 또는 귀덮개<산업안전법 시행령 제77조제1항제3호>"],[3,"※ (자율안전확인 보호구) 가. 안전모 / 나. 보안경 / 다. 보안면"]],"(건설산재예방정책과-4756, 2023.12.20.)"],[9,4,"방한용품 구입비용을 위험성평가 등을 통해 사용 가능한지",156,[[0,"혹한기에 방한복, 방한모, 방한화, 방한장갑, 목토시, 귀덮개 피복 등을 근로자에게 지급이 필요한 경우 위험성평가 등을 통해 비용 사용이 가능한지"]],[[1,"근로자 피복비용 등은 공사원가 작성시 경비(복리후생비로)로 계상하도록 규정하고 있어 산업안전보건관리비 사용을 원칙적으로 허용하지 않고 있음"],[2,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제2항제1호에서는 「(기재부 예규)예정가격 작성기준」 제19조제3항(경비)에 해당하는 비용은 사용할 수 없도록 규정하고 있음."],[1,"다만, 건설현장 유해·위험 요인 개선을 위해 필요하다고 판단하여 위험성평가 등을 거쳐 산업안전보건위원회 등에서 결정한 경우에는 총액의 100분의 15 범위 내에서 제한적으로 사용할 수 있음."]],"(건설산재예방정책과-273, 2024.01.18.)"],[9,5,"휴게시설 의자 구입비용을 위험성평가 등을 통해 사용 가능한지",157,[[0,"혹서기 또는 혹한기 기간 중에 임시 휴게시설을 설치하는 경우 휴게시설 내에 테이블, 의자 등 설치가 필요한 경우 위험성평가 등을 통해 비용 사용이 가능한지"]],[[1,"온열·한랭질환으로부터 근로자 건강장해를 예방하기 위하여 임시 휴게시설 설치·해체·임대비용 및 냉난방기 임대비용은 건강장해예방비 항목으로 사용이 가능하나,"],[2,"테이블, 의자 등은 복리후생 목적도 포함하고 있어 원칙적으로는 산업안전보건관리비 사용이 불가함."],[2,"다만, 건설현장 유해·위험 요인 개선을 위해 필요하다고 판단하여 위험성평가 등을 거쳐 산업안전보건위원회 등에서 결정한 경우에는 산업안전보건관리비 총액의 100분의 15 범위 내에서 사용할 수 있음."],[3,"* ｢건설업 산업안전보건관리비 계상 및 사용기준｣ 제7조제2항제1호에서는 「(기재부 예규)예정가격 작성기준」 제19조제3항(제11호 : 복리후생비)에 해당하는 비용은 사용할 수 없도록 규정하고 있음."]],"(건설산재예방정책과-2808, 2024.09.03.)"],[10,1,"오후에만 신호수 업무를 한 경우 임금을 안전·보건관리자 임금 항목으로 사용 가능한지",159,[[0,"오전에는 시공업무를 하고, 오후에는 신호수 업무만을 진행하였을 경우 오후 노무비는 안전·보건관리자 임금 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제1호(안전 관리자·보건관리자 임금) 다목에 따라 산업재해 예방 업무만을 수행하는 작업지휘자, 유도자, 신호자 등의 임금전액을 안전·보건관리자 임금 항목으로 사용할 수 있음."],[2,"다만, 시간대별로 구분하여 다른 업무를 병행해서 수행하거나 산업재해 예방 이외의 목적을 일부라도 포함하고 있다면 산업재해 예방 업무만을 수행하는 경우에 해당하지 않아 안전‧보건관리자 임금 항목으로 사용이 불가함."]],"(건설산재예방정책과-3656, 2024.11.27.)"],[10,2,"비계에 설치하는 안전난간의 설치비용을 안전시설비 항목으로 사용 가능한지",160,[[0,"발주자가 계상하는 산업안전보건관리비에 비계에 별도로 설치하는 안전난간의 비용이 포함되어 있는지, 그렇지 않다면 안전난간의 설치 비용을 별도로 산정해야 하는지"]],[[1,"「(계약예규) 예정가격작성기준(기획재정부)」 및 「건설공사 표준품셈(국토 교통부)」에 따라 비계 등 가설비는 공사비 원가계산시 포함하여 작성하도록 하고 있어, 안전난간 설치비용은 산업안전보건관리비 사용이 불가함."],[2,"다만, 근로자 산업재해예방을 위해 안전난간 시설의 보완 등이 필요하여 추가적인 안전시설을 설치하는 경우라면 이에 소요되는 비용은 안전시설비 항목으로 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집)"],[10,3,"승강기 작업용 작업발판 설치비용을 안전시설비 항목으로 사용 가능한지",161,[[0,"승강기 골조작업 시 근로자의 작업을 위한 작업공간에 안전발판을 설치하는 경우 안전시설비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제2항제3호에서는 근로자 재해예방 목적 외 공사수행 등 다른 목적이 포함된 안전발판, 안전통로, 안전계단 등과 같이 명칭에 관계없이 원활한 공사수행을 위한 가설시설 등은 산업안전보건관리비 사용이 불가하도록 정하고 있음"],[2,"작업발판 등의 경우 근로자가 고소작업 시 안전한 작업환경에 도움을 줄 수 있으나, 공사수행을 위한 작업공간을 구성하는 것이 주된 목적이므로 예정가격 작성 기준 등에 따라 공사비에 반영해야 하는 시설로 판단됨."],[1,"귀 질의의 안전발판 또한 승강기 골조작업 시 근로자의 작업을 위한 작업공간의 목적을 포함하고 있는 것으로, 이에 소요되는 비용은 안전시설비 항목으로 사용이 불가함."]],"(2024년 산업안전보건관리비 해설집)"],[10,4,"방화포 구입비용을 안전시설비 항목으로 사용 가능한지",162,[[0,"소방시설 설치 및 관리에 관한 법률 시행령 [별표8]에 해당하는 임시소방시설 중 방화포 설치 의무대상 공사에서 방화포를 안전시설비 항목으로 사용 가능한지"]],[[1,"「소방시설 설치 및 관리에 관한 법률 시행령」 [별표8]에 따라 임시소방시설 설치 의무가 있는 현장에서 방화포 설치 기준에 따라 의무사항 준수를 위해 설치하는 경우에는 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조 제2항제2호에 따라 산업안전보건관리비 사용이 불가하므로, 발주자와 협의하여 공사비에 반영하는 것이 타당함."],[2,"다만, 그 외 용접·용단 등 작업 시 화재 예방 및 근로자 보호 목적을 위하여 추가적으로 설치하는 것이라면 이에 해당하는 비용은 안전시설비 항목으로 사용이 가능함."]],"(2024년 산업안전보건관리비 해설집.)"],[10,5,"도로공사시 교통안전시설물 설치비용을 안전시설비 항목으로 사용 가능한지",163,[[0,"도로현장에서 근로자와 일반차량이 혼재되어 운영되는 경우 교통안전시설물 설치 비용을 안전시설비 항목으로 사용 가능한지"]],[[1,"도로 확·포장공사, 관로공사, 도심지 공사 등에서 공사차량 외의 차량유도, 안내·주의·경고 등을 목적으로 하는 교통안전시설물(공사안내경고 표지판, 차량유도등, 점멸등, 라바콘, 현장경계휀스, PE드럼등) 및 공사수행에 필요한 안전시설물 설치비용은 산업안전보건관리비(안전시설비 항목) 사용이 불가함."],[2,"또한 산업안전보건관리비는 근로자의 재해예방 목적으로만 사용하여야 하며, 타법에 의한 비용으로 사용이 가능한 경우에도 사용이 불가함."],[2,"따라서 귀 질의의 도로현장이 근로자와 일반차량이 혼재되어 운영된다면 동 현장의 교통안전시설은 안전시설비 항목으로 사용이 불가함."],[1,"참고로 도로건설현장의 교통안전시설비 설치비용은 건설기술진흥법상 안전 관리비로 사용하도록 하고 있음."],[0,"< 건설기술진흥법상 안전관리비 사용가능 항목 >"],[3,"※ 「건설공사 안전관리 업무수행 지침(국토교통부)」 [별표7]"],[2,"안전관리비 계상 및 사용기준 제4호(공사장 주변의 통행 안전 및 교통소통을 위한 안전시설의 설치 및 유지관리비용)"],[3,"* PE드럼, PE휀스, 주의표지판, 규제 표지판, 라바콘 등"]],"(2024년 산업안전보건관리비 해설집)"],[10,6,"안전관리자 사무실 설치비용을 안전보건교육비 항목으로 사용이 가능한지",164,[[0,"안전·보건관리자 또는 안전지킴이가 사용하는 가설 사무실, 휴게실 설치 및 운영비를 안전보건교육비 항목으로 사용할 수 있는지"]],[[1,"안전·보건관리자 등 현장근무자를 위한 사무실 등의 공간은 「(계약예규) 예정 가격 작성기준」 제19조제3항제8호에 따르면 공사원가 계산시 경비로 계상 하도록 규정하고 있어 산업안전보건관리비 사용이 불가함."],[2,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제2항제1호에서는 「(기재부 예규)예정가격 작성기준」 제19조제3항(경비)에 해당하는 비용은 사용할 수 없도록 규정하고 있음."]],"(건설산재예방정책과-121, 2025.01.09.)"],[10,7,"교육시 점심식사 비용을 안전보건교육비 항목으로 사용 가능한지",165,[[0,"현장 근로자를 대상으로 산업재해 예방 목적의 안전보건교육을 실시하고, 점심식사를 제공할 경우 비용을 안전보건교육비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제5호에 따라 현장 근로자를 대상으로 실시하는 안전보건교육 시 교육에 참석한 근로자를 대상으로 지급하는 음료의 경우 안전보건교육비 항목으로 사용이 가능할 것이나, 중식 등은 안전보건교육비 항목으로 사용이 불가함."]],"(건설산재예방정책과-621, 2025.02.25.)"],[10,8,"간호사 보수교육 비용을 안전보건교육비 항목으로 사용 가능한지",166,[[0,"의료법 시행규칙 제20조(보수교육)에 따른 간호사 보수교육 비용을 안전보건교육비 항목으로 사용 가능한지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제5호 나목에 따라 산업재해 예방이 주된 목적인 교육을 실시하기 위해 소요되는 비용은 안전보건교육비로 항목으로 사용이 가능하다고 규정하고 있으나,"],[2,"귀 질의의 간호사 보수교육의 경우 건설현장 산업재해를 예방하기 위한 목적이 아닌 간호사 자격유지를 위한 필수적인 교육으로 판단되어 이에 소요되는 비용은 안전보건교육비 항목으로 사용이 불가함."]],"(건설산재예방정책과-629, 2024.02.19.)"],[10,9,"휴게시설 설치비용을 건강장해예방비 항목으로 사용 가능한지",167,[[0,"근로자 쉼터 목적으로 컨테이너를 구입하는 경우 건강장해예방비 항목으로 사용 가능한지"]],[[1,"휴게시설은 공사원가 작성시 경비(가설비)로 계상하도록 규정하고 있어 산업안전보건관리비 사용을 원칙적으로는 허용을 하지 않고 있음"],[2,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제2항제1호에서는 「(기재부 예규)예정가격 작성기준」 제19조제3항(경비)에 해당하는 비용은 사용할 수 없도록 규정하고 있음."],[1,"다만, 휴게시설을 갖춘 경우 온도, 조명 설치·관리 기준을 준수하기 위해 소요되는 비용은 사용이 가능하며,"],[2,"온열·한랭질환으로부터 근로자 건강장해를 예방하기 위하여 컨테이너를 임대하는 경우에는 임대비용은 사용이 가능함."]],"(건설산재예방정책과-226, 2024.01.15.)"],[10,10,"사다리 구입비용을 노사협의체 등에서 결정시 산업안전보건관리비 사용이 가능한지",168,[[0,"정보통신공사업에서 경량이동식 A형 사다리 제작·구입 비용을 위험성 평가 및 노사협의체를 통하여 결정하면 구입비용을 산업안전보건관리비로 사용할 수 있는지"]],[[1,"산업안전보건관리비는 「건설업 산업안전보건관리비 계상 및 사용기준」 제2조제1항에 따라 근로자의 산업재해 예방을 위하여 건설공사 현장에서 직접 사용되는 비용으로 정의하고 있음."],[2,"「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제1항제9호에서 노사 간 자율결정 항목에 대해 산업안전보건관리비를 사용할 수 있도록 하였다 하더라도 건설공사 수행을 위한 작업도구로 활용되는 A형 사다리 등의 제작·구입 비용까지 산업안전보건관리비를 사용하는 것은 「건설업 산업안전보건관리비 계상 및 사용기준」에서 정하고 있는 사용가능 한계를 크게 벗어난 것으로 보아야 할 것임."]],"(건설산재예방정책과-2934, 2023.7.25.)"],[11,1,"공정률에 따라 사용기준을 의무적으로 준수해야 하는지",170,[[0,"공정률에 따라 의무적으로 사용기준에 맞게 산업안전보건관리비를 사용해야 하는지, 만약 사용기준 이하로 사용할 경우 감액 조치하여야 하는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 [별표3]에서는 공정률에 따라 산업안전보건관리비 사용기준을 준수하도록 하고 있음."],[2,"예를 들어 공정률이 89%일 경우 산업안전보건관리비의 70% 이상을 사용하면 되고, 공정률이 91%일 경우에는 산업안전보건관리비의 90% 이상을 사용하면 되는 것임."],[2,"참고로 동 규정은 처벌 규정은 없으며, 사용기준 이하로 사용한다고 하여 감액 등의 조치는 불가함."]],"(2024년 산업안전보건관리비 해설집)"],[11,2,"관계수급인도 산업안전보건관리비 사용이 가능한지",171,[[0,"하도급을 받은 업체가 산업안전보건관리비를 지급 받아 사용이 가능한지"]],[[1,"「산업안전보건법 시행규칙」 제89조제1항 및 「건설업 산업안전보건관리비 계상 및 사용기준」 제7조제4항에 따라 건설공사 도급인은 도급금액 또는 사업비에 계상된 산업안전보건관리비의 범위에서 그의 관계수급인에게 해당 사업의 위험도를 고려하여 적정하게 산업안전보건관리비를 지급하여 사용하게 할 수 있다고 규정하고 있는바,"],[2,"귀 질의와 같이 관계수급인이 동 고시 제7조(사용기준)에 따라 적법하게 사용한 경우라면 해당 내역을 발주자에게 제출하여 인정받을 수 있을 것임."]],"(건설산재예방정책과-2480, 2024.08.02.)"],[12,1,"공동도급 현장의 산업안전보건관리비 정산 방법은",173,[[0,"공동도급으로 ‘갑’사 51%와 ‘을’사 49% 지분으로 공동이행 중인데 산업안전보건관리비를 어떻게 정산하는지"]],[[1,"「산업안전보건법」 및 「건설업 산업안전보건관리비 계상 및 사용기준」에 공동도급에 따른 산업안전보건관리비의 정산 방법 및 절차 등에 대해서는 별도로 정하고 있지 않으나, 발주자로부터 공동도급을 받은 경우에는 산업안전보건관리비 총액 범위에서 갑, 을사의 지분율 또는 계약내용에 따라 정산이 가능할 것임."]],"(건설산재예방정책과-3034, 2023.08.01.)"],[12,2,"산업안전보건관리비를 초과 사용시 정산이 가능한지",174,[[0,"현장에 계상된 산업안전보건관리비를 초과 사용한 경우 정산을 받을 수 있는지"]],[[1,"「산업안전보건법」 및 「건설업 산업안전보건관리비 계상 및 사용기준」에서는 초과 사용한 산업안전보건관리비 정산과 관련된 내용은 별도로 규정하고 있지 않으므로, 초과 사용에 대한 정산 여부는 발주자와 도급인이 관계 계약 법령 등을 참고하여 협의 처리하여야 할 것임."]],"(건설산재예방정책과-326, 2023.1.19.)"],[13,1,"사용내역 확인시 공사시작 시점을 언제로 보아야 하는지",176,[[0,"공사 시작 후 6개월마다 산업안전보건관리비 사용내역을 확인 받아야 한다고 하는데 공사 시작을 언제로 보는지"]],[[1,"「건설업 산업안전보건관리비 계상 및 사용기준」 제9조에서는 도급인은 산업안전보건관리비 사용내역에 대하여 공사 시작 후 6개월마다 1회이상 발주자 또는 감리자의 확인을 받아야 한다고 규정하고 있음."],[1,"귀 사에서 도급받은 공사가 실질적으로 시작되는 시점, 즉 근로자들이 투입되어 해당 근로자에 대한 산업재해 예방 필요성이 있다면 산업안전보건관리비를 사용할 수 있을 것이며, 이후 6개월 주기로 사용 내역을 확인 받으면 될 것으로 판단됨."]],"(건설산재예방정책과-410, 2024.01.29.)"],[13,2,"안전용품을 사용전에 반드시 감리자 검수를 받아야 하는지",177,[[0,"산업안전보건관리비 사용내역을 6개월마다 1회이상 감리자에게 확인을 받도록 하고 있는데, 안전용품에 대해서도 감리자가 사용전에 반드시 검수(날인 등)해야 하는지"]],[[1,"발주자 등은 산업안전보건관리비의 목적 외 사용 등을 방지하고 효율적인 사용을 유도하기 위하여 「건설업 산업안전보건관리비 계상 및 사용기준」 제9조에 따라 공사시작 후 6개월마다 1회 이상 확인을 받도록 규정하고 있음."],[1,"귀 질의의 안전용품 반입 시 감리인의 검수 및 날인 여부 등과 같이 세부적인 사안에 대해서는 별도로 정하고 있지 않으나, 작업상황 등을 고려하여 건설공사 발주자, 감리자 및 도급인이 자율적으로 결정할 사안으로 판단됨"],[2,"다만, 산업안전보건관리비 확인을 이유로 필요한 사용시점을 늦추게 하거나 적법한 사용을 제한해서는 안 될 것으로 판단됨."]],"(2024년 산업안전보건관리비 해설집)"],[14,1,"차수공사에 대한 안전관리자 선임 기준은",179,[[0,"차수공사, 연차공사 등에 대한 안전관리자 선임 기준이 되는 공사금액을 차수 공사금액으로 적용하면 되는지"]],[[1,"원칙적으로 차수공사 등 연차공사의 경우 전체공사의 총공사금액을 적용함."]],"(건설산재예방정책과-2969, 2022.9.16.)"],[14,2,"공사기간 특례 적용시 안전관리자 선임 수는",180,[[0,"총공사금액이 1,969억 원, 도급인(원청) 공사금액 1,716억 원, 관계수급인A 114억 원, 관계수급인B 139억 원일 때 공사기간 특례의 안전관리자 선임 수는"]],[[1,"원칙적으로는 관계수급인A, B는 자신이 도급받은 공사금액에 따라 각각 안전관리자를 선임해야 하며, 도급인(원청)은 총 공사금액에서 관계수급인 A,B 의 공사금액을 제외한 공사금액(1,716억 원)에 따라 안전관리자를 선임해야 함."],[2,"따라서, 현재 도급인은 안전관리자 3명(산업안전지도사등 1명 포함) 선임하고, 관계수급인 A,B가 각각 안전관리자 1명씩을 선임하여야 함."],[1,"다만, 전체 공사기간 중 전·후 15인 공사기간 특례 적용 시 도급인은 안전관리자 2명 이상 선임하고, 관계수급인의 경우는 해당 공사가 종료될 때 까지 안전관리자를 선임하여야 함."]],"(건설산재예방정책과-2765, 2023.7.17.)"],[14,3,"공사기간 중 전·후 15에 해당하는 기간은",181,[[0,"공사기간 중 전·후 15에 해당하는 기간’은 구체적으로 언제로 봐야 하는지"]],[[1,"「산업안전보건법 시행령」 [별표3]의 ‘공사기간 중 전·후 15에 해당하는 기간’에서 말하는 공사기간은 일반적으로 도급계약서상 명시된 공사기간을 말하며,"],[2,"예를 들어 공사기간이 ’22.1.1.~’22.12.31.인 건설공사의 경우 ‘공사기간 중 전 15’에 해당하는 기간은 1년 365일 중 55일인 ’22.1.1.~’22.2.24.’로 보면됨."]],"(건설산재예방정책과-3560, 2022.10.26.)"],[14,4,"도급인이 대신하여 관계수급인의 안전관리자 선임이 가능한지",182,[[0,"공사금액 600억원 인 경우, A협력사 하도급 공사금액이 300억원 일때 도급사에서 선임하여야 하는 안전관리자 수는"]],[[1,"｢산업안전보건법 시행령｣ 제16조제1항 내지 제3항 및 별표3에 따라 원칙적으로 관계수급인 A는 도급받은 공사금액이 100억원 이상이므로, 자신이 도급받은 공사금액(300억원)에 따라 안전관리자를 선임해야 하며,"],[2,"도급인(원청)은 총공사금액(600억원)에서 관계수급인A 공사금액을 제외한 공사금액(300억 원)에 따라 안전관리자를 선임해야 함."],[1,"다만, 「산업안전보건법 시행령」 제16조제5항 및 시행규칙 제10조에 따라"],[0,"① 도급인이 총 공사금액에서 관계수급인A의 공사금액을 제외한 공사금액에 따라 안전관리자(즉, 자신이 선임해야 할 안전관리자)를 선임하고, ② 도급인이 추가로 관계수급인A의 공사금액에 따른 안전관리자를 선임하면,"],[2,"관계수급인 A는 자신의 공사금액에 따른 안전관리자를 선임하지 않을 수 있음."]],"(건설산재예방정책과-2773, 2023.7.17.)"],[14,5,"안전관리자를 공동으로 선임이 가능한지",183,[[0,"50억원 이상의 공사 현장마다 안전관리자를 채용하는 것은 안전관리자 인건비가 부담되는데 한명의 안전관리자가 여러 시공현장의 안전관리를 할 수 없는지"]],[[1,"｢산업안전보건법 시행령｣제16조제4항에 따라 같은 사업주가 경영하는 둘 이상의 사업장에 1명의 안전관리자를 공동으로 선임할 수 있으나,"],[2,"공사금액이 120억원(토목공사 150억원) 이내면서 ① 같은 시·군·구(자치구) 지역에 소재하는 경우, ② 사업장 간의 경계를 기준으로 15킬로미터 이내에 소재하는 경우라면 1명의 안전관리자를 공동으로 선임할 수 있음."]],"(건설산재예방정책과-412, 2024.01.29.)"],[14,6,"여러개 현장이 동일지역에 있는 경우 하나의 사업장으로 보고 안전관리자를 선임해도 되는지",184,[[0,"∙A제조업체 ○○○공장내에서 설비의 교체 및 추가 설치공사를 진행하는 건설업체∙설비의 교체 및 추가 설치공사는 건별로 계약이 체결되어 진행"],[2,"1년에 30건 정도의 공사계약이 체결"],[2,"10~20건의 공사가 동시에 진행∙공사기간은 계약 건별로 서로 상이(최소 1개월~10개월 등)∙30건의 공사금액은 건 별 1억 원 미만~ 40억 원∙30건의 계약된 총공사금액의 합은 900억 원∙각각의 공사는 ○○○ 공장의 울타리 안에서(시간적, 장소적으로 동일한 장소) 동일한 현장관리 조직이 작업을 수행30건의 계약공사를 ○○○공장 안에서 동일한 시공사, 동일한 공사조직이 공사를 수행하고 있는 경우 하나의 사업장으로 보고 안전관리자를 선임하는 등 관리를 해야하는지"]],[[1,"사업장의 개념은 주로 장소적 관념에 따라 결정되는 것으로 장소적으로 분산되어 있으면 별개의 사업장으로 보는 것이 원칙이나, 장소적으로 서로 인접하면서 동일한 공사 조직 및 체계하에서 시공되고 있는 경우라면 이를 하나의 사업장으로 보고 있음."],[1,"다만, 동일한 장소라 할지라도 노무관리 등이 명확하게 구분되고 규모· 조직·운영·업무처리 능력 등을 감안할 때 하나의 사업장이라고 말할 정도의 독립성이 있는 경우 별개의 사업장으로 보아야 할 것임."],[2,"따라서, 귀 질의와 같이 동일한 장소 내에 소재하여 동일한 시공사, 공사 조직으로 공사가 수행되는 경우라면 하나의 사업장으로 간주하여 관리하여야 될 것으로 판단됨."]],"(건설산재예방정책과-1125, 2024.04.01.)"],[14,7,"’21년 착공 공사의 경우 종전 규정을 적용하여 안전관리자 선임 면제 가능한지",185,[[0,"∙공사 계약 금액 : 65억∙최초 계약 일자 : 2021년 07월 19일∙1차 착공일 : 2021년 9월 08일∙공사 중지 : 2021년 9월 30일 ~ 2022년 3월 13일∙2차 착공일 : 2022년 3월 14일 ~ 현재2021년 9월 착공 시 공사 금액은 65억이었으나, 설계변경 등으로 인하여 2023년 8월 88억 원으로 변경되었음. 상기 내용에 따라 착공일 기준 종전 규정 적용 시 안전관리자 선임 대상은 아니라고 판단되는데 안전관리자를 선임해야 하는지"]],[[1,"’20.1.16. 시행된 산업안전보건법에 따라 안전관리자 선임대상 건설공사는 착공일 기준으로 ’20.7.1.부터 공사금액 100억원 이상, ’21.7.1.부터 공사금액 80억원 이상, ’22.7.1.부터 공사금액 60억원 이상, ’23.7.1.부터 공사금액 50억원 이상으로 단계적으로 확대되었음."],[2,"따라서 귀 현장의 경우 ’21.7.19. 착공하여 이후 80억 원 이상으로 계약변경된 경우라면 변경 시점을 기준으로 안전관리자를 선임하여야 할 것임."]],"(건설산재예방정책과-4114, 2023.10.27.)"],[14,8,"동절기 휴식기간 안전관리자 선임을 해지할 수 있는지",186,[[0,"150억원 미만 토목공사 현장의 12월~2월 동절기 휴식기간에 해당 현장 안전관리자의 선임을 해지 후 다른 현장에 선임할 수 있는지"]],[[1,"해당 건설공사를 진행하면서 안전조치를 하여 보호할 근로자가 있는 기간 동안 안전관리자는 선임해야 하는바, 원칙적으로 공사중지 등 작업이 이루어지지 않는 기간에는 안전관리자가 없어도 될 것으로 보임. 하지만, 현장 내 정리정돈, 순회점검 등으로 안전조치를 하여 보호할 근로자가 출력한다면 안전관리자의 선임(유지)이 계속 필요하다고 판단됨."]],"(건설산재예방정책과-152, 2024.1.11.)"],[14,9,"시운전 시 안전관리자를 선임하고 해야 하는지",187,[[0,"건설공사 종료 후 ‘차량 시운전’ 등의 공정만 진행될 경우 안전관리자를 선임해야 하는지"]],[[1,"안전관리자의 선임은 도급계약서上 공사기간 중 선임해야 하며, 건설공사가 종료된 상태에서 건설공사와 무관한 ‘차량 시운전’ 등의 공정만 진행될 경우 안전관리자 선임할 필요는 없다고 판단됨."],[1,"다만, 공사 준공(종료) 등이 도급계약서와 다른 경우 통상 사업주가 해당 건설공사를 진행하면서 안전조치를 하여 보호할 근로자가 있는 기간에는 도급계약서上 공사기간 종료와 상관없이 안전관리자를 선임해야 할 것으로 판단됨."]],"(건설산재예방정책과-4302, 2022.12.20.)"],[14,10,"안전관리자가 소방안전관리자 업무 겸직이 가능한지",188,[[0,"건설현장 안전관리자가 소방 안전관리자 자격이 있는 경우 겸직을 할 수 있는지"]],[[1,"「산업안전보건법」 제17조제3항 및 같은법 시행령 제16조제2항에 따라 공사금액이 120억원(토목공사 150억원) 이상인 공사의 안전관리자는 같은 법 시행령 제18조제1항에서 정하는 업무만 전담을 하도록 하고 있음."],[2,"따라서, 공사금액이 120억원(토목공사 150억원) 이상인 경우라면 소방 안전관리자 업무 겸직은 불가하며, 이 규모 미만의 건설현장 안전관리자는 업무수행에 지장이 없는 범위내에서 다른 업무수행은 가능함."],[2,"다만, 소방안전관리자의 해당 업무 겸직 여부 등은 해당 법률 소관 부처인 소방청에 별도 문의가 필요함."]],"(건설산재예방정책과-1424, 2023.04.10.)"],[14,11,"전담 안전관리자가 보건관리자 업무 겸직이 가능한지",189,[[0,"당 현장은 공사금액이 120억원 이상 800억원 미만에 해당되어 보건관리자 선임 대상은 아니나, 안전관리업무만을 전담하고 있는 안전관리자가 보건관리자 업무를 겸임할 수 있는지"]],[[1,"「산업안전보건법」 제17조제3항 및 같은법 시행령 제16조제2항에 따라 공사금액이 120억원(토목공사 150억원) 이상인 공사의 안전관리자는 같은 법 시행령 제18조제1항에서 정하는 업무만 전담을 하도록 하고 있음."],[2,"따라서, 공사금액이 120억원(토목공사 150억원) 이상인 경우라면 보건관리자 업무 겸직은 불가함."]],"(건설산재예방정책과-1125, 2024.09.11.)"]]};
+
+/* ── 시작·종료 시각 입력 (교육·회의·TBM 공통) ── */
+function timeMin(t) { if (!t) return null; const p = t.split(':'); return (+p[0]) * 60 + (+p[1]); }
+function timeDiff(s, e) { const a = timeMin(s), b = timeMin(e); return (a === null || b === null) ? null : b - a; }
+function fmtDur(m) { return m >= 60 ? Math.floor(m / 60) + '시간' + (m % 60 ? ' ' + (m % 60) + '분' : '') : m + '분'; }
+function timeRangeText(s, e) { const d = timeDiff(s, e); return s && e ? `${s}~${e}` + (d > 0 ? ` (${fmtDur(d)})` : '') : ''; }
+function timePairShow(sId, eId, outId) {
+  const s = document.getElementById(sId).value, e = document.getElementById(eId).value, out = document.getElementById(outId);
+  if (!out) return;
+  const d = timeDiff(s, e);
+  if (d === null) { out.className = 'dur-text'; out.textContent = '💡 시작 시각을 넣으면 종료 시각도 같은 시각으로 채워집니다. 종료 시각만 고쳐 주세요.'; }
+  else if (d <= 0) { out.className = 'dur-text bad'; out.textContent = d === 0 ? '⚠️ 종료 시각을 실제 마친 시각으로 고쳐 주세요' : '⚠️ 종료 시각이 시작 시각보다 빠릅니다'; }
+  else { out.className = 'dur-text ok'; out.textContent = '⏱ 소요 시간 ' + fmtDur(d); }
+}
+function timePairStart(sId, eId, outId) {
+  const sEl = document.getElementById(sId), eEl = document.getElementById(eId);
+  // 종료가 비었거나, 자동으로 채운 값이거나, 새 시작보다 빠르면 → 시작과 같은 시각으로
+  if (sEl.value && (!eEl.value || eEl.dataset.auto === '1' || timeDiff(sEl.value, eEl.value) < 0)) { eEl.value = sEl.value; eEl.dataset.auto = '1'; }
+  timePairShow(sId, eId, outId);
+}
+function timePairEnd(sId, eId, outId) { document.getElementById(eId).dataset.auto = ''; timePairShow(sId, eId, outId); }
+function timePairSet(sId, eId, outId, s, e) {
+  document.getElementById(sId).value = s || ''; const eEl = document.getElementById(eId); eEl.value = e || ''; eEl.dataset.auto = '';
+  timePairShow(sId, eId, outId);
+}
+
+/* ══════════════ 산업안전보건관리비 질의회시 검색 ══════════════
+   출처: 「건설업 산업안전보건관리비 해설 및 질의회시집」(2025.6, 2025.2.12 고시 개정 반영)
+   본문은 해설집 원문을 그대로 옮긴 것이며(줄바꿈만 화면 폭에 맞게 이음), 분류는 해설집 목차를 따름 */
+GW_DATA.cats.push(['r1','참고 공문','혹서기 공문']);
+GW_DATA.items.push([15, "공문", "혹서기 산업안전보건관리비 사용가능 항목 확대 알림 (이온음료·휴게시설·아이스조끼 등)", null, [[0, "수신 수신자 참조 (경유)"], [0, "제목 혹서기 산업안전보건관리비 사용가능 항목 확대 알림"], [0, "1. 관련근거"], [0, "가. 「산업안전보건법」 제72조(건설공사 등의 산업안전보건관리비 계상 등) 및 같은 법 시행규칙 제89조(산업안전보건관리비의 사용)"], [0, "나. 「건설업 산업안전보건관리비 계상 및 사용기준(고용노동부 고시 제2025-11호)」"], [0, "2. 우리 부에서는 매년 혹서기에 근로자 온열질환 예방을 위한 품목 중 '분말형태의 이온음료'에 한정하여 '근로자 건강장해예방비 등'으로 산업안전보건관리비 사용을 허용하였으나, 건설업체 의견 등을 반영하여 금년도 6월부터 액상 형태의 이온음료도 산업안전보건관리비로 사용할 수 있도록 아래와 같이 확대하였음을 알려드립니다."], [0, "- 혹서기 사용가능 품목 -"], [0, "[건설업 산업안전보건관리비 계상 및 사용기준(고용노동부 고시 제2025-11호, 2025.2.12)] 6. 근로자 건강장해예방비 등 / 사용기간 : 현장여건에 따라 적절한 시기"], [0, "가. 법·영·규칙에서 규정하거나 그에 준하여 필요로 하는 각종 근로자의 건강장해 예방에 필요한 비용 → 사용가능품목: 개인 단위로 지급하는 생수, 식용소금, 식염포도당, 분말형태의 이온음료 / 비고: 산업안전보건기준에 관한 규칙 제571조 적용"], [0, "바. 온열·한랭질환으로부터 근로자 건강장해를 예방하기 위한 임시 휴게시설 설치·해체·임대비용 및 냉·난방기기의 임대비용 → 사용가능품목: 천막, 텐트 등 간이 휴게시설(구매·설치 및 해체비용), 컨테이너(임대비용) / 비고: 산업안전보건기준에 관한 규칙 제567조제2항 적용"], [0, "9. 법 제36조에 따른 위험성평가 또는 「중대재해 처벌 등에 관한 법률 시행령」 제4조제3호에 따라 유해·위험 요인 개선을 위해 필요하다고 판단하여 법 제24조의 산업안전보건위원회 또는 법 제75조의 노사협의체에서 사용하기로 결정한 사항 → 사용가능품목: 액상 형태의 이온음료, 냉장고·냉동고·제빙기 임대비용, 아이스조끼, 쿨토시 등 / 비고: 산업안전보건관리비 총액의 100분의 15범위 내에서 사용 가능"]], [], "고용노동부 공문 (참조용 · 현행 여부는 관할 관서에 확인)"]);
+let gwCat = null, gwQuery = '', gwOpen = {}, gwTimer = null;
+const gwNorm = s => (s || '').replace(/\s+/g, '');
+const GW_TXT = GW_DATA.items.map(it => gwNorm([it[2]].concat(it[4].map(p => p[1]), it[5].map(p => p[1]), [it[6]]).join('')));
+const GW_TITLE_TXT = GW_DATA.items.map(it => gwNorm(it[2]));
+function gwTerms(q) { return (q || '').trim().split(/\s+/).map(gwNorm).filter(Boolean); }
+function gwRegex(terms) {
+  if (!terms.length) return null;
+  const esc = c => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(terms.map(t => Array.from(t).map(esc).join('\\s*')).join('|'), 'g');
+}
+function gwHl(text, re) {
+  if (!re) return escapeHtml(text);
+  let out = '', last = 0, m; re.lastIndex = 0;
+  while ((m = re.exec(text)) !== null) {
+    if (!m[0]) { re.lastIndex++; continue; }
+    out += escapeHtml(text.slice(last, m.index)) + '<mark>' + escapeHtml(m[0]) + '</mark>';
+    last = m.index + m[0].length;
+  }
+  return out + escapeHtml(text.slice(last));
+}
+function openGwanri() {
+  gwCat = null; gwQuery = ''; gwOpen = {};
+  const inp = document.getElementById('gwSearch'); if (inp) inp.value = '';
+  renderGwanri();
+  goScreen('scGw');
+}
+function gwOnInput(v) {
+  clearTimeout(gwTimer);
+  gwTimer = setTimeout(() => { gwQuery = v; gwOpen = {}; renderGwanri(); }, 120);
+}
+function gwClear() { const i = document.getElementById('gwSearch'); i.value = ''; gwQuery = ''; gwOpen = {}; renderGwanri(); i.focus(); }
+function gwSetCat(id) { gwCat = (gwCat === id ? null : id); gwOpen = {}; renderGwanri(); }
+function gwToggle(i) {
+  gwOpen[i] = !gwOpen[i];
+  const el = document.getElementById('gwi_' + i); if (el) el.classList.toggle('open', !!gwOpen[i]);
+}
+const gwPg = it => it[3] === null ? '고용노동부 공문' : '해설집 ' + it[3] + '쪽';
+function gwBody(it, re) {
+  const para = p => {
+    const t = gwHl(p[1], re);
+    return p[0] === 1 ? `<div class="gw-p gw-p1"><span class="gw-bul">○</span><span>${t}</span></div>`
+         : p[0] === 2 ? `<div class="gw-p gw-p2"><span class="gw-bul">–</span><span>${t}</span></div>`
+         : p[0] === 3 ? `<div class="gw-p gw-p3">${t}</div>`
+         : `<div class="gw-p">${t}</div>`;
+  };
+  if (it[3] === null) return `<div class="gw-q" style="margin-top:10px">${it[4].map(para).join('')}</div><div class="gw-cite">${gwHl(it[6], re)}</div>`;
+  return `<div class="gw-q"><div class="gw-lbl">질의</div>${it[4].map(para).join('')}</div>
+    <div class="gw-a"><div class="gw-lbl">회시</div>${it[5].map(para).join('')}</div>
+    <div class="gw-cite">${it[6] ? gwHl(it[6], re) + '<br>' : ''}<b class="gw-pg">📖 ${gwPg(it)}</b></div>`;
+}
+function gwSnippet(it, re) {
+  if (!re) return '';
+  for (const p of it[4].concat(it[5])) {
+    re.lastIndex = 0; const m = re.exec(p[1]);
+    if (m) {
+      const a = Math.max(0, m.index - 22), b = Math.min(p[1].length, m.index + m[0].length + 38);
+      return (a > 0 ? '…' : '') + gwHl(p[1].slice(a, b), re) + (b < p[1].length ? '…' : '');
+    }
+  }
+  return '';
+}
+function renderGwanri() {
+  const terms = gwTerms(gwQuery), re = gwRegex(terms);
+  const cats = GW_DATA.cats;
+  // 분류 칩
+  const cnt = {}; GW_DATA.items.forEach(it => { cnt[it[0]] = (cnt[it[0]] || 0) + 1; });
+  document.getElementById('gwChips').innerHTML =
+    `<button type="button" class="gw-chip ${gwCat === null ? 'on' : ''}" onclick="gwSetCat(null)">전체 ${GW_DATA.items.length}</button>` +
+    cats.map((c, ci) => `<button type="button" class="gw-chip ${c[0] === 's9' ? 'no' : c[0] === 's8' ? 'yes' : ''} ${gwCat === ci ? 'on' : ''}" onclick="gwSetCat(${ci})">${escapeHtml(c[2])} ${cnt[ci] || 0}</button>`).join('');
+  // 목록
+  let idxs = GW_DATA.items.map((_, i) => i).filter(i => (gwCat === null || GW_DATA.items[i][0] === gwCat) && terms.every(t => GW_TXT[i].includes(t)));
+  if (terms.length) idxs.sort((a, b) => (GW_TITLE_TXT[b] && terms.every(t => GW_TITLE_TXT[b].includes(t)) ? 1 : 0) - (GW_TITLE_TXT[a] && terms.every(t => GW_TITLE_TXT[a].includes(t)) ? 1 : 0) || a - b);
+  document.getElementById('gwCount').textContent = terms.length || gwCat !== null ? `${idxs.length}건 (전체 ${GW_DATA.items.length}건 중)` : `질의회시 ${GW_DATA.items.length - 1}건 · 참고 공문 1건`;
+  const autoOpen = terms.length > 0 && idxs.length <= 3;
+  let html = '', lastCat = -2;
+  idxs.forEach(i => {
+    const it = GW_DATA.items[i];
+    if (!terms.length && gwCat === null && it[0] !== lastCat) { html += `<div class="gw-grp ${cats[it[0]][0] === 's9' ? 'no' : cats[it[0]][0] === 's8' ? 'yes' : ''}">${escapeHtml(cats[it[0]][1])} · ${escapeHtml(cats[it[0]][2])}</div>`; }
+    lastCat = it[0];
+    const open = gwOpen[i] || autoOpen;
+    const inTitle = terms.length && terms.every(t => GW_TITLE_TXT[i].includes(t));
+    const snip = terms.length && !inTitle ? gwSnippet(it, re) : '';
+    html += `<div class="gw-item ${open ? 'open' : ''} ${cats[it[0]][0] === 's9' ? 'no' : cats[it[0]][0] === 's8' ? 'yes' : ''}" id="gwi_${i}">
+      <button type="button" class="gw-head" onclick="gwToggle(${i})">
+        <span class="gw-meta">${escapeHtml(cats[it[0]][2])} · ${gwPg(it)}</span>
+        <span class="gw-title">${gwHl(it[2], re)}</span>
+        ${snip ? `<span class="gw-snip">${snip}</span>` : ''}
+        <span class="gw-arr">›</span>
+      </button>
+      <div class="gw-body">${gwBody(it, re)}</div></div>`;
+  });
+  if (!idxs.length) html = `<div class="empty-state"><div class="icon">🔎</div><p>찾는 질의가 없습니다.<br>다른 단어(예: 안전화, 신호수, 휴게시설)로 검색해 보세요.<br>이 해설집에 실린 질의회시만 검색됩니다.</p></div>`;
+  document.getElementById('gwList').innerHTML = html;
+}
+
 /* ══════════════ INIT ══════════════ */
 // PWA 서비스워커 등록 — GitHub Pages 등 정식 웹 호스팅에서 열었을 때만 동작.
 // 로컬 파일로 그냥 열거나 sw.js가 없는 환경에서는 조용히 무시됨 (에러 방지)
@@ -8527,7 +8756,12 @@ function renderWeatherCard() {
            : `<div class="wx-tip" style="margin-top:6px;">현장에 들어가서 오늘 점검의 <b>'폭염 관리'</b>를 선택하세요.</div>`);
     el.className = 'wx-card hot';
   } else {
-    hideCard(); return;   // 폭염이 아니면 아무것도 보여주지 않음
+    // 폭염이 아닐 때는 숫자만 한 줄로 (대상 아님 같은 문구는 없음)
+    body = `<div class="wx-row wx-mini"><div class="wx-icon">🌡</div><div class="wx-info">
+      <div class="wx-desc wx-nums" style="margin-top:0;">체감 <b>${Math.round(w.feels)}℃</b> · 기온 <b>${Math.round(w.t)}℃</b>${w.rh != null ? ' · 습도 <b>' + Math.round(w.rh) + '%</b>' : ''}</div>
+      <div class="wx-desc" style="margin-top:1px;font-size:12px;">${wxHm(w.at)} 기준${stale ? ' (오래된 정보)' : ''}</div></div>
+      <button class="wx-refresh" onclick="wxEnableByTap()" aria-label="날씨 새로고침">↻<small>새로</small></button></div>`;
+    el.className = 'wx-card wx-plain';
   }
   el.innerHTML = body;
 }
@@ -8621,10 +8855,11 @@ document.addEventListener('visibilitychange', () => {
 <div class="preset-modal-backdrop" id="presetModal">
   <div class="preset-modal">
     <div class="preset-modal-header">
-      <h3>📋 KOSHA 기준 위험요인 선택</h3>
+      <h3>📋 위험요인 예시 선택</h3>
       <button class="modal-close" onclick="closePresetModal()">✕<small>닫기</small></button>
     </div>
     <div class="preset-modal-body" id="presetModalBody"></div>
+    <div style="padding:8px 14px;font-size:12px;line-height:1.6;color:var(--c-muted);border-top:1px solid var(--c-border);">※ <b>(규칙 제○조)</b>가 붙은 항목은 산업안전보건기준에 관한 규칙에 근거한 사항입니다. 붙지 않은 항목은 <b>권고사항</b>(KOSHA 자료 등을 참고한 예시)이며 원문과 다를 수 있으니 현장 여건에 맞게 수정하세요.</div>
     <div class="preset-modal-footer">
       <button class="btn btn-primary" onclick="applyPresets()">선택한 위험요인 적용</button>
     </div>
@@ -8642,6 +8877,30 @@ document.addEventListener('visibilitychange', () => {
     <div class="preset-modal-footer">
       <button class="btn btn-primary" id="initialBulkApply" onclick="applyInitialBulk()">공사 종류를 먼저 고르세요</button>
     </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SCREEN GW — 산업안전보건관리비 질의회시 검색
+══════════════════════════════════════════ -->
+<div class="screen" id="scGw">
+  <div class="topnav">
+    <button class="topnav-back" onclick="goScreen('scHome')">←<span>뒤로</span></button>
+    <div style="flex:1;">
+      <div class="topnav-title">📑 산업안전보건관리비</div>
+      <div class="topnav-sub">사용기준 질의회시 검색</div>
+    </div>
+  </div>
+  <div class="scroll-body">
+    <div class="gw-searchbox">
+      <input type="search" id="gwSearch" placeholder="예: 안전화, 신호수, 휴게시설, CCTV" autocomplete="off" enterkeyhint="search" oninput="gwOnInput(this.value)">
+      <button type="button" class="gw-x" onclick="gwClear()" aria-label="검색어 지우기">✕</button>
+    </div>
+    <a class="gw-pdf" href="https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250700128" target="_blank" rel="noopener">📄 해설집 PDF 원문 보기 (고용노동부 ↗)</a>
+    <div class="gw-chips" id="gwChips"></div>
+    <div class="gw-count" id="gwCount"></div>
+    <div id="gwList"></div>
+    <div class="gw-note">📖 <b>출처</b> 고용노동부 「건설업 산업안전보건관리비 해설 및 질의회시집」(2025.6 발간, 2025.2.12 고시 개정 반영). 질의·회시 본문은 원문 그대로이며 줄바꿈만 화면에 맞게 이었습니다. 이후 고시가 개정되었을 수 있으니 <b>최종 판단은 현행 고시와 관할 지방고용노동관서</b>에 확인하세요.</div>
   </div>
 </div>
 
