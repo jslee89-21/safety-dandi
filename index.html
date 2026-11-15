@@ -756,6 +756,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .dur-text.bad { color: var(--c-red); font-weight: 700; }
 .brb-later { flex-shrink: 0; min-height: 40px; padding: 4px 10px; border-radius: 10px; border: 1.5px solid var(--c-border); background: none; color: var(--c-text); font-family: inherit; font-size: 12.5px; font-weight: 700; line-height: 1.3; cursor: pointer; }
 .brb-later small { font-weight: 400; color: var(--c-muted); font-size: 11px; }
+.lac-off { flex-shrink: 0; margin-left: auto; min-height: 36px; padding: 4px 10px; border-radius: 10px; border: 1.5px solid var(--c-border); background: none; color: var(--c-muted); font-family: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
 .gw-count { font-size: 13px; color: var(--c-muted); margin: 4px 0 8px; }
 .gw-grp { font-size: 13px; font-weight: 800; color: var(--c-muted); margin: 16px 0 6px; padding-top: 4px; border-top: 1px solid var(--c-border); }
 .gw-grp.yes { color: var(--c-green); } .gw-grp.no { color: var(--c-red); }
@@ -2135,6 +2136,11 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
       "전체 데이터 초기화"나 개별 삭제 시 이 의무를 고려해 신중히 진행해주세요.
     </div>
     <div class="divider"></div>
+    <label style="display:flex;align-items:center;gap:10px;min-height:44px;font-size:13.5px;margin-bottom:10px;cursor:pointer;">
+      <input type="checkbox" id="cfgLastAssessOff" onchange="setLastAssessOff(this.checked)" style="width:22px;height:22px;flex-shrink:0;">
+      <span>현장 화면의 "마지막 위험성평가 ○일 전" 안내 끄기</span>
+    </label>
+    <div class="divider"></div>
     <div class="label-sm" style="margin-bottom:8px;">💾 데이터 백업 / 이전</div>
     <p style="font-size:11.5px;color:var(--c-muted);margin-bottom:10px;line-height:1.6;">
       모든 데이터는 이 브라우저 안에만 저장됩니다. 휴대폰을 바꾸거나 브라우저 데이터가 지워지면
@@ -2168,7 +2174,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
       대구지방고용노동청 건설산재예방감독과 제작·배포<br>
       중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261115_02 · jslee89</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261115_03 · jslee89</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
     </div>
@@ -3312,13 +3318,14 @@ function renderSiteScreen(id) {
     </div>`;
   // 마지막 위험성평가(최초·수시) 이후 며칠 지났는지 — 재평가 주기를 놓치지 않도록 안내
   const lacCard = document.getElementById('lastAssessCard');
-  if (lacCard) {
+  if (lacCard && DB.settings.lastAssessCardOff) { lacCard.style.display = 'none'; }
+  else if (lacCard) {
     const assessments = DB.risks.filter(r => r.siteId === id && r.rtype !== 'action')
       .sort((a, b) => b.reportDate.localeCompare(a.reportDate));
     if (!assessments.length) {
       lacCard.style.display = '';
       lacCard.className = 'last-assess-card warn';
-      lacCard.innerHTML = `<div class="lac-icon">📋</div><div class="lac-text">아직 위험성평가를 실시하지 않았습니다. <b>최초 위험성평가</b>를 등록해주세요.</div>`;
+      lacCard.innerHTML = `<div class="lac-icon">📋</div><div class="lac-text">아직 위험성평가를 실시하지 않았습니다. <b>최초 위험성평가</b>를 등록해주세요.</div><button type="button" class="lac-off" onclick="setLastAssessOff(true)" aria-label="이 안내 끄기">끄기 ✕</button>`;
     } else {
       const latest = assessments[0];
       const daysAgo = Math.floor((Date.now() - new Date(latest.reportDate.replace(/\./g,'-')).getTime()) / (24*60*60*1000));
@@ -3327,7 +3334,7 @@ function renderSiteScreen(id) {
       else if (daysAgo > 30) { cls = 'warn'; msg += ' — 재평가를 고려해보세요'; }
       lacCard.style.display = '';
       lacCard.className = `last-assess-card ${cls}`;
-      lacCard.innerHTML = `<div class="lac-icon">${cls==='ok'?'✅':cls==='warn'?'⏰':'⚠️'}</div><div class="lac-text">${msg}</div>`;
+      lacCard.innerHTML = `<div class="lac-icon">${cls==='ok'?'✅':cls==='warn'?'⏰':'⚠️'}</div><div class="lac-text">${msg}</div><button type="button" class="lac-off" onclick="setLastAssessOff(true)" aria-label="이 안내 끄기">끄기 ✕</button>`;
     }
   }
   // 미조치 위험요인 현황 카드 — 최초/수시 평가 전체를 훑어서 아직 남은 항목이 있는지 확인
@@ -4053,12 +4060,19 @@ function snoozeBackupAlert() {
   DB.settings.backupSnoozeUntil = new Date(Date.now() + BACKUP_SNOOZE_DAYS * 86400000).toISOString();
   saveDB(); renderHome(); toast('7일 뒤에 다시 알려드릴게요');
 }
+function setLastAssessOff(off) {
+  DB.settings.lastAssessCardOff = !!off; saveDB();
+  const cb = document.getElementById('cfgLastAssessOff'); if (cb) cb.checked = !!off;
+  if (curSiteId && DB.sites.some(x => x.id === curSiteId)) { try { renderSiteScreen(curSiteId); } catch (e) {} }
+  toast(off ? '안내를 껐습니다. 설정에서 다시 켤 수 있어요' : '마지막 위험성평가 안내를 켰습니다');
+}
 function setBackupAlertOff(off) {
   DB.settings.backupAlertOff = !!off; saveDB(); renderHome();
   toast(off ? '⚠️ 백업 알림을 껐습니다. 기기를 바꾸거나 데이터를 지우면 기록이 사라질 수 있으니 직접 백업해 주세요' : '백업 알림을 켰습니다');
 }
 function syncBackupSettingsUI() {
   const cb = document.getElementById('cfgBackupAlertOff'); if (cb) cb.checked = !!DB.settings.backupAlertOff;
+  const cb2 = document.getElementById('cfgLastAssessOff'); if (cb2) cb2.checked = !!DB.settings.lastAssessCardOff;
   const t = document.getElementById('cfgLastBackup');
   if (t) {
     const lb = DB.settings.lastBackupAt ? new Date(DB.settings.lastBackupAt) : null;
