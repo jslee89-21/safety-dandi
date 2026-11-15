@@ -754,6 +754,8 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .dur-text { font-size: 12.5px; color: var(--c-muted); margin: -4px 0 12px; line-height: 1.5; }
 .dur-text.ok { color: var(--c-green); font-weight: 700; }
 .dur-text.bad { color: var(--c-red); font-weight: 700; }
+.brb-later { flex-shrink: 0; min-height: 40px; padding: 4px 10px; border-radius: 10px; border: 1.5px solid var(--c-border); background: none; color: var(--c-text); font-family: inherit; font-size: 12.5px; font-weight: 700; line-height: 1.3; cursor: pointer; }
+.brb-later small { font-weight: 400; color: var(--c-muted); font-size: 11px; }
 .gw-count { font-size: 13px; color: var(--c-muted); margin: 4px 0 8px; }
 .gw-grp { font-size: 13px; font-weight: 800; color: var(--c-muted); margin: 16px 0 6px; padding-top: 4px; border-top: 1px solid var(--c-border); }
 .gw-grp.yes { color: var(--c-green); } .gw-grp.no { color: var(--c-red); }
@@ -1373,6 +1375,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
     <div class="backup-reminder-banner" id="backupReminderBanner" onclick="openSettingsModal()" style="display:none;">
       <div class="brb-icon">💾</div>
       <div class="brb-text" id="backupReminderText"></div>
+      <button type="button" class="brb-later" onclick="event.stopPropagation();snoozeBackupAlert()">나중에<br><small>7일 뒤</small></button>
       <div class="cat-arrow">›</div>
     </div>
     <div class="install-app-card" id="installAppCard" onclick="triggerInstallApp()">
@@ -2137,6 +2140,11 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
       모든 데이터는 이 브라우저 안에만 저장됩니다. 휴대폰을 바꾸거나 브라우저 데이터가 지워지면
       복구할 수 없으니, 주기적으로 파일로 백업해두시길 권장합니다.
     </p>
+    <div id="cfgLastBackup" style="font-size:12.5px;font-weight:700;margin-bottom:8px;"></div>
+    <label style="display:flex;align-items:center;gap:10px;min-height:44px;font-size:13.5px;margin-bottom:10px;cursor:pointer;">
+      <input type="checkbox" id="cfgBackupAlertOff" onchange="setBackupAlertOff(this.checked)" style="width:22px;height:22px;flex-shrink:0;">
+      <span>백업 알림 끄기 <small style="color:var(--c-muted)">(기본: 마지막 백업 후 15일이 지나면 알림)</small></span>
+    </label>
     <div class="btn-row" style="margin-top:0;">
       <button class="btn btn-outline" onclick="exportAllData()">⬇ 백업 파일로 저장</button>
     </div>
@@ -2160,7 +2168,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
       대구지방고용노동청 건설산재예방감독과 제작·배포<br>
       중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261115_01 · jslee89</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261115_02 · jslee89</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
     </div>
@@ -3140,16 +3148,16 @@ function renderHome() {
     const hasData = DB.sites.length > 0;
     const lastBackup = DB.settings.lastBackupAt ? new Date(DB.settings.lastBackupAt) : null;
     const daysSinceBackup = lastBackup ? Math.floor((Date.now() - lastBackup.getTime()) / (24*60*60*1000)) : null;
-    // 데이터가 있으면 백업 상태를 항상 보여줌 — 14일 이상 지났거나 한 적이 없으면 경고색, 최근이면 안심색
-    if (hasData) {
-      const stale = (daysSinceBackup === null || daysSinceBackup >= 14);
+    // 마지막 백업 후 15일이 지났거나 한 번도 백업하지 않은 경우에만 알림.
+    // "나중에"를 누르면 7일간 숨김, 설정에서 알림 끄기 가능. 백업하면 처음부터 다시 셈
+    const stale = (daysSinceBackup === null || daysSinceBackup >= BACKUP_WARN_DAYS);
+    const snoozed = DB.settings.backupSnoozeUntil && Date.now() < new Date(DB.settings.backupSnoozeUntil).getTime();
+    if (hasData && stale && !snoozed && !DB.settings.backupAlertOff) {
       brBanner.style.display = '';
-      brBanner.classList.toggle('ok', !stale);
+      brBanner.classList.remove('ok');
       document.getElementById('backupReminderText').innerHTML = !lastBackup
         ? `아직 <b>백업한 적이 없습니다</b>. 기기 문제로 데이터가 사라질 수 있으니 지금 백업해두세요.`
-        : stale
-          ? `마지막 백업 <b>${daysSinceBackup}일 전</b>. 데이터 보호를 위해 지금 백업해두세요.`
-          : `마지막 백업 <b>${daysSinceBackup === 0 ? '오늘' : daysSinceBackup + '일 전'}</b> · 데이터가 안전하게 보관돼 있습니다.`;
+        : `마지막 백업 <b>${daysSinceBackup}일 전</b>. 데이터 보호를 위해 지금 백업해두세요.`;
     } else {
       brBanner.style.display = 'none';
     }
@@ -4040,7 +4048,26 @@ function applyFontScale() {
   document.body.style.zoom = scale;
 }
 
+const BACKUP_WARN_DAYS = 15, BACKUP_SNOOZE_DAYS = 7;
+function snoozeBackupAlert() {
+  DB.settings.backupSnoozeUntil = new Date(Date.now() + BACKUP_SNOOZE_DAYS * 86400000).toISOString();
+  saveDB(); renderHome(); toast('7일 뒤에 다시 알려드릴게요');
+}
+function setBackupAlertOff(off) {
+  DB.settings.backupAlertOff = !!off; saveDB(); renderHome();
+  toast(off ? '⚠️ 백업 알림을 껐습니다. 기기를 바꾸거나 데이터를 지우면 기록이 사라질 수 있으니 직접 백업해 주세요' : '백업 알림을 켰습니다');
+}
+function syncBackupSettingsUI() {
+  const cb = document.getElementById('cfgBackupAlertOff'); if (cb) cb.checked = !!DB.settings.backupAlertOff;
+  const t = document.getElementById('cfgLastBackup');
+  if (t) {
+    const lb = DB.settings.lastBackupAt ? new Date(DB.settings.lastBackupAt) : null;
+    const d = lb ? Math.floor((Date.now() - lb.getTime()) / 86400000) : null;
+    t.textContent = lb ? `마지막 백업: ${d === 0 ? '오늘' : d + '일 전'}` : '마지막 백업: 없음';
+  }
+}
 function openSettingsModal() {
+  syncBackupSettingsUI();
   document.getElementById('cfgUserName').value = DB.settings.userName || '';
   const curScale = DB.settings.fontScale || 1;
   document.querySelectorAll('.font-scale-btn').forEach(btn => {
@@ -4086,6 +4113,7 @@ function exportAllData() {
     link.click();
     document.body.removeChild(link);
     DB.settings.lastBackupAt = new Date().toISOString();
+    DB.settings.backupSnoozeUntil = null;
     saveDB();
     toast('✅ 백업 파일 저장 완료');
     renderHome();   // 홈의 백업 상태 표시를 "마지막 백업 오늘"로 갱신
