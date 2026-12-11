@@ -2486,7 +2486,7 @@ b,strong{font-weight:700}
       중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구<br>
       <b style="color:var(--c-text);">대구지방고용노동청 건설산재예방감독과</b> 제작·배포
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261211_24 · jslee89</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261211_25 · jslee89</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
     </div>
@@ -2517,6 +2517,7 @@ b,strong{font-weight:700}
       사업주는 최초평가 때 아래 여섯 가지가 들어간 실시규정을 작성하고 지속적으로 관리해야 합니다(「사업장 위험성평가에 관한 지침」 제19조). 현장 사정에 맞게 고쳐 쓰십시오.
     </div>
     <label class="rule-skip"><input type="checkbox" id="ruleSkip" onchange="ruleSkipChange()"> 작성을 생략할 수 있는 현장입니다 <small>(상시근로자 5인 미만 또는 공사금액 1억원 미만 건설공사)</small></label>
+    <label class="rule-skip"><input type="checkbox" id="ruleHave" onchange="ruleHaveChange()"> 이미 실시규정을 갖고 있습니다 <small>(본사 등에서 이미 작성해 비치한 경우 — 이 앱에서 다시 작성하지 않아도 됩니다)</small></label>
     <div id="ruleFields">
       <div class="field"><label>1. 평가의 목적 및 방법</label><textarea id="ruleP" rows="4"></textarea></div>
       <div class="field"><label>2. 평가담당자 및 책임자의 역할</label><textarea id="ruleR" rows="4"></textarea></div>
@@ -2527,7 +2528,7 @@ b,strong{font-weight:700}
     </div>
     <div class="btn-row">
       <button class="btn btn-outline" onclick="saveRule(false)">저장</button>
-      <button class="btn btn-primary" onclick="saveRule(true)">저장하고 보고서 보기</button>
+      <button class="btn btn-primary" id="ruleReportBtn" onclick="saveRule(true)">저장하고 보고서 보기</button>
     </div>
   </div>
 </div>
@@ -4777,7 +4778,7 @@ function renderRiskScreen() {
   document.getElementById('cntRemediation').textContent  = cnt.remediation  + '건';
   document.getElementById('cntMeetingShare').textContent = cnt.meetingshare + '건';
   { const st = DB.sites.find(x => x.id === curSiteId) || {}, c = document.getElementById('cntRule');
-    if (c) c.textContent = (st.rule && st.rule.skip) ? '생략 대상' : (st.rule && st.rule.date) ? '작성 ' + st.rule.date : '미작성'; }
+    if (c) c.textContent = (st.rule && st.rule.skip) ? '생략 대상' : (st.rule && st.rule.have) ? '이미 보유' : (st.rule && st.rule.date) ? '작성 ' + st.rule.date : '미작성'; }
   // Recent list (last 5)
   const recent = [...risks].sort((a,b) => b.savedAt.localeCompare(a.savedAt)).slice(0,5);
   const wrap = document.getElementById('riskRecentList');
@@ -5754,25 +5755,32 @@ const RULE_DEFAULT = {
   k: '평가 실시 시기 및 담당자, 참여한 근로자 및 근로자대표, 파악한 유해·위험 요인과 위험성 결정 결과, 개선대책 수립 내용 및 이행 결과를 기록하여 3년간 보존한다. 보존기간은 개선대책 수립을 완료한 다음 날부터 계산하며, 전자문서로 보존할 수 있다.'
 };
 const RULE_IDS = { p:'ruleP', r:'ruleR', t:'ruleT', a:'ruleA', s:'ruleS', k:'ruleK' };
-function ruleSkipChange() {
-  const f = document.getElementById('ruleFields'); if (f) f.style.display = document.getElementById('ruleSkip').checked ? 'none' : '';
+function ruleToggleUi() {
+  const sk = document.getElementById('ruleSkip').checked, hv = document.getElementById('ruleHave').checked;
+  const f = document.getElementById('ruleFields'); if (f) f.style.display = (sk || hv) ? 'none' : '';
+  const bt = document.getElementById('ruleReportBtn'); if (bt) bt.style.display = (sk || hv) ? 'none' : '';
 }
+function ruleSkipChange() { if (document.getElementById('ruleSkip').checked) document.getElementById('ruleHave').checked = false; ruleToggleUi(); }
+function ruleHaveChange() { if (document.getElementById('ruleHave').checked) document.getElementById('ruleSkip').checked = false; ruleToggleUi(); }
 function openRuleModal() {
   const st = DB.sites.find(x => x.id === curSiteId); if (!st) return;
   const ru = st.rule || {};
   Object.keys(RULE_IDS).forEach(k => { document.getElementById(RULE_IDS[k]).value = ru[k] || RULE_DEFAULT[k]; });
-  document.getElementById('ruleSkip').checked = !!ru.skip; ruleSkipChange();
+  document.getElementById('ruleSkip').checked = !!ru.skip;
+  document.getElementById('ruleHave').checked = !!ru.have;
+  ruleToggleUi();
   openModal('modalRule');
 }
 function saveRule(showReport) {
   const st = DB.sites.find(x => x.id === curSiteId); if (!st) return;
-  const skip = document.getElementById('ruleSkip').checked;
-  const ru = { skip, date: (st.rule && st.rule.date) || todayStr(), updatedAt: new Date().toISOString() };
-  Object.keys(RULE_IDS).forEach(k => { ru[k] = document.getElementById(RULE_IDS[k]).value.trim() || RULE_DEFAULT[k]; });
-  if (!skip) ru.date = todayStr();
+  const skip = document.getElementById('ruleSkip').checked, have = document.getElementById('ruleHave').checked;
+  const prev = st.rule || {};
+  const ru = { skip, have, date: prev.date || todayStr(), updatedAt: new Date().toISOString() };
+  Object.keys(RULE_IDS).forEach(k => { ru[k] = (skip || have) ? (prev[k] || RULE_DEFAULT[k]) : (document.getElementById(RULE_IDS[k]).value.trim() || RULE_DEFAULT[k]); });
+  if (!skip && !have) ru.date = todayStr();
   st.rule = ru; saveDB(); renderRiskScreen(); closeModal('modalRule');
-  toast('✅ 실시규정이 저장되었습니다');
-  if (showReport && !skip) openRuleReport();
+  toast(have ? '✅ 실시규정을 이미 갖고 있는 것으로 표시했습니다' : '✅ 실시규정이 저장되었습니다');
+  if (showReport && !skip && !have) openRuleReport();
 }
 let _ruleReport = false;
 function buildRuleDoc() {
@@ -5785,12 +5793,16 @@ function buildRuleDoc() {
       <div style="font-size:10px;color:#888;">${escapeHtml(st.company) || ''}</div></div>
       <div style="text-align:right;"><div class="rrd-title">위험성평가 실시규정</div>
       <div style="font-size:10px;color:#888;margin-top:4px;">작성일 ${ru.date || todayStr()}</div></div></div>
-    <table class="rrd-info"><tr><th>현장명</th><td>${escapeHtml(st.name) || '—'}</td><th>시공사</th><td>${escapeHtml(st.company) || '—'}</td></tr>
-      <tr><th>현장소장</th><td>${escapeHtml(st.manager) || '—'}</td><th>안전관리자</th><td>${escapeHtml(st.safety) || '—'}</td></tr></table>
+    <table class="rrd-table">
+      <tr><td class="lbl">현장명</td><td>${escapeHtml(st.name) || '—'}</td>
+          <td class="lbl">시공사</td><td>${escapeHtml(st.company) || '—'}</td></tr>
+      <tr><td class="lbl">현장소장</td><td>${escapeHtml(st.manager) || '—'}</td>
+          <td class="lbl">안전관리자</td><td>${st.hasSafetyManager === false ? '안전관리자 없음' : (escapeHtml(st.safetyLabel || st.safety) || '—')}</td></tr>
+    </table>
     <div class="rrd-section"><div class="rrd-section-title">실시규정 (「사업장 위험성평가에 관한 지침」 제19조 각 호)</div>
       <table class="rrd-hazard-table" style="table-layout:fixed;"><tbody>${rows}</tbody></table></div>
     <table class="rrd-sign"><tr><td><span class="sl">작성 (현장소장)</span><div class="sign-row"><span class="sr-label">성명</span><span class="sr-line"></span></div><div class="sign-row sig"><span class="sr-label">서명</span><span class="sr-line"></span></div></td>
-      <td><span class="sl">확인 (안전관리자)</span><div class="sign-row"><span class="sr-label">성명</span><span class="sr-line"></span></div><div class="sign-row sig"><span class="sr-label">서명</span><span class="sr-line"></span></div></td></tr></table>
+      <td><span class="sl">승인 (대표자)</span><div class="sign-row"><span class="sr-label">성명</span><span class="sr-line"></span></div><div class="sign-row sig"><span class="sr-label">서명</span><span class="sr-line"></span></div></td></tr></table>
     <div class="rrd-footer">본 규정은 현장수첩으로 작성되었습니다.<br>산업안전보건법 제36조 · 「사업장 위험성평가에 관한 지침」(고용노동부고시 제2026-73호) 제19조</div>`;
 }
 function openRuleReport() {
