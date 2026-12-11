@@ -1576,7 +1576,8 @@ b,strong{font-weight:700}
 .rd-attendees td{border-color:#C9D1DE!important}
 
 .ek-hint{font-size:12.5px;font-weight:700;color:var(--gov-navy,#0A4C94);margin-top:6px;line-height:1.5}
-.ek-more{margin-top:6px}.ek-more summary{font-size:12px;color:var(--c-muted);cursor:pointer;padding:4px 0}
+.ek-list{margin:4px 0 0;padding-left:18px;font-size:12px;color:var(--c-muted);line-height:1.7}.ek-list li{margin-bottom:4px}.ek-list b{color:var(--c-text)}
+.ek-more{margin-top:6px}.ek-more summary{font-size:12px;color:var(--c-primary,#0A4C94);font-weight:600;cursor:pointer;padding:4px 0}
 .att-quick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;align-items:center}
 .att-quick .btn{min-height:40px;font-size:12.5px;white-space:nowrap}
 .att-count{display:flex;gap:6px;align-items:center}
@@ -1963,7 +1964,11 @@ b,strong{font-weight:700}
           <option value="continuous">상시평가 (지침 제16조)</option>
         </select>
         <div id="evalKindHint" class="ek-hint"></div>
-        <details class="ek-more"><summary>평가 종류가 헷갈리면</summary><div style="font-size:12px;color:var(--c-muted);line-height:1.6;margin-top:4px;">정기평가는 매년 1회 이상 실시합니다. 수시평가는 설비·작업방법 변경 등 새로운 위험이 생길 때 관련 작업을 시작하기 전까지 실시합니다. 상시평가는 최초평가 후 매월 1회 이상 근로자가 참여해 평가하는 방식이며, 매월 실시하면 정기평가를 한 것으로 봅니다(매주 논의·공유, 매 작업일 작업 전 안전점검회의 병행).</div></details>
+        <details class="ek-more"><summary>평가 종류가 헷갈리면 (클릭)</summary><ul class="ek-list">
+          <li><b>정기평가</b> · 매년 1회 이상 실시합니다.</li>
+          <li><b>수시평가</b> · 설비·작업방법 변경 등 새로운 위험이 생길 때, 관련 작업을 시작하기 전까지 실시합니다.</li>
+          <li><b>상시평가</b> · 최초평가 후 매월 1회 이상 근로자가 참여해 평가하는 방식입니다. 이렇게 하면 <b>정기평가를 한 것으로 봅니다</b>. (매주 논의·공유, 매 작업일 작업 전 안전점검회의도 함께 해야 합니다.) 새로운 위험이 생기면 수시평가는 따로 해야 합니다.</li>
+        </ul></details>
       </div>
       <div class="field" id="locationField">
         <label id="locationLabel">평가 장소 / 구역</label>
@@ -2481,7 +2486,7 @@ b,strong{font-weight:700}
       중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구<br>
       <b style="color:var(--c-text);">대구지방고용노동청 건설산재예방감독과</b> 제작·배포
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261211_20 · jslee89</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261211_24 · jslee89</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
     </div>
@@ -6143,6 +6148,9 @@ async function downloadRiskReport() {
 /* 표의 행(tr)이나 위험요인 카드 등 "하나로 취급해야 할 블록"이 페이지
    경계에서 반토막나지 않도록, 실제 DOM 요소들의 세로 위치를 미리 측정함.
    반환값은 캔버스(스케일 적용된) 좌표계 기준의 [시작Y, 끝Y] 범위 목록 */
+/* 보고서 쪽 나누기 여백 (A4 가로폭 대비 비율): 2쪽부터 위쪽 여백 약 11mm, 아래 쪽수 표시 자리 약 15mm */
+const PAGE_TOP_PAD_RATIO = 0.055;
+const PAGE_BOTTOM_RESERVE_RATIO = 0.07;
 function getUnsplittableRanges(sourceEl, scale) {
   const selector = [
     'tr',                     // 모든 표의 행 (위험요인표, 참석자표 등)
@@ -6203,8 +6211,12 @@ function sliceCanvasToA4(canvas, safeRanges, hardBreaks) {
   let cursorY = 0;
   // 먼저 각 페이지의 실제 절단 위치를 전부 계산 (쪽수 표시를 위해 총 페이지 수를 미리 알아야 함)
   const breakPoints = [];
+  const padTop = Math.round(canvas.width * PAGE_TOP_PAD_RATIO);
+  const padBot = Math.round(canvas.width * PAGE_BOTTOM_RESERVE_RATIO);
   while (cursorY < canvas.height) {
-    let idealBreak = Math.min(cursorY + idealPageHeightPx, canvas.height);
+    // 내용이 들어갈 수 있는 높이: 첫 쪽은 아래 쪽수 자리만, 2쪽부터는 위 여백도 뺌
+    const cap = idealPageHeightPx - padBot - (breakPoints.length > 0 ? padTop : 0);
+    let idealBreak = Math.min(cursorY + cap, canvas.height);
     // 서명부처럼 "무조건 새 페이지에서 시작"해야 하는 지점이 현재 페이지 범위
     // 안에 있으면, 그 지점에서 강제로 페이지를 끊음 (자리가 남아도 넘김)
     const nextForced = forced.find(p => p > cursorY && p < idealBreak);
@@ -6231,18 +6243,18 @@ function sliceCanvasToA4(canvas, safeRanges, hardBreaks) {
     // 미리 확인 — 높이 측정 오차 등으로 실제 내용 없는 페이지가 생기는 걸 방지하는 안전장치
     if (sliceHeightPx > 0 && isRegionBlank(canvas, sliceStart, sliceHeightPx)) continue;
 
-    rawSlices.push({ sliceStart, sliceHeightPx });
+    rawSlices.push({ sliceStart, sliceHeightPx, firstPage: i === 0 });
   }
 
   const finalTotal = rawSlices.length || 1;
-  if (rawSlices.length === 0) rawSlices.push({ sliceStart: 0, sliceHeightPx: Math.min(idealPageHeightPx, canvas.height) });
+  if (rawSlices.length === 0) rawSlices.push({ sliceStart: 0, sliceHeightPx: Math.min(idealPageHeightPx - padBot, canvas.height), firstPage: true });
 
-  rawSlices.forEach(({ sliceStart, sliceHeightPx }, i) => {
+  rawSlices.forEach(({ sliceStart, sliceHeightPx, firstPage }, i) => {
     // ⚠️ 표 헤더를 반복해서 보여주는 기능을 시도했으나, 헤더가 2줄 이상인
     // 표(예: "위험성 추정" 상위행 + "가능성/중대성" 하위행)에서 높이 계산이
     // 틀어져 글자가 겹쳐 보이는 심각한 문제가 있어 제거함. 페이지 시작 시
     // 약간의 여백만 남기는 기능은 문제 없어 그대로 유지함
-    const topPadPx = i > 0 ? Math.round(canvas.width * 0.02) : 0; // 페이지 시작 시 약간의 여백
+    const topPadPx = firstPage ? 0 : padTop; // 2쪽부터 위쪽 여백
 
     const sliceCanvas = document.createElement('canvas');
     sliceCanvas.width = canvas.width;
@@ -6252,7 +6264,7 @@ function sliceCanvasToA4(canvas, safeRanges, hardBreaks) {
     // 가로가 잘려나가는 문제가 있었음. 그래서 내용이 짧게 남아도 모든
     // 페이지를 항상 정확한 A4 비율(빈 공간은 흰 여백)로 통일함.
     // 상단 여백을 추가하는 페이지는 그만큼만 살짝 더 키움
-    sliceCanvas.height = idealPageHeightPx + topPadPx;
+    sliceCanvas.height = idealPageHeightPx;
     const ctx = sliceCanvas.getContext('2d');
     ctx.fillStyle = '#ffffff';
     ctx.fillRect(0, 0, sliceCanvas.width, sliceCanvas.height);
@@ -8730,8 +8742,18 @@ async function docToSlices(el, scale) {
   // 화면 미리보기용 축소(transform)가 걸려 있으면 해상도가 낮아지므로 잠시 풀고 캡처
   const prevTf = el.style.transform;
   el.style.transform = 'none';
+  // 목록 화면에서 바로 보내기·저장할 때는 보고서가 숨겨진 화면 안에 있어 크기가 0으로 잡힘 →
+  // 잠시 화면 밖(보이지 않는 위치)으로 옮겨 그린 뒤 원래 자리로 되돌림
+  let restore = null;
+  if (!el.getClientRects().length || el.getBoundingClientRect().height < 1) {
+    const parent = el.parentNode, next = el.nextSibling;
+    const holder = document.createElement('div');
+    holder.style.cssText = 'position:fixed;left:-20000px;top:0;visibility:visible;background:#fff;';
+    document.body.appendChild(holder); holder.appendChild(el);
+    restore = () => { try { if (next && next.parentNode === parent) parent.insertBefore(el, next); else parent.appendChild(el); } catch (e) {} holder.remove(); };
+  }
   try { return await docToSlicesRaw(el, scale); }
-  finally { el.style.transform = prevTf; }
+  finally { el.style.transform = prevTf; if (restore) restore(); }
 }
 async function docToSlicesRaw(el, scale) {
   scale = scale || 2;
@@ -8739,15 +8761,30 @@ async function docToSlicesRaw(el, scale) {
   const hCss = Math.ceil(rect.height), wCss = rect.width;
   const ranges = getUnsplittableRanges(el, scale), hard = getHardBreakPoints(el, scale);
   if (hCss <= TALL_DOC_CSS_PX) {
-    const canvas = await html2canvas(el, { scale, useCORS: true, backgroundColor: '#fff', logging: false, height: hCss });
+    let canvas = await html2canvas(el, { scale, useCORS: true, backgroundColor: '#fff', logging: false, height: hCss });
+    if (!canvas || !canvas.width || !canvas.height) {
+      // 일부 폰에서 화면 밖(-9999px)에 둔 서류를 그리면 크기 0짜리 그림이 나옴 → 화면 안쪽(맨 뒤)으로 잠시 옮겨 다시 시도
+      const holder = el.closest('.offscreen');
+      if (holder) {
+        const prev = holder.style.cssText;
+        holder.style.cssText = 'position:fixed;top:0;left:0;z-index:-1;width:794px;pointer-events:none;';
+        try {
+          await new Promise(r => setTimeout(r, 60));
+          canvas = await html2canvas(el, { scale, useCORS: true, backgroundColor: '#fff', logging: false, height: hCss, scrollX: 0, scrollY: 0, windowWidth: 794 });
+        } finally { holder.style.cssText = prev; }
+      }
+    }
+    if (!canvas || !canvas.width || !canvas.height) throw new Error('보고서 이미지를 만들지 못했습니다. 앱을 새로고침한 뒤 다시 시도해 주십시오.');
     return sliceCanvasToA4(canvas, ranges, hard);
   }
   const W = Math.round(wCss * scale), H = Math.round(hCss * scale);
   const ideal = Math.floor(W * 297 / 210);
   const forced = hard.filter(p => p > 0 && p < H);
   const breaks = []; let cur = 0;
+  const padTop2 = Math.round(W * PAGE_TOP_PAD_RATIO), padBot2 = Math.round(W * PAGE_BOTTOM_RESERVE_RATIO);
   while (cur < H) {
-    let ib = Math.min(cur + ideal, H);
+    const cap2 = ideal - padBot2 - (breaks.length > 0 ? padTop2 : 0);
+    let ib = Math.min(cur + cap2, H);
     const nf = forced.find(p => p > cur && p < ib); if (nf !== undefined) ib = nf;
     const sb = ib >= H ? ib : findSafeBreakY(ib, ranges);
     const fb = sb > cur ? sb : ib;
@@ -8778,8 +8815,9 @@ async function docToSlicesRaw(el, scale) {
       const pg = document.createElement('canvas');
       pg.width = seg.width; pg.height = Math.floor(seg.width * 297 / 210);
       const ctx = pg.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, pg.width, pg.height);
-      const sy = Math.round(pages[k].s - cs), sh = Math.min(Math.round(pages[k].e - pages[k].s), seg.height - sy, pg.height);
-      if (sh > 0) ctx.drawImage(seg, 0, sy, seg.width, sh, 0, 0, seg.width, sh);
+      const sy = Math.round(pages[k].s - cs), dy = k > 0 ? Math.round(seg.width * PAGE_TOP_PAD_RATIO) : 0;
+      const sh = Math.min(Math.round(pages[k].e - pages[k].s), seg.height - sy, pg.height - dy);
+      if (sh > 0) ctx.drawImage(seg, 0, sy, seg.width, sh, 0, dy, seg.width, sh);
       out.push(pg);
     }
     i = j + 1;
@@ -9524,7 +9562,7 @@ function coldLevelOf(w) {
   if (run(-12) || (w.tmin <= 3 && d >= 10)) return '주의보';
   return null;
 }
-const WX_FRESH_MS = 20 * 60 * 1000;      // 이 시간 안이면 다시 받지 않음
+const WX_FRESH_MS = 9 * 60 * 1000;       // 이 시간 안이면 다시 받지 않음 (10분 주기 갱신이 건너뛰지 않도록 약간 짧게)
 const WX_HOT_MS = 6 * 3600 * 1000;       // 폭염 판단에 쓰는 최대 경과시간
 const WX_REC_MS = 3 * 3600 * 1000;       // 점검표에 기록할 수 있는 최대 경과시간
 let wxState = 'idle';                    // idle | loading | ok | denied | error
@@ -9730,6 +9768,10 @@ function wxAutoStart() {
   try { renderWeatherCard(); renderColdCard(); } catch (e) {}
   if (DB.settings && DB.settings.weatherOn) wxRefresh(false);
 }
+/* 화면이 켜져 있는 동안 10분마다 조용히 갱신 (화면이 꺼져 있거나 다른 앱을 쓰는 중에는 하지 않음) */
+setInterval(() => {
+  try { if (document.visibilityState === 'visible' && DB.settings && DB.settings.weatherOn) wxRefresh(false); } catch (e) {}
+}, 10 * 60 * 1000);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible' && DB.settings && DB.settings.weatherOn) {
     const w = wxCache(); if (!w || wxAge(w) >= WX_FRESH_MS) wxRefresh(false);
