@@ -4,8 +4,8 @@
   "description": "건설현장 안전점검과 필수서류를 쉽게 관리하는 도구 (대구지방고용노동청 건설산재예방감독과)",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0F1117",
-  "theme_color": "#0F1117",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
   "orientation": "portrait",
   "icons": [
     {
