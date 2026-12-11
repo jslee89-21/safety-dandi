@@ -2486,7 +2486,7 @@ b,strong{font-weight:700}
       중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구<br>
       <b style="color:var(--c-text);">대구지방고용노동청 건설산재예방감독과</b> 제작·배포
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261211_25 · jslee89</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261211_27 · jslee89</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
     </div>
@@ -2567,6 +2567,7 @@ b,strong{font-weight:700}
         <div style="font-size:14px;line-height:1.6;"><b>데이터 백업</b> — 모든 기록은 이 기기 안에만 저장됩니다. 화면 위 <b>⚙ 설정</b>에서 <b>백업 파일로 저장</b>을 한 달에 한 번 이상 눌러 보관하십시오.</div>
       </div>
     </div>
+    <a class="btn btn-outline manual-dl" href="./manual.pdf" target="_blank" rel="noopener" download="현장수첩_사용안내.pdf" style="display:block;text-align:center;text-decoration:none;margin-bottom:14px;">📄 사용설명서 받기 (PDF)<small style="display:block;font-size:11px;font-weight:400;color:var(--c-muted);margin-top:2px;">인터넷에 연결되어 있어야 합니다</small></a>
     <div style="border-top:1px solid var(--c-border);padding-top:12px;margin-bottom:14px;text-align:center;">
       <div style="font-size:11.5px;color:var(--c-muted);margin-bottom:6px;">사용 중 불편한 점이나 문의사항이 있으신가요?</div>
       <a href="https://docs.google.com/forms/d/e/1FAIpQLSdBaKgfi18erTv1VOXbNp8k1W7lJoFoKi1vEzFhO2PCZzGwfw/viewform" target="_blank" rel="noopener" style="font-size:12.5px;color:var(--c-blue);text-decoration:none;font-weight:700;">✉️ 문의하기</a>
@@ -7799,21 +7800,24 @@ const CHECK_SETS = [
     '작업발판 위에서 받침대·사다리를 쓰지 않는다',
     '비계를 옮길 때는 작업자가 모두 내려와 있다'
   ]},
-  { id: 'dig', icon: '⛏️', name: '굴착·토공', law: '안전보건규칙 제339조(굴착면의 붕괴 등에 의한 위험방지)·제340조(굴착작업 시 위험방지)·제341조(매설물 등 파손에 의한 위험방지)', items: [
+  { id: 'dig', icon: '⛏️', name: '굴착·토공', law: '안전보건규칙 제38조(사전조사 및 작업계획서)·제339조(굴착면의 붕괴 등에 의한 위험방지)·제340조(굴착작업 시 위험방지)·제341조(매설물 등 파손에 의한 위험방지)', items: [
+    '굴착면 높이 2m 이상 굴착은 사전조사를 하고 작업계획서를 작성해 근로자에게 알렸다',
     '흙막이·사면에 균열이나 붕괴 조짐이 없다',
     '굴착면 가장자리에 자재·장비를 쌓아두지 않았다',
     '굴착 구간에 출입통제와 안전난간이 있다',
     '장비 진입로가 안전하고 유도자가 배치되어 있다',
     '지하 매설물(가스·전기·상하수도) 확인을 마쳤다'
   ]},
-  { id: 'mach', icon: '🚜', name: '굴착기 등 건설기계', law: '안전보건규칙 제199조(전도 등의 방지)·제200조(접촉 방지)·제201조(이송)·제202조(승차석 외 탑승금지)·제203조(안전도 등의 준수)', items: [
+  { id: 'mach', icon: '🚜', name: '굴착기 등 건설기계', law: '안전보건규칙 제38조(사전조사 및 작업계획서)·제199조(전도 등의 방지)·제200조(접촉 방지)·제201조(이송)·제202조(승차석 외 탑승금지)·제203조(안전도 등의 준수)', items: [
+    '차량계 건설기계 작업은 사전조사를 하고 작업계획서를 작성해 근로자에게 알렸다',
     '지반이 단단하고 갓길이 무너질 위험이 없으며 유도자가 있다',
     '운전 중인 기계에 부딪칠 곳에는 사람이 들어가지 못하게 하고 유도자가 있다',
     '승차석이 아닌 곳에는 사람을 태우지 않는다',
     '기계의 최대사용하중과 안전도를 지켜 작업한다',
     '화물차에 싣거나 내릴 때는 평탄하고 견고한 곳에서 하고 발판이 튼튼하다'
   ]},
-  { id: 'heavy', icon: '🚜', name: '중장비·양중·운반', law: '안전보건규칙 제40조(신호)·제146조(크레인 작업 시의 조치)·제163조(와이어로프 등 달기구의 안전계수)·제200조(접촉 방지)', items: [
+  { id: 'heavy', icon: '🚜', name: '중장비·양중·운반', law: '안전보건규칙 제38조(사전조사 및 작업계획서)·제40조(신호)·제146조(크레인 작업 시의 조치)·제163조(와이어로프 등 달기구의 안전계수)·제200조(접촉 방지)', items: [
+    '타워크레인 설치·해체, 지게차 등 하역운반기계, 중량물 취급 작업은 작업계획서를 작성해 근로자에게 알렸다',
     '장비 작업반경 안에 사람이 들어가지 못하게 통제한다',
     '신호수(유도자)가 배치되어 있다',
     '후진경보기·브레이크 등 장비 상태가 이상 없다',
@@ -7872,6 +7876,9 @@ const CHECK_SETS = [
 
 /* 불량(×)일 때 TBM·공유·미조치 목록에 쓰는 짧은 문구 (점검 문구는 "~있다" 형태라 불량일 때 읽기 어색함) */
 const CHECK_BAD = {
+ "차량계 건설기계 작업은 사전조사를 하고 작업계획서를 작성해 근로자에게 알렸다": "건설기계: 사전조사·작업계획서 미작성(미공유)",
+ "타워크레인 설치·해체, 지게차 등 하역운반기계, 중량물 취급 작업은 작업계획서를 작성해 근로자에게 알렸다": "양중·운반: 작업계획서 미작성(미공유)",
+ "굴착면 높이 2m 이상 굴착은 사전조사를 하고 작업계획서를 작성해 근로자에게 알렸다": "굴착: 사전조사·작업계획서 미작성(미공유)",
  "따뜻한 옷과 방한모·장갑을 착용했다": "한파: 따뜻한 옷·방한모·장갑 미착용",
  "보온·방수 신발을 신었고 여분의 양말을 준비했다": "한파: 보온·방수 신발·여분 양말 미준비",
  "작업 장소와 가까운 곳에 따뜻한 쉼터가 있다": "한파: 작업장소 가까운 쉼터 없음",
