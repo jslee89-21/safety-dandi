@@ -1,7 +1,7 @@
 {
-  "name": "현장수첩 - 건설현장 안전점검·필수서류",
+  "name": "현장수첩 - 건설현장 안전점검·기본서류",
   "short_name": "현장수첩",
-  "description": "건설현장 안전점검과 필수서류를 쉽게 관리하는 도구 (대구지방고용노동청 건설산재예방감독과)",
+  "description": "건설현장 안전점검과 기본서류를 쉽게 관리하는 도구 (대구지방고용노동청 건설산재예방감독과)",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#FFFFFF",

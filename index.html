@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="icon" href="icon-192.png">
-<title>현장수첩 — 건설현장 안전점검·필수서류</title>
+<title>현장수첩 — 건설현장 안전점검·기본서류</title>
 <!-- 구글 폰트 의존성 제거 — 인터넷 연결 없이도 완전히 작동하도록,
      기기에 이미 설치된 한글 폰트(윈도우: 맑은고딕, 안드로이드/아이폰: 각 OS 기본 한글 폰트)를
      그대로 사용함. 시스템 폰트도 충분히 깔끔하고 가독성이 좋음 -->
@@ -185,7 +185,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 #inappBar { background: rgba(255,209,102,.14); border-bottom: 1px solid rgba(255,209,102,.5); padding: 10px 14px; }
 .inapp-msg { font-size: 14px; line-height: 1.5; color: var(--c-text); }
 .inapp-btns { display: flex; gap: 8px; margin-top: 8px; }
-.inapp-go { flex: 1; min-width: 0; min-height: 48px; border: none; border-radius: 10px; background: var(--c-orange); color: var(--on-accent); font-size: 16px; font-weight: 800; font-family: inherit; cursor: pointer; }
+.inapp-go { flex: 1; min-width: 0; min-height: 48px; border: none; border-radius: 10px; background: var(--c-orange); color: var(--on-accent); font-size: 16px; font-weight: 700; font-family: inherit; cursor: pointer; }
 .inapp-x { flex-shrink: 0; min-width: 64px; min-height: 48px; border: 1px solid var(--c-border); border-radius: 10px; background: none; color: var(--c-muted); font-size: 14px; font-family: inherit; cursor: pointer; }
 /* 아이폰: 입력 글자가 16px 미만이면 칸을 누를 때 화면이 확대되어 레이아웃이 어긋남 */
 @supports (-webkit-touch-callout: none) {
@@ -212,7 +212,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .btn-row { display: flex; gap: 8px; margin-top: 16px; }
 .report-save-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--c-bg); border-top: 1px solid var(--c-border); }
 .report-save-bar .rsb-row { display: flex; gap: 10px; max-width: 520px; margin: 0 auto; }
-.report-save-bar .rsb-btn { flex: 1; min-width: 0; min-height: 66px; padding: 6px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 16px; font-weight: 800; line-height: 1.2; text-align: center; }
+.report-save-bar .rsb-btn { flex: 1; min-width: 0; min-height: 66px; padding: 6px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 16px; font-weight: 700; line-height: 1.2; text-align: center; }
 .report-save-bar .rsb-ic { font-size: 22px; line-height: 1; }
 .btn-row .btn { flex: 1; }
 
@@ -293,7 +293,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
   padding: 48px 24px 32px;
   text-align: center;
 }
-.home-logo { font-family: var(--font-title); font-size: 22px; font-weight: 900; color: var(--c-orange); line-height: 1; }
+.home-logo { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--c-orange); line-height: 1; }
 .home-logo span { color: var(--c-text); }
 .home-tagline { font-size: 12px; color: var(--c-muted); font-family: var(--font-mono); margin-top: 6px;  }
 .backup-reminder-banner {
@@ -316,7 +316,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
   font-size: 13.5px; font-weight: 600; color: var(--c-text);
   line-height: 1.7; text-align: center;
 }
-.tridandi-banner b { color: var(--c-orange); font-weight: 900; }
+.tridandi-banner b { color: var(--c-orange); font-weight: 700; }
 .purpose-card {
   background: var(--c-card); border: 1px solid var(--c-border);
   border-radius: 10px; padding: 14px 16px; margin-bottom: 18px;
@@ -362,7 +362,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
   position: fixed; bottom: 24px; right: 20px;
   height: 58px; padding: 0 22px; border-radius: 29px;
   background: var(--c-orange); border: none; color: #fff;
-  font-size: 20px; font-weight: 800; letter-spacing: -.3px; gap: 6px; cursor: pointer; z-index: 100;
+  font-size: 20px; font-weight: 700; letter-spacing: -.3px; gap: 6px; cursor: pointer; z-index: 100;
   box-shadow: 0 4px 20px rgba(var(--rgb-primary),.4);
   transition: transform .15s, box-shadow .15s;
   display: flex; align-items: center; justify-content: center;
@@ -378,7 +378,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
   border: 1px solid var(--c-border); border-radius: var(--r);
   padding: 14px 16px; margin-bottom: 14px;
 }
-.site-header-name { font-size: 20px; font-weight: 900; margin-bottom: 6px; }
+.site-header-name { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
 .site-header-line { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; color: var(--c-muted); line-height: 1.6; }
 .site-header-line span { white-space: nowrap; }
 .site-header-info { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
@@ -400,7 +400,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .work-type-btn .wt-count { font-size: 12px; color: var(--c-muted); margin-top: 2px; font-family: var(--font-mono); }
 .wt-top-row { display: flex; align-items: center; gap: 4px; margin-bottom: 4px; }
 .wt-no { font-family: var(--font-mono); font-size: 12px; color: var(--c-muted); background: var(--c-border); border-radius: 3px; padding: 1px 5px; }
-.wt-star { font-size: 12px; color: var(--c-orange); font-weight: 900; }
+.wt-star { font-size: 12px; color: var(--c-orange); font-weight: 700; }
 .wt-group-label { font-size: 12px; font-weight: 700; color: var(--c-orange); font-family: var(--font-mono);  padding: 4px 0; border-bottom: 1px solid var(--c-border); margin-bottom: 2px; }
 
 /* ════════════════════════════════════════════════════════════════════════
@@ -565,7 +565,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 }
 .rd-header {
   display: flex; align-items: flex-start; justify-content: space-between;
-  border-bottom: 4px solid var(--c-orange); padding-bottom: 16px; margin-bottom: 22px;
+  border-bottom: 4px solid #0A4C94; padding-bottom: 16px; margin-bottom: 22px;
   page-break-inside: avoid; page-break-after: avoid;
 }
 .rd-brand { display: flex; align-items: center; gap: 10px; }
@@ -753,10 +753,11 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .check-start-card:hover { background: rgba(6,214,160,.16); }
 .chk-split-card { margin-bottom: 14px; }
 /* 산업안전보건관리비 질의회시 */
+.gov-foot .gf-org{font-weight:700;color:var(--c-text);}
 .gw-entry { width: 100%; display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 14px 14px; min-height: 64px; border-radius: 14px; border: 1.5px solid var(--c-border); background: var(--c-card); color: var(--c-text); font-family: inherit; text-align: left; cursor: pointer; }
 .gw-entry-ic { font-size: 28px; flex-shrink: 0; }
 .gw-entry-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
-.gw-entry-tx b { font-size: 16px; font-weight: 800; }
+.gw-entry-tx b { font-size: 16px; font-weight: 700; }
 .gw-entry-tx small { font-size: 13px; color: var(--c-muted); }
 .gw-entry-go { font-size: 22px; color: var(--c-muted); flex-shrink: 0; }
 #scHome .scroll-body { padding-bottom: 110px; }
@@ -770,7 +771,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .gw-chip.yes:not(.on) { border-color: rgba(6,214,160,.7); color: var(--c-green); }
 .gw-chip.no:not(.on) { border-color: rgba(239,69,101,.7); color: var(--c-red); }
 .gw-pdf { display: flex; align-items: center; min-height: 44px; margin: 0 0 10px; padding: 8px 12px; border-radius: 10px; border: 1.5px solid var(--c-border); color: var(--c-orange); font-size: 14px; font-weight: 700; text-decoration: none; }
-.gw-pg { color: var(--c-text); font-weight: 800; }
+.gw-pg { color: var(--c-text); font-weight: 700; }
 .gw-ref { border-left: 4px solid var(--c-orange); }
 .gw-ref-row { margin: 8px 0; padding: 10px; border: 1px solid var(--c-border); border-radius: 8px; font-size: 14px; line-height: 1.65; overflow-wrap: anywhere; }
 .gw-ref-row div { margin-top: 6px; color: var(--c-muted); }
@@ -783,21 +784,21 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .tsel { display: flex; align-items: center; gap: 6px; }
 .field .tsel select, .tsel select { flex: 1; min-width: 0; width: auto; padding: 13px 2px 13px 8px; text-align: center; text-align-last: center; font-size: 16px; }
 .tsel b { color: var(--c-muted); }
-.purpose-strip { margin: 0 0 12px; padding: 10px 14px; border-left: 4px solid var(--c-orange); background: rgba(var(--rgb-primary),.07); border-radius: 0 8px 8px 0; font-size: 13.5px; line-height: 1.6; color: var(--c-text); }
+
 .gw-count { font-size: 13px; color: var(--c-muted); margin: 4px 0 8px; }
-.gw-grp { font-size: 13px; font-weight: 800; color: var(--c-muted); margin: 16px 0 6px; padding-top: 4px; border-top: 1px solid var(--c-border); }
+.gw-grp { font-size: 13px; font-weight: 700; color: var(--c-muted); margin: 16px 0 6px; padding-top: 4px; border-top: 1px solid var(--c-border); }
 .gw-grp.yes { color: var(--c-green); } .gw-grp.no { color: var(--c-red); }
 .gw-item { border: 1px solid var(--c-border); border-radius: 12px; margin-bottom: 8px; background: var(--c-card); overflow: hidden; }
 .gw-item.yes { border-left: 4px solid var(--c-green); } .gw-item.no { border-left: 4px solid var(--c-red); }
 .gw-head { width: 100%; display: flex; flex-direction: column; gap: 3px; text-align: left; padding: 12px 36px 12px 14px; background: none; border: none; color: var(--c-text); font-family: inherit; cursor: pointer; position: relative; min-height: 56px; }
 .gw-meta { font-size: 12px; color: var(--c-muted); }
-.gw-title { font-size: 15.5px; font-weight: 800; line-height: 1.45; overflow-wrap: anywhere; }
+.gw-title { font-size: 15.5px; font-weight: 700; line-height: 1.45; overflow-wrap: anywhere; }
 .gw-snip { font-size: 13px; color: var(--c-muted); line-height: 1.5; overflow-wrap: anywhere; }
 .gw-arr { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 22px; color: var(--c-muted); transition: transform .15s; }
 .gw-item.open .gw-arr { transform: translateY(-50%) rotate(90deg); }
 .gw-body { display: none; padding: 0 14px 14px; }
 .gw-item.open .gw-body { display: block; }
-.gw-lbl { font-size: 12px; font-weight: 800; color: var(--c-orange); margin: 10px 0 4px; }
+.gw-lbl { font-size: 12px; font-weight: 700; color: var(--c-orange); margin: 10px 0 4px; }
 .gw-a .gw-lbl { color: var(--c-green); }
 .gw-p { font-size: 14.5px; line-height: 1.7; margin-bottom: 6px; overflow-wrap: anywhere; word-break: keep-all; }
 .gw-p1, .gw-p2 { display: flex; gap: 6px; }
@@ -810,21 +811,21 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .gw-note { margin-top: 18px; padding: 12px 14px; border-radius: 12px; border: 1px dashed var(--c-border); font-size: 12.5px; line-height: 1.7; color: var(--c-muted); }
 
 /* 최초 위험성평가 일괄 작성 */
-.ibk-step { font-size: 15px; font-weight: 800; margin-bottom: 10px; }
+.ibk-step { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
 .ibk-bundles { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 10px; }
 .ibk-bundle { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 14px 8px; border-radius: 14px; border: 2px solid var(--c-border); background: var(--c-card); color: var(--c-text); font-family: inherit; cursor: pointer; min-width: 0; }
 .ibk-bundle.on { border-color: var(--c-green); background: rgba(6,214,160,.12); }
 .ibk-ic { font-size: 30px; line-height: 1.1; }
-.ibk-nm { font-size: 20px; font-weight: 900; }
+.ibk-nm { font-size: 20px; font-weight: 700; }
 .ibk-sub { font-size: 12.5px; color: var(--c-muted); line-height: 1.4; text-align: center; overflow-wrap: anywhere; }
-.ibk-chk { font-size: 13px; font-weight: 800; color: var(--c-muted); margin-top: 4px; }
+.ibk-chk { font-size: 13px; font-weight: 700; color: var(--c-muted); margin-top: 4px; }
 .ibk-bundle.on .ibk-chk { color: var(--c-green); }
 .ibk-hint { font-size: 14px; color: var(--c-muted); margin-bottom: 8px; line-height: 1.5; }
 .ibk-hint b { color: var(--c-text); }
 .ibk-empty { font-size: 14px; color: var(--c-muted); line-height: 1.6; padding: 14px; border: 1px dashed var(--c-border); border-radius: 12px; }
 .ibk-cat { display: flex; align-items: center; gap: 12px; padding: 12px 12px; margin-bottom: 6px; border: 1px solid var(--c-border); border-radius: 12px; background: var(--c-card); cursor: pointer; min-height: 52px; }
 .ibk-cat.on { border-color: rgba(6,214,160,.6); background: rgba(6,214,160,.07); }
-.ibk-box { flex-shrink: 0; width: 28px; height: 28px; border-radius: 8px; border: 2px solid var(--c-border); display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 900; color: var(--on-accent); }
+.ibk-box { flex-shrink: 0; width: 28px; height: 28px; border-radius: 8px; border: 2px solid var(--c-border); display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700; color: var(--on-accent); }
 .ibk-cat.on .ibk-box { background: var(--c-green); border-color: var(--c-green); }
 .ibk-cn { flex: 1; min-width: 0; font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
 .ibk-cc { font-size: 12.5px; color: var(--c-muted); font-family: var(--font-mono); flex-shrink: 0; }
@@ -835,7 +836,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .hz-group-toggle { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; padding: 14px 12px; background: none; border: none; color: var(--c-text); font-family: inherit; text-align: left; cursor: pointer; min-height: 56px; }
 .hz-g-arr { color: var(--c-muted); transition: transform .15s; flex-shrink: 0; }
 .hz-group.open .hz-g-arr { transform: rotate(90deg); }
-.hz-g-name { flex: 1; min-width: 0; font-size: 15px; font-weight: 800; overflow-wrap: anywhere; }
+.hz-g-name { flex: 1; min-width: 0; font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
 .hz-g-cnt { flex-shrink: 0; font-size: 12.5px; color: var(--c-muted); font-family: var(--font-mono); }
 .hz-g-del { flex-shrink: 0; min-width: 56px; background: none; border: none; border-left: 1px solid var(--c-border); color: var(--c-red); font-size: 18px; font-family: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1; }
 .hz-g-del small { font-size: 12px; }
@@ -853,16 +854,16 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .wx-row { display: flex; align-items: center; gap: 12px; }
 .wx-icon { font-size: 30px; flex-shrink: 0; line-height: 1; }
 .wx-info { flex: 1; min-width: 0; }
-.wx-title { font-size: 17px; font-weight: 800; line-height: 1.35; overflow-wrap: anywhere; }
+.wx-title { font-size: 17px; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
 .wx-card.hot .wx-title { color: var(--c-red); }
 .wx-desc { font-size: 13.5px; color: var(--c-muted); line-height: 1.5; margin-top: 2px; overflow-wrap: anywhere; }
 .wx-card.wx-plain { padding: 10px 14px; }
 .wx-mini .wx-icon { font-size: 24px; }
 .wx-desc.wx-nums { color: var(--c-text); font-size: 15px; }
-.wx-desc.wx-nums b { color: var(--c-text); font-weight: 800; }
-.chk-wx-line b { font-weight: 800; }
+.wx-desc.wx-nums b { color: var(--c-text); font-weight: 700; }
+.chk-wx-line b { font-weight: 700; }
 .wx-tip { font-size: 14.5px; line-height: 1.6; margin-top: 10px; overflow-wrap: anywhere; }
-.wx-btn { width: 100%; margin-top: 10px; min-height: 50px; border-radius: 12px; border: 2px solid var(--c-blue); background: transparent; color: var(--c-blue); font-size: 16px; font-weight: 800; font-family: inherit; cursor: pointer; }
+.wx-btn { width: 100%; margin-top: 10px; min-height: 50px; border-radius: 12px; border: 2px solid var(--c-blue); background: transparent; color: var(--c-blue); font-size: 16px; font-weight: 700; font-family: inherit; cursor: pointer; }
 .wx-btn.hot { border-color: var(--c-red); background: var(--c-red); color: #fff; }
 .wx-refresh { flex-shrink: 0; min-width: 48px; min-height: 48px; border-radius: 12px; border: 1px solid var(--c-border); background: transparent; color: var(--c-text); font-size: 20px; font-family: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1; }
 .wx-refresh small { font-size: 12px; }
@@ -878,20 +879,20 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .chk-set-chip.heat.active { background: var(--c-red); color: #fff; border-color: var(--c-red); }
 
 .csp-row { display: flex; gap: 10px; }
-.csp-btn { flex: 1; min-width: 0; min-height: 82px; border-radius: 14px; border: 2px solid transparent; cursor: pointer; font-family: var(--font-title); font-size: 19px; font-weight: 800; line-height: 1.25; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center; }
+.csp-btn { flex: 1; min-width: 0; min-height: 82px; border-radius: 14px; border: 2px solid transparent; cursor: pointer; font-family: var(--font-title); font-size: 19px; font-weight: 700; line-height: 1.25; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center; }
 .csp-btn small { font-size: 13.5px; font-weight: 700; font-family: var(--font-body); opacity: .85; }
 .csp-btn.full { background: var(--c-orange); color: #fff; border-color: var(--c-orange); }
 .csp-btn.add { background: #9FD3FF; color: #0B2540; border-color: #9FD3FF; }
 .csp-info { margin-top: 10px; text-align: center; }
 .csc-icon { font-size: 40px; flex-shrink: 0; }
 .csc-info { flex: 1; min-width: 0; }
-.csc-title { font-size: 20px; font-weight: 800; font-family: var(--font-title); }
+.csc-title { font-size: 20px; font-weight: 700; font-family: var(--font-title); }
 .csc-desc { font-size: 14.5px; color: var(--c-muted); margin-top: 4px; line-height: 1.5; }
 .csc-warn { font-size: 14.5px; color: var(--c-red); font-weight: 700; margin-top: 4px; }
-.chk-section-title { font-size: 15px; font-weight: 800; margin: 18px 0 10px; font-family: var(--font-title); }
+.chk-section-title { font-size: 15px; font-weight: 700; margin: 18px 0 10px; font-family: var(--font-title); }
 .chk-set-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .chk-mode-row { display: flex; gap: 8px; margin: 0 0 14px; }
-.chk-mode-tab { flex: 1; min-height: 56px; border-radius: 12px; border: 2px solid var(--c-border2); background: var(--c-bg); color: var(--c-muted); font-size: 15px; font-weight: 800; line-height: 1.25; cursor: pointer; font-family: var(--font-body); padding: 6px 4px; }
+.chk-mode-tab { flex: 1; min-height: 56px; border-radius: 12px; border: 2px solid var(--c-border2); background: var(--c-bg); color: var(--c-muted); font-size: 15px; font-weight: 700; line-height: 1.25; cursor: pointer; font-family: var(--font-body); padding: 6px 4px; }
 .chk-mode-tab small { display: block; font-size: 12px; font-weight: 600; opacity: .9; }
 .chk-mode-tab.active.full { background: var(--c-green); color: var(--on-accent); border-color: var(--c-green); }
 .chk-mode-tab.active.add { background: #9FD3FF; color: #0B2540; border-color: #9FD3FF; }
@@ -910,7 +911,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .chk-btn-row { display: flex; gap: 8px; }
 .chk-btn {
   flex: 1; min-height: 64px; border-radius: 10px; border: 2px solid var(--c-border);
-  background: var(--c-bg); color: var(--c-text); font-size: 18px; font-weight: 800; cursor: pointer;
+  background: var(--c-bg); color: var(--c-text); font-size: 18px; font-weight: 700; cursor: pointer;
   font-family: var(--font-body);
 }
 .chk-btn.ok.on { background: var(--c-green); border-color: var(--c-green); color: var(--on-accent); }
@@ -937,13 +938,13 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .chk-open-thumb { width: 62px; height: 62px; object-fit: cover; border-radius: 8px; flex-shrink: 0; cursor: pointer; }
 .chk-fix-btn {
   background: var(--c-green); color: var(--on-accent); border: none; border-radius: 10px;
-  padding: 16px 14px; min-width: 76px; font-size: 15.5px; font-weight: 800; cursor: pointer; flex-shrink: 0; font-family: var(--font-body);
+  padding: 16px 14px; min-width: 76px; font-size: 15.5px; font-weight: 700; cursor: pointer; flex-shrink: 0; font-family: var(--font-body);
 }
 .chk-tip { background: rgba(255,209,102,.12); border: 1px solid rgba(255,209,102,.4); border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; font-size: 14.5px; line-height: 1.6; }
-.btn-share { background: var(--c-orange) !important; color: #fff !important; border: none !important; font-weight: 800 !important; font-size: 18px !important; min-height: 58px !important; }
+.btn-share { background: var(--c-orange) !important; color: #fff !important; border: none !important; font-weight: 700 !important; font-size: 18px !important; min-height: 58px !important; }
 .rap-btn.rap-share { background: var(--c-orange); border-color: var(--c-orange); }
 .rap-btn.rap-share, .rap-btn.rap-share .rb-title, .rap-btn.rap-share .rb-desc, .rap-btn.rap-share span { color: #fff !important; }
-.chk-share-btn { width: 100%; min-height: 58px; border-radius: 12px; border: none; background: var(--c-orange); color: #fff; font-size: 17px; font-weight: 800; cursor: pointer; margin-bottom: 14px; font-family: var(--font-body); }
+.chk-share-btn { width: 100%; min-height: 58px; border-radius: 12px; border: none; background: var(--c-orange); color: #fff; font-size: 17px; font-weight: 700; cursor: pointer; margin-bottom: 14px; font-family: var(--font-body); }
 .chk-hist-item {
   background: var(--c-card); border: 1px solid var(--c-border); border-radius: 12px;
   padding: 12px 14px; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; cursor: pointer;
@@ -1108,12 +1109,12 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .att-badge-work:hover { background: rgba(var(--rgb-primary),.15); color: var(--c-orange); border-color: var(--c-orange); }
 
 /* ════════════════ RISK REPORT DOC ════════════════ */
-#riskReportDoc, #checkReportDoc {
+#riskReportDoc, #checkReportDoc, #checkReportPreview {
   background: #fff; color: #111;
   font-family: '맑은 고딕', 'Malgun Gothic', -apple-system, sans-serif;
   width: 794px; padding: 48px 54px;
 }
-.rrd-header { display: flex; align-items: flex-start; justify-content: space-between; border-bottom: 4px solid #EF4565; padding-bottom: 16px; margin-bottom: 20px; page-break-inside: avoid; page-break-after: avoid; }
+.rrd-header { display: flex; align-items: flex-start; justify-content: space-between; border-bottom: 4px solid #0A4C94; padding-bottom: 16px; margin-bottom: 20px; page-break-inside: avoid; page-break-after: avoid; }
 .rrd-title  { font-size: 22px; font-weight: 900; color: #1a1a1a; text-align: right; font-family: '맑은 고딕', 'Malgun Gothic', sans-serif; }
 .rrd-type-badge { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; margin-top: 4px; }
 .rrd-initial  { background: #fde8ec; color: #c0392b; }
@@ -1123,7 +1124,7 @@ input[type=date]::-webkit-calendar-picker-indicator { opacity: .8; }
 .rrd-table td { border: 1px solid #ddd; padding: 7px 10px; color: #111; }
 .rrd-table td.lbl { background: #f5f5f5; font-weight: 600; color: #444; white-space: nowrap; width: 22%; }
 .rrd-section { margin-bottom: 16px; page-break-inside: avoid; }
-.rrd-section-title { font-size: 11px; font-weight: 700; color: #EF4565;   border-left: 3px solid #EF4565; padding-left: 8px; margin-bottom: 8px; }
+.rrd-section-title { font-size: 11px; font-weight: 700; color: #0A4C94;   border-left: 3px solid #0A4C94; padding-left: 8px; margin-bottom: 8px; }
 .rrd-hazard-table { width: 100%; border-collapse: collapse; font-size: 10.5px; margin-bottom: 6px; }
 .rrd-hazard-table tr { page-break-inside: avoid; }
 .rrd-hazard-table thead { display: table-header-group; }
@@ -1441,6 +1442,159 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
 .theme-seg { display: flex; gap: 8px; margin: 4px 0 12px; }
 .theme-seg button { flex: 1; min-height: 44px; border-radius: 10px; border: 1.5px solid var(--c-border); background: none; color: var(--c-text); font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .theme-seg button.on { background: var(--c-orange); border-color: var(--c-orange); color: var(--on-accent); }
+
+/* ═══ 오마주 스타일 (고용노동부 누리집의 구성 요소를 참고) — 반드시 마지막에 둔다 ═══ */
+:root{ --gov-g1:#0AA7A0; --gov-g2:#1B4FB0; --gov-navy:#0A4C94; --gov-info:#E5F1FD; --gov-info-line:#2E7ED5; --gov-red:#E5473C; --gov-gray:#EEF0F3; --r:6px; }
+:root[data-theme="dark"]{ --gov-info:#16233A; --gov-info-line:#4A8FDB; --gov-gray:#1E2332; }
+/* 1) 모서리: 둥근 알약형 → 단정한 각진 형태 */
+.btn,.topnav-action,.topnav-back,.chk-btn,.chk-photo-btn,.chk-fix-btn,.rap-btn,.csp-btn,.wx-btn,.wx-refresh,.gw-pdf,.brb-later,.lac-off,.photo-src-btn,.inapp-go,.inapp-x,.theme-seg button,.chk-share-btn,.chk-mode-tab{border-radius:4px!important}
+.cat-card,.site-card,.stat-box,.gw-item,.gw-note,.gw-entry,.chk-item,.chk-open-item,.chk-hist-item,.chk-tip,.install-app-card,.pending-overview-card,.wx-card,.hz-group,.ibk-cat,.ibk-bundle,.shared-risk-item,.atp-option,.check-start-card,.backup-reminder-banner,.tridandi-banner,.purpose-card,.chk-heat-banner,.chk-cold-banner,.risk-action-panel,.action-hazard-item{border-radius:6px!important}
+.modal,.photo-src-sheet,.preset-modal,.confirm-box{border-radius:8px!important}
+.fab{border-radius:8px!important}
+.gw-searchbox input,.field input,.field select,.field textarea{border-radius:4px!important}
+/* 2) 머리글: 흰 바탕 + 청록→파랑 그라데이션 선 */
+.topnav{border-bottom:3px solid transparent!important;border-image:linear-gradient(90deg,var(--gov-g1),var(--gov-g2)) 1!important}
+/* 3) 안내 상자: 연한 하늘색 + 파란 테두리 + 그라데이션 아이콘 */
+
+.purpose-strip::after{content:'';display:block;clear:both}
+/* 4) 소제목: 파란 고리 불릿 + 굵은 글씨 */
+.label-sm,.chk-section-title{display:flex;align-items:center;gap:7px}
+.label-sm::before,.chk-section-title::before{content:'';flex:0 0 11px;height:11px;border-radius:50%;border:3px solid var(--gov-g2);box-sizing:border-box}
+.label-sm{font-size:13.5px!important;font-weight: 700!important;color:var(--c-text)!important}
+/* 5) 통계: 상단 굵은 선(표 머리선) + 번호 원 느낌의 숫자 */
+.stat-box{border-top:3px solid var(--gov-navy)!important}
+.stat-num{color:var(--gov-navy)!important;font-weight: 700}
+:root[data-theme="dark"] .stat-box{border-top-color:#5AA2F0!important}
+:root[data-theme="dark"] .stat-num{color:#8DC0F7!important}
+/* 6) 목록 카드: 왼쪽 막대 대신 표처럼 반듯한 선 */
+.site-card::before{width:4px;background:linear-gradient(180deg,var(--gov-g1),var(--gov-g2))!important;border-radius:0!important}
+.gw-item,.chk-item{border-color:var(--c-border)!important}
+/* 7) 버튼: 주요=남색 채움, 삭제·위험=붉은색, 보조=회색 */
+.btn-outline,.btn-secondary{background:var(--gov-gray)!important;border:1px solid var(--c-border2)!important;color:var(--c-text)!important}
+.btn-danger{background:var(--gov-red)!important}
+.btn-primary{background:var(--gov-navy)!important}
+:root[data-theme="dark"] .btn-primary{background:var(--c-orange)!important}
+/* 8) 칩(분류): 알약형 유지, 선택 시 남색 채움 */
+.gw-chip.on,.gw-chip.active,.edu-filter-chip.on,.edu-filter-chip.active{background:var(--gov-navy)!important;color:#fff!important;border-color:var(--gov-navy)!important}
+@media(max-width:400px){#scHome .topnav{flex-wrap:nowrap}#scHome .topnav-action{padding:8px 8px;font-size:12.5px;min-height:38px}#scHome .brand-logo{width:38px;height:38px;margin-right:6px}#scHome .home-logo{font-size:20px}#scHome .topnav>span{min-width:0}}
+@media(max-width:340px){#scHome .topnav-action{padding:8px 6px;font-size:12px;gap:3px}#scHome .brand-logo{width:34px;height:34px;margin-right:4px}#scHome .home-logo{font-size:18px}}
+/* 9) 하단 안내(누리집 하단 구성 참고) */
+.gov-foot{margin:28px -16px -8px;padding:18px 16px 96px;background:var(--gov-gray);border-top:1px solid var(--c-border);font-size:12px;color:var(--c-muted);line-height:1.7}
+.gov-foot b{color:var(--c-text);font-size:13px}
+.gov-foot .gf-row{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.gov-foot .gf-row span{border:1px solid var(--c-border2);background:var(--c-surface);padding:3px 8px;border-radius:3px;font-size:11.5px}
+
+/* ═══ 글꼴 정리: 한 가지 글꼴·한 가지 기준 ═══ */
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);line-height:1.55;letter-spacing:-.01em;font-synthesis:none;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font-family:var(--font-body);letter-spacing:inherit}
+h1,h2,h3,.topnav-title,.home-logo{letter-spacing:-.02em}
+b,strong{font-weight:700}
+.btn,.topnav-action,.csp-btn,.fab,.chk-btn{font-weight:700}
+.stat-num,.home-logo{font-weight:700!important}
+.label-sm{font-weight:700!important}
+/* 홈 맨 위 안내: 버튼처럼 보이지 않는 평문 한 줄 */
+.purpose-strip{display:block;margin:2px 2px 14px;padding:0;background:none;border:none;border-radius:0;font-size:14px;font-weight:400;line-height:1.6;color:var(--c-muted)}
+.purpose-strip b{color:var(--gov-navy);font-weight:700}
+:root[data-theme="dark"] .purpose-strip b{color:#8DC0F7}
+
+.chk-mode-tab.active.full,.chk-set-chip.active{background:var(--c-orange)!important;color:#fff!important;border-color:var(--c-orange)!important}
+.chk-mode-tab.active.add{background:var(--gov-info)!important;color:var(--gov-navy)!important;border-color:var(--gov-info-line)!important}
+:root[data-theme="dark"] .chk-mode-tab.active.full,:root[data-theme="dark"] .chk-set-chip.active{color:#0B1220!important}
+
+/* ═══ 위험성평가 입력: 단계 표시 ═══ */
+.rstep-bar{display:flex;gap:6px;margin:0 0 14px}
+.rstep{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 4px;border:1px solid var(--c-border2);background:var(--c-surface);color:var(--c-muted);border-radius:4px;font-size:13px;font-weight:600;cursor:pointer}
+.rstep b{width:20px;height:20px;border-radius:50%;background:var(--c-border2);color:#fff;font-size:12px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 20px}
+.rstep.on{border-color:var(--c-orange);color:var(--c-orange);background:rgba(var(--rgb-primary),.07)}
+.rstep.on b{background:var(--c-orange)}
+.rstep-nav{display:flex;gap:8px;margin:6px 0 18px}
+.rstep-nav .btn{flex:1}
+#scNewRisk .scroll-body[data-step="1"]>.rs2,#scNewRisk .scroll-body[data-step="1"]>.rs3,
+#scNewRisk .scroll-body[data-step="2"]>.rs1,#scNewRisk .scroll-body[data-step="2"]>.rs3,
+#scNewRisk .scroll-body[data-step="3"]>.rs1,#scNewRisk .scroll-body[data-step="3"]>.rs2{display:none!important}
+/* 도움말 번호 */
+.ob-no{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:var(--c-orange);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+
+.mono{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:rgba(var(--rgb-primary),.1);color:var(--c-orange);font-weight:700;font-size:16px;font-family:var(--font-body);line-height:1}
+.report-item-icon .mono,.pw-icon .mono{width:30px;height:30px;font-size:14px}
+
+.rule-skip{display:block;font-size:13.5px;line-height:1.6;padding:10px 12px;border:1px solid var(--c-border2);border-radius:6px;background:var(--gov-gray,var(--c-bg));margin-bottom:12px}
+.rule-skip small{color:var(--c-muted);display:block;margin-left:22px}
+.rule-skip input{width:auto;margin-right:6px;vertical-align:middle}
+
+/* ═══ 보고서(A4) 공문 서식: 남색 단색 + 각진 표 ═══ */
+#reportDoc .rd-section-title,#riskReportDoc .rrd-section-title,.rd-section-title{color:#0A4C94!important;border-left-color:#0A4C94!important}
+.rd-law-box{background:#EEF3FA!important;border-left:4px solid #0A4C94!important;border-radius:0!important}
+.rd-content-box,.rrd-memo{background:#F6F7F9!important;border-radius:0!important;border:1px solid #D5DBE5}
+.rd-photo,.rrd-photo,.rd-photo-single,.rd-photo-empty,.rrd-action-card{border-radius:0!important}
+.rrd-initial{background:#E5F1FD!important;color:#0A4C94!important}
+.rrd-periodic{background:#E8F4F2!important;color:#0B6B63!important}
+.rd-attendees th,.rrd-attendees th{background:#E9EEF5!important;border-color:#AEB8C9!important}
+#reportDoc table th,#riskReportDoc table th,#checkReportDoc table th,#checkReportPreview table th{background:#EEF2F8}
+#reportDoc table td,#reportDoc table th,#riskReportDoc table td,#riskReportDoc table th,#checkReportDoc table td,#checkReportDoc table th,#checkReportPreview table td,#checkReportPreview table th{border-color:#AEB8C9}
+.rd-title,.rrd-title{font-weight:800!important;letter-spacing:-.01em}
+.hazard-card.collapsed .hazard-body{display:none}
+.hazard-tg{background:none;border:1px solid var(--c-border2);color:var(--c-muted);border-radius:4px;padding:3px 8px;font-size:12px;font-weight:600;cursor:pointer;margin-left:auto}
+.hazard-tg+.hazard-del{margin-left:6px}
+.hz-sum{padding:2px 14px 12px;font-size:13px;color:var(--c-muted);line-height:1.5;cursor:pointer}
+
+.hz-summary{font-size:12px;color:var(--c-muted);margin:0 0 8px;padding:6px 2px}
+.hz-summary b{color:var(--gov-red,#C62828)}
+.chz-rec{display:block;width:100%;text-align:left;background:var(--c-card);border:1px solid var(--c-border2);border-radius:6px;padding:11px 12px;margin-bottom:8px;font:inherit;color:inherit;cursor:pointer}
+.chz-rec b{display:block;font-size:13.5px;font-weight:700}
+.chz-rec span{display:block;font-size:11.5px;color:var(--c-muted);margin-top:2px}
+.chz-back{background:none;border:0;color:var(--gov-navy,#0A4C94);font:inherit;font-size:12.5px;padding:4px 0 8px;cursor:pointer}
+.chz-all{display:flex;gap:8px;align-items:center;font-size:12.5px;font-weight:700;padding:6px 2px 8px;border-bottom:1px solid var(--c-border)}
+.chz-item{display:flex;gap:10px;align-items:flex-start;padding:9px 2px;border-bottom:1px solid var(--c-border);font-size:13px;line-height:1.5}
+.chz-item input,.chz-all input{width:20px;height:20px;flex:none;margin-top:1px}
+.chz-item em{display:block;font-style:normal;font-size:11px;color:var(--c-muted)}
+.hazard-card-header{flex-wrap:wrap;row-gap:6px}
+.hazard-card-header .hazard-del,.hazard-card-header .hazard-tg{font-size:11.5px!important;padding:4px 9px!important;min-height:30px!important;white-space:nowrap;line-height:1.2;width:auto!important;height:auto!important}
+.hazard-card-header .hazard-tg+.hazard-tg,.hazard-card-header .hazard-tg+.hazard-del{margin-left:6px}
+.hazard-card-header .risk-level-badge{white-space:nowrap}
+.hz-acts{display:flex;gap:6px;margin-left:auto;flex:none}
+.hazard-card-header .hz-acts .hazard-tg,.hazard-card-header .hz-acts .hazard-del{margin-left:0!important}
+.hz-btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.hz-btnrow .btn{flex:1 1 140px;white-space:nowrap;min-height:44px}
+
+/* A4 보고서 정돈 */
+.rrd-impl{width:100%;border-collapse:collapse;font-size:11px;margin-top:2px}
+.rrd-impl th{width:24%;text-align:left;background:#EEF2F8;color:#1E2340;font-weight:700;padding:6px 9px;border:1px solid #AEB8C9}
+.rrd-impl td{padding:6px 9px;border:1px solid #AEB8C9;color:#222;line-height:1.5}
+#riskReportDoc .rrd-section,#checkReportDoc .rrd-section,#checkReportPreview .rrd-section{margin-bottom:16px;page-break-inside:avoid;break-inside:avoid}
+#riskReportDoc .rrd-sign,#checkReportDoc .rrd-sign,#checkReportPreview .rrd-sign{page-break-inside:avoid;break-inside:avoid;margin-top:18px}
+#riskReportDoc table tr,#checkReportDoc table tr,#checkReportPreview table tr{page-break-inside:avoid;break-inside:avoid}
+.rrd-footer{margin-top:26px!important;padding-top:10px!important;border-top:1px solid #AEB8C9!important;color:#6B7280!important;font-size:9.5px!important;line-height:1.7}
+.rrd-footer div{color:#4B5563!important;font-size:9.5px!important}
+.rd-signsheet-page{margin-top:30px}
+.rd-signsheet-header{border-bottom-color:#0A4C94!important}
+.rd-signsheet-title{font-weight:700!important}
+.rd-att-role-mgr{color:#0A4C94!important}
+.rd-att-role-rep{color:#0B6B63!important}
+.rd-attendees th{background:#EEF2F8!important;border-color:#AEB8C9!important}
+.rd-attendees td{border-color:#C9D1DE!important}
+
+.ek-hint{font-size:12.5px;font-weight:700;color:var(--gov-navy,#0A4C94);margin-top:6px;line-height:1.5}
+.ek-more{margin-top:6px}.ek-more summary{font-size:12px;color:var(--c-muted);cursor:pointer;padding:4px 0}
+.att-quick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;align-items:center}
+.att-quick .btn{min-height:40px;font-size:12.5px;white-space:nowrap}
+.att-count{display:flex;gap:6px;align-items:center}
+.att-count input{width:64px;min-height:40px;padding:0 8px;text-align:center}
+.home-stats.compact{margin-top:14px}
+.home-stats.compact .stat-box{padding:8px 4px}
+.home-stats.compact .stat-num{font-size:20px}
+.home-stats.compact .stat-lbl{font-size:10.5px}
+.chk-keep{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--c-muted);margin:-2px 0 12px}
+.chk-keep input{width:20px;height:20px}
+.chk-cu-del{background:none;border:1px solid var(--c-border2);color:var(--c-muted);border-radius:4px;font:inherit;font-size:11px;padding:2px 7px;margin-left:6px;cursor:pointer;white-space:nowrap}
+.hz-summary{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+.hz-sum-act{display:flex;gap:6px;flex-wrap:wrap}
+.hz-sum-act button{background:none;border:1px solid var(--c-border2);color:var(--c-muted);border-radius:4px;font:inherit;font-size:11.5px;padding:4px 9px;min-height:30px;cursor:pointer}
+.cold-aid{background:var(--gov-info);border:1px solid var(--gov-info-line);border-radius:6px;padding:10px 12px;margin:0 0 12px;font-size:12.5px;line-height:1.65}
+.cold-aid summary{font-weight:700;cursor:pointer;color:var(--gov-navy,#0A4C94)}
+.cold-aid div{margin-top:6px}
+.cold-aid-src{font-size:11px;color:var(--c-muted)}
 </style>
 </head>
 <body>
@@ -1459,35 +1613,18 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
 <div class="screen show" id="scHome">
   <div class="topnav">
     <div class="brand-logo" id="brandLogo"><img src="data:image/png;base64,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" alt="대한민국 정부 상징" onload="this.parentNode.classList.add('has')" onerror="this.remove()"></div>
-    <span style="display:flex;flex-direction:column;line-height:1.15;"><span class="home-logo">현장<span style="color:var(--c-text);">수첩</span></span><span style="font-size:10.5px;color:var(--c-muted);margin-top:2px;white-space:nowrap;">건설현장 안전점검·필수서류</span></span>
+    <span style="display:flex;flex-direction:column;line-height:1.15;"><span class="home-logo">현장<span style="color:var(--c-text);">수첩</span></span><span style="font-size:10.5px;color:var(--c-muted);margin-top:2px;white-space:nowrap;">건설현장 안전점검·기본서류</span></span>
     <button class="topnav-action ghost" onclick="openModal('modalOnboarding')" style="margin-left:auto;">❓ 도움말</button>
     <button class="topnav-action ghost" onclick="openModal('modalSettings')">⚙ 설정</button>
   </div>
   <div class="scroll-body" style="padding-top:16px;">
     <div class="purpose-strip">건설현장의 위험을 먼저 찾아 고치는 것이 <b>중대재해 예방</b>의 시작입니다.</div>
-    <div class="backup-reminder-banner" id="backupReminderBanner" onclick="openSettingsModal()" style="display:none;">
-      <div class="brb-icon">💾</div>
-      <div class="brb-text" id="backupReminderText"></div>
-      <button type="button" class="brb-later" onclick="event.stopPropagation();snoozeBackupAlert()">나중에<br><small>7일 뒤</small></button>
-      <div class="cat-arrow">›</div>
-    </div>
-    <div class="install-app-card" id="installAppCard" onclick="triggerInstallApp()">
-      <div class="poc-icon">📱</div>
-      <div class="poc-info">
-        <div class="poc-title" style="color:var(--c-blue);">앱처럼 설치하기</div>
-        <div class="poc-desc">홈 화면에 아이콘을 추가하면 더 빠르고 편하게 쓸 수 있습니다</div>
-      </div>
-      <div class="cat-arrow">›</div>
-    </div>
+    
+    
     <div class="check-start-card" id="homeCheckCard" style="display:none;"></div>
     <div class="wx-card" id="homeWeatherCard" style="display:none;"></div>
     <div id="homeColdCard" style="display:none;"></div>
-    <div class="home-stats">
-      <div class="stat-box"><div class="stat-num" id="statSites">0</div><div class="stat-lbl">등록 현장</div></div>
-      <div class="stat-box"><div class="stat-num" id="statReports">0</div><div class="stat-lbl">총 기록 (교육+평가)</div></div>
-      <div class="stat-box"><div class="stat-num" id="statThisMonth">0</div><div class="stat-lbl">이번달 교육</div></div>
-    </div>
-
+    
     <div style="padding:0 16px 10px; display:flex; align-items:center; justify-content:space-between;">
       <span class="label-sm">등록된 현장</span>
       <span id="siteCount" class="badge badge-orange">0 곳</span>
@@ -1498,11 +1635,32 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
         <p>등록된 현장이 없습니다.<br>아래 <b>현장 추가</b> 버튼을 눌러 현장을 추가하십시오.</p>
       </div>
     </div>
+    <div class="install-app-card" id="installAppCard" onclick="triggerInstallApp()">
+      <div class="poc-icon">📱</div>
+      <div class="poc-info">
+        <div class="poc-title" style="color:var(--c-blue);">앱처럼 설치하기</div>
+        <div class="poc-desc">홈 화면에 아이콘을 추가하면 더 빠르고 편하게 쓸 수 있습니다</div>
+      </div>
+      <div class="cat-arrow">›</div>
+    </div>
+    <div class="backup-reminder-banner" id="backupReminderBanner" onclick="openSettingsModal()" style="display:none;">
+      <div class="brb-icon">💾</div>
+      <div class="brb-text" id="backupReminderText"></div>
+      <button type="button" class="brb-later" onclick="event.stopPropagation();snoozeBackupAlert()">나중에<br><small>7일 뒤</small></button>
+      <div class="cat-arrow">›</div>
+    </div>
+    <div class="home-stats compact">
+      <div class="stat-box"><div class="stat-num" id="statSites">0</div><div class="stat-lbl">등록 현장</div></div>
+      <div class="stat-box"><div class="stat-num" id="statReports">0</div><div class="stat-lbl">이번 달 점검 (일)</div></div>
+      <div class="stat-box"><div class="stat-num" id="statThisMonth">0</div><div class="stat-lbl">이번 달 서류 (교육·평가)</div></div>
+    </div>
+
     <button type="button" class="gw-entry" onclick="openGwanri()">
       <span class="gw-entry-ic">📑</span>
       <span class="gw-entry-tx"><b>산업안전보건관리비</b><small>관련 질의회시 검색 (99건)</small></span>
       <span class="gw-entry-go">›</span>
     </button>
+    <div class="gov-foot"><b>현장수첩</b><br>건설현장 안전점검·기본서류 도우미<br><span class="gf-org">대구지방고용노동청 건설산재예방감독과 제작·배포</span><br>입력한 자료는 이 기기에만 저장됩니다. 중요한 자료는 설정에서 백업해 두십시오.<div class="gf-row"><span>법령 근거 항목 표시</span><span>그 외는 권고사항</span></div></div>
   </div>
   <button class="fab" onclick="openModal('modalNewSite')"><span style="font-size:26px;line-height:1;">+</span> 현장 추가</button>
 </div>
@@ -1539,7 +1697,7 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
         <div class="cat-icon">⚠️</div>
         <div class="cat-info">
           <div class="cat-name">위험성평가</div>
-          <div class="cat-desc">최초평가 · 수시평가 · 조치결과 · 회의·공유</div>
+          <div class="cat-desc">최초·정기·수시평가 · 조치결과 · 회의·공유</div>
           <div class="cat-counts" id="catRiskCounts"></div>
         </div>
         <div class="cat-arrow">›</div>
@@ -1603,7 +1761,7 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
   <div class="report-save-bar"><div class="rsb-row"><button class="btn btn-success rsb-btn" onclick="downloadCheckReport()"><span class="rsb-ic">⬇</span><span>이미지 저장</span></button><button class="btn btn-share rsb-btn" onclick="shareCheckReport()">  <span class="rsb-ic">📤</span><span>카톡·문자 보내기</span></button></div></div>
   <div class="scroll-body" style="padding-bottom:120px;">
     <div class="report-viewer-wrap">
-      <div class="report-viewer-label">📄 PRE-WORK SAFETY CHECK</div>
+      <div class="report-viewer-label">📄 점검표 미리보기</div>
       <div class="report-scale-wrap"><div id="checkReportScaleWrap"></div></div>
     </div>
     <div style="font-size:11.5px;color:var(--c-muted);margin-top:10px;line-height:1.6;text-align:center;">
@@ -1695,8 +1853,8 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
         <div class="rtc-left">
           <div class="rtc-icon" style="background:rgba(255,209,102,.12);color:var(--c-yellow);">🔄</div>
           <div>
-            <div class="rtc-name">수시 위험성평가</div>
-            <div class="rtc-desc">작업 변경·사고 발생 시 수시 실시</div>
+            <div class="rtc-name">정기·수시 위험성평가</div>
+            <div class="rtc-desc">매년 1회 이상 정기평가 · 작업 변경 시 수시평가</div>
           </div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;">
@@ -1727,6 +1885,19 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
         </div>
         <div style="display:flex;align-items:center;gap:8px;">
           <span id="cntMeetingShare" class="badge badge-blue">0건</span>
+          <span style="color:var(--c-muted);font-size:20px;">›</span>
+        </div>
+      </div>
+      <div class="risk-type-card" onclick="openRuleModal()">
+        <div class="rtc-left">
+          <div class="rtc-icon" style="background:rgba(var(--rgb-primary),.1);color:var(--c-orange);">📖</div>
+          <div>
+            <div class="rtc-name">위험성평가 실시규정</div>
+            <div class="rtc-desc">최초평가 시 작성 (지침 제19조)</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span id="cntRule" class="badge badge-blue">미작성</span>
           <span style="color:var(--c-muted);font-size:20px;">›</span>
         </div>
       </div>
@@ -1772,8 +1943,9 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
     <button class="topnav-action ghost home-btn" onclick="goScreen('scHome')" title="처음으로">🏠 처음으로</button>
   </div>
   <div class="scroll-body">
-    <div class="label-sm" style="margin-bottom:10px;">기본 정보</div>
-    <div class="card">
+    <div class="rstep-bar" id="rstepBar"></div>
+    <div class="label-sm rs1" style="margin-bottom:10px;">기본 정보</div>
+    <div class="card rs1">
       <div class="field" id="riskDateField">
         <label id="riskDateLabel">평가일자 *</label>
         <input type="date" id="rInpDate">
@@ -1782,6 +1954,16 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
       <div class="field" id="workNameField">
         <label id="workNameLabel">작업·공정명 *</label>
         <input type="text" id="rInpWork" placeholder="예: 철근 배근, 거푸집 조립, 비계 설치">
+      </div>
+      <div class="field" id="evalKindField" style="display:none;">
+        <label>평가 종류 *</label>
+        <select id="rInpEvalKind">
+          <option value="ondemand">수시평가 (지침 제15조)</option>
+          <option value="regular">정기평가 (지침 제14조)</option>
+          <option value="continuous">상시평가 (지침 제16조)</option>
+        </select>
+        <div id="evalKindHint" class="ek-hint"></div>
+        <details class="ek-more"><summary>평가 종류가 헷갈리면</summary><div style="font-size:12px;color:var(--c-muted);line-height:1.6;margin-top:4px;">정기평가는 매년 1회 이상 실시합니다. 수시평가는 설비·작업방법 변경 등 새로운 위험이 생길 때 관련 작업을 시작하기 전까지 실시합니다. 상시평가는 최초평가 후 매월 1회 이상 근로자가 참여해 평가하는 방식이며, 매월 실시하면 정기평가를 한 것으로 봅니다(매주 논의·공유, 매 작업일 작업 전 안전점검회의 병행).</div></details>
       </div>
       <div class="field" id="locationField">
         <label id="locationLabel">평가 장소 / 구역</label>
@@ -1825,10 +2007,11 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
       </div>
     </div>
 
-    <div id="riskHazardSection">
+    <div class="rstep-nav rs1"><button class="btn btn-primary" onclick="riskStepGo('next')">다음 단계 ›</button></div>
+    <div id="riskHazardSection" class="rs2">
       <div class="label-sm" style="margin-bottom:10px;">위험요인 및 평가 <span style="color:var(--c-muted);font-size:10px;">위험도 = 빈도×강도</span></div>
       <div id="initialPresetBanner" style="display:none;margin-bottom:10px;">
-        <div style="background:rgba(239,69,101,.08);border:1px solid rgba(239,69,101,.25);border-radius:8px;padding:12px 14px;">
+        <div style="background:var(--gov-info);border:1px solid var(--gov-info-line);border-radius:6px;padding:12px 14px;">
           <div style="display:flex;align-items:flex-start;gap:10px;">
             <span style="font-size:22px;">📋</span>
             <div style="flex:1;min-width:0;">
@@ -1842,43 +2025,71 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
           </div>
         </div>
       </div>
+      <div id="hzSummary" class="hz-summary"></div>
       <div id="hazardList"></div>
-      <div style="display:flex;gap:8px;margin-bottom:18px;">
+      <div class="hz-btnrow">
         <button class="btn btn-outline" style="font-size:13px;" onclick="addHazardRow()">+ 위험요인 추가</button>
+        <button class="btn btn-outline" style="font-size:13px;" id="hzCopyBtn" onclick="openCopyHazards()">지난 평가에서 불러오기</button>
         <button class="btn btn-outline" style="font-size:13px;color:var(--c-red);border-color:rgba(239,69,101,.3);" onclick="clearHazardRows()" id="hazardClearBtn" style="display:none;">🗑 전체 삭제</button>
       </div>
     </div>
 
     <!-- 조치 증빙 전용 섹션 (action 타입일 때만 표시) -->
-    <div id="actionEvidenceSection" style="display:none;">
+    <div id="actionEvidenceSection" class="rs2" style="display:none;">
       <div class="label-sm" style="margin-bottom:6px;">연계 위험성평가 조치 현황</div>
       <div id="actionHazardList"></div>
     </div>
 
-    <div class="label-sm" style="margin-bottom:10px;" id="riskMemoLabel">메모 / 조치내용</div>
-    <div class="card">
+    <div class="rstep-nav rs2"><button class="btn btn-outline" onclick="riskStepGo('prev')">‹ 이전 단계</button><button class="btn btn-primary" onclick="riskStepGo('next')">다음 단계 ›</button></div>
+    <div class="label-sm rs3" style="margin-bottom:10px;" id="riskMemoLabel">메모 / 조치내용</div>
+    <div class="card rs3">
       <div class="field" style="margin:0;">
         <textarea id="rInpMemo" placeholder="평가 결과 및 조치 내용 입력" style="min-height:80px;margin:0;"></textarea>
       </div>
     </div>
 
-    <div id="sharedRiskSection" style="margin-top:18px;display:none;">
+    <div id="sharedRiskSection" class="rs3" style="margin-top:18px;display:none;">
       <div class="label-sm" style="margin-bottom:6px;">공유·주지한 위험성평가/조치 선택</div>
       <div style="font-size:11px;color:var(--c-muted);margin-bottom:10px;line-height:1.6;">
-        💡 산업안전보건법 제36조제4항 — 이 회의·공유에서 실제로 다룬 위험성평가나 조치결과를 선택하면, 해당 기록에 "공유됨" 표시가 남아 나중에 확인할 수 있습니다.
+        실시 전에는 평가 일정을, 실시 후에는 찾아낸 위험요인·위험성 결정 결과·개선대책과 그 이행 결과를 근로자에게 알려야 합니다. (법 제36조제4항, 시행규칙 제37조의3) 이 회의·공유에서 다룬 기록을 선택하면 해당 기록에 "공유됨" 표시가 남습니다.
       </div>
       <div class="card">
+        <div class="field">
+          <label>근로자에게 어떻게 알렸나요?</label>
+          <select id="rInpShareMethod">
+            <option value="작업 전 안전점검회의 등 정기적인 회의">작업 전 안전점검회의 등 정기적인 회의</option>
+            <option value="안전보건교육">안전보건교육 (법 제29조)</option>
+            <option value="설명회 개최">설명회 개최</option>
+            <option value="사업장 게시">사업장 게시</option>
+            <option value="문서 전달">문서 전달</option>
+            <option value="전자적인 방법을 통한 전달">전자적인 방법을 통한 전달</option>
+            <option value="그 밖에 입증 가능한 명시적인 방법">그 밖에 입증 가능한 명시적인 방법</option>
+          </select>
+        </div>
         <div id="sharedRiskList" style="display:flex;flex-direction:column;gap:6px;max-height:260px;overflow-y:auto;"></div>
         <div id="sharedRiskEmpty" style="display:none;font-size:12px;color:var(--c-muted);text-align:center;padding:12px 0;">이 현장에 위험성평가 기록이 아직 없습니다.</div>
       </div>
     </div>
 
-    <div id="riskAttendeeSection" style="margin-top:18px;">
+    <div id="riskAttendeeSection" class="rs3" style="margin-top:18px;">
       <div class="label-sm" style="margin-bottom:6px;" id="riskAttendeeSectionLabel">참석자</div>
       <div id="riskAttendeeLegalNote" style="font-size:11px;color:var(--c-muted);margin-bottom:10px;line-height:1.6;">
-        💡 산업안전보건법 제36조제2항·제3항 — 위험성평가 시 근로자를 참여시켜야 하며, 근로자대표가 요구하면 근로자대표도 참여시켜야 합니다.
+        해당 작업을 하는 근로자가 현장을 함께 돌며 점검하는 방식으로 의견을 내게 해야 합니다. 근로자대표가 요구하면 근로자대표도 참여시킵니다. (법 제36조제2항·제3항)
       </div>
       <div class="card">
+        <div class="field">
+          <label>근로자 의견은 어떻게 들었나요?</label>
+          <select id="rInpParticipation">
+            <option value="순회점검">현장을 함께 돌며 점검 (원칙)</option>
+            <option value="설문조사">설문조사 (함께 돌기 어려운 사정이 있을 때)</option>
+            <option value="면담">면담 (함께 돌기 어려운 사정이 있을 때)</option>
+            <option value="기타">그 밖의 방법으로 의견을 들음</option>
+          </select>
+        </div>
+        <div class="att-quick">
+          <button type="button" class="btn btn-outline btn-sm" onclick="copyLastAttendees()">지난 참석자 불러오기</button>
+          <span class="att-count"><input type="number" id="riskAttendeeCount" inputmode="numeric" min="1" max="200" placeholder="인원"><button type="button" class="btn btn-outline btn-sm" onclick="addAttendeesByCount()">명 한꺼번에 추가</button></span>
+        </div>
         <div class="attendee-chips" id="riskAttendeeChips"></div>
         <div class="att-add-form">
           <div class="att-add-row1">
@@ -1893,9 +2104,9 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
               <div class="work-dropdown" id="riskWorkDrop"></div>
             </div>
             <select id="riskAttendeeInputRole">
-              <option value="근로자">👷 근로자</option>
-              <option value="근로자대표">🎖️ 근로자대표</option>
-              <option value="관리자">📋 관리자</option>
+              <option value="근로자">근로자</option>
+              <option value="근로자대표">근로자대표 (해당 시)</option>
+              <option value="관리자">관리자</option>
             </select>
           </div>
           <button class="add-chip-btn" onclick="addRiskAttendee()">+ 참석자 추가</button>
@@ -1903,7 +2114,7 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
       </div>
     </div>
 
-    <div style="margin-top:18px;">
+    <div class="rs3" style="margin-top:18px;">
       <div class="label-sm" style="margin-bottom:6px;" id="riskPhotoSectionLabel">회의 및 조치 결과 공유 증빙사진 <span style="color:var(--c-muted);font-size:10px;">(보고서에 포함)</span></div>
       <div style="font-size:11px;color:var(--c-muted);margin-bottom:10px;line-height:1.6;" id="riskPhotoSectionNote">
         📌 위 위험요인별 📷 버튼으로 시정 전·후 사진을 개별 첨부할 수 있으며,<br>
@@ -1925,7 +2136,8 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
       </div>
     </div>
 
-    <div class="btn-row">
+    <div class="rstep-nav rs3"><button class="btn btn-outline" onclick="riskStepGo('prev')">‹ 이전 단계</button></div>
+    <div class="btn-row rs3">
       <button class="btn btn-outline" onclick="goScreen('scRiskList')">취소</button>
       <button class="btn btn-primary" onclick="saveRisk()">💾 저장</button>
     </div>
@@ -1947,7 +2159,7 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
   <div class="report-save-bar"><div class="rsb-row"><button class="btn btn-success rsb-btn" onclick="downloadRiskReport()"><span class="rsb-ic">⬇</span><span>이미지 저장</span></button><button class="btn btn-share rsb-btn" onclick="shareRiskById(curRiskId)">  <span class="rsb-ic">📤</span><span>카톡·문자 보내기</span></button></div></div>
   <div class="scroll-body" style="padding-bottom:120px;">
     <div class="report-viewer-wrap">
-      <div class="report-viewer-label">📄 RISK ASSESSMENT REPORT</div>
+      <div class="report-viewer-label">📄 보고서 미리보기</div>
       <div class="report-scale-wrap"><div id="riskReportScaleWrap"></div></div>
     </div>
 
@@ -2106,9 +2318,9 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
             <div class="work-dropdown" id="attendeeWorkDrop"></div>
           </div>
           <select id="attendeeInputRole">
-            <option value="근로자">👷 근로자</option>
-            <option value="근로자대표">🎖️ 근로자대표</option>
-            <option value="관리자">📋 관리자</option>
+            <option value="근로자">근로자</option>
+            <option value="근로자대표">근로자대표</option>
+            <option value="관리자">관리자</option>
           </select>
         </div>
         <button class="add-chip-btn" onclick="addAttendeeChip()">+ 참석자 추가</button>
@@ -2224,13 +2436,13 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
     </p>
     <p style="font-size:12px;color:var(--c-muted);margin-bottom:14px;line-height:1.7;">※ 개별 현장 정보가 우선 적용됩니다. 모든 데이터는 브라우저 내부에 저장됩니다.</p>
     <div style="background:rgba(255,209,102,.08);border:1px solid rgba(255,209,102,.25);border-radius:8px;padding:12px 14px;font-size:11.5px;color:var(--c-yellow);line-height:1.7;margin-bottom:14px;">
-      📌 산업안전보건법 제36조제5항에 따라 위험성평가 결과는 <b>3년간</b> 기록·보존해야 합니다.
+      📌 산업안전보건법 제36조제5항 및 같은 법 시행규칙 제37조의4제2항에 따라 위험성평가 결과는 <b>3년간</b>(개선대책 수립 완료 다음 날부터 기산) 기록·보존해야 합니다.
       "전체 데이터 초기화"나 개별 삭제 시 이 의무를 고려해 신중히 진행해 주십시오.
     </div>
     <div class="divider"></div>
     <label style="display:flex;align-items:center;gap:10px;min-height:44px;font-size:13.5px;margin-bottom:10px;cursor:pointer;">
       <input type="checkbox" id="cfgLastAssessOff" onchange="setLastAssessOff(this.checked)" style="width:22px;height:22px;flex-shrink:0;">
-      <span>현장 화면의 "마지막 위험성평가 ○일 전" 안내 끄기</span>
+      <span>현장 화면의 "마지막 위험성평가 경과일" 안내 끄기</span>
     </label>
     <div class="divider"></div>
     <div class="label-sm" style="margin-bottom:8px;">화면 테마</div>
@@ -2266,12 +2478,51 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
     <div class="divider"></div>
     <div style="font-size:11.5px;color:var(--c-muted);line-height:1.8;text-align:center;">
       <b style="color:var(--c-text);">현장수첩</b><br>
-      대구지방고용노동청 건설산재예방감독과 제작·배포<br>
-      중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구
+      중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구<br>
+      <b style="color:var(--c-text);">대구지방고용노동청 건설산재예방감독과</b> 제작·배포
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261211_04 · jslee89</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261211_20 · jslee89</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- 위험성평가 실시규정 -->
+
+<div class="modal-backdrop" id="modalCopyHz">
+  <div class="modal" style="max-width:520px;">
+    <div class="modal-title">
+      <span>지난 평가에서 위험요인 불러오기</span>
+      <button class="modal-close" onclick="closeModal('modalCopyHz')">✕<small>닫기</small></button>
+    </div>
+    <div style="font-size:12.5px;color:var(--c-muted);line-height:1.7;margin-bottom:10px;">이 현장의 이전 위험성평가에서 필요한 위험요인만 골라 가져옵니다. 현재조치 이행 체크와 사진은 가져오지 않습니다.</div>
+    <div id="copyHzBody"></div>
+    <button class="btn btn-primary" id="copyHzBtn" style="width:100%;margin-top:12px;display:none;" onclick="applyCopyHazards()">선택한 위험요인 가져오기</button>
+  </div>
+</div>
+<div class="modal-backdrop" id="modalRule">
+  <div class="modal" style="max-width:520px;">
+    <div class="modal-title">
+      <span>위험성평가 실시규정</span>
+      <button class="modal-close" onclick="closeModal('modalRule')">✕<small>닫기</small></button>
+    </div>
+    <div style="font-size:12.5px;color:var(--c-muted);line-height:1.7;margin-bottom:12px;">
+      사업주는 최초평가 때 아래 여섯 가지가 들어간 실시규정을 작성하고 지속적으로 관리해야 합니다(「사업장 위험성평가에 관한 지침」 제19조). 현장 사정에 맞게 고쳐 쓰십시오.
+    </div>
+    <label class="rule-skip"><input type="checkbox" id="ruleSkip" onchange="ruleSkipChange()"> 작성을 생략할 수 있는 현장입니다 <small>(상시근로자 5인 미만 또는 공사금액 1억원 미만 건설공사)</small></label>
+    <div id="ruleFields">
+      <div class="field"><label>1. 평가의 목적 및 방법</label><textarea id="ruleP" rows="4"></textarea></div>
+      <div class="field"><label>2. 평가담당자 및 책임자의 역할</label><textarea id="ruleR" rows="4"></textarea></div>
+      <div class="field"><label>3. 평가 시기</label><textarea id="ruleT" rows="4"></textarea></div>
+      <div class="field"><label>4. 근로자 및 근로자대표의 참여 방법</label><textarea id="ruleA" rows="4"></textarea></div>
+      <div class="field"><label>5. 근로자에 대한 공유 방법</label><textarea id="ruleS" rows="4"></textarea></div>
+      <div class="field"><label>6. 결과의 기록·보존 방법</label><textarea id="ruleK" rows="4"></textarea></div>
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-outline" onclick="saveRule(false)">저장</button>
+      <button class="btn btn-primary" onclick="saveRule(true)">저장하고 보고서 보기</button>
     </div>
   </div>
 </div>
@@ -2280,29 +2531,29 @@ button .ic[data-c], [class*="btn"] .ic[data-c], .fab .ic[data-c], .topnav-action
 <div class="modal-backdrop" id="modalOnboarding">
   <div class="modal" style="max-width:460px;">
     <div class="modal-title">
-      👋 처음 오셨나요?
+      처음 이용하시는 분께
       <button class="modal-close" onclick="closeModal('modalOnboarding')">✕<small>닫기</small></button>
     </div>
     <div style="background:rgba(255,209,102,.1);border:1px solid rgba(255,209,102,.3);border-radius:10px;padding:12px 14px;margin-bottom:16px;font-size:12px;line-height:1.7;color:var(--c-text);">
-      ⚠️ 이 앱은 현장의 안전점검과 서류 작성을 <b>도와드리는 보조 도구</b>이며, 안전관리를 대신해주는
+      ⚠️ 이 앱은 현장의 안전점검과 서류 작성을 <b>돕는 보조 도구</b>이며, 안전관리를 대신하는
       완벽한 도구는 아닙니다. 실제 현장 위험요인 확인, 순회점검, 근로자 안전교육 등에는
-      계속 세심한 주의를 기울여주시기 바랍니다.
+      계속 세심한 주의를 기울여 주십시오.
     </div>
     <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:16px;">
       <div style="display:flex;gap:12px;align-items:flex-start;">
-        <div style="font-size:24px;flex-shrink:0;">1️⃣</div>
+        <div class="ob-no">1</div>
         <div style="font-size:14px;line-height:1.6;"><b>현장 등록</b> — 오른쪽 아래 <b>현장 추가</b> 버튼을 눌러 현장을 먼저 등록하십시오.</div>
       </div>
       <div style="display:flex;gap:12px;align-items:flex-start;">
-        <div style="font-size:24px;flex-shrink:0;">2️⃣</div>
+        <div class="ob-no">2</div>
         <div style="font-size:14px;line-height:1.6;"><b>오늘 점검</b> — 현장을 누르면 맨 위에 <b>오늘 점검 시작</b>이 있습니다. 현장을 돌며 <b>○ 양호 / × 불량</b>을 누르고, 불량이면 위치와 사진을 남기십시오. 고친 뒤에는 <b>조치 완료</b>를 누릅니다. 누르지 않으면 내일도 표시됩니다.</div>
       </div>
       <div style="display:flex;gap:12px;align-items:flex-start;">
-        <div style="font-size:24px;flex-shrink:0;">3️⃣</div>
+        <div class="ob-no">3</div>
         <div style="font-size:14px;line-height:1.6;"><b>서류 만들기</b> — <b>위험성평가</b>와 <b>특별안전교육</b>은 필요할 때만 작성합니다. 작성하면 A4 보고서가 만들어집니다.</div>
       </div>
       <div style="display:flex;gap:12px;align-items:flex-start;">
-        <div style="font-size:24px;flex-shrink:0;">4️⃣</div>
+        <div class="ob-no">4</div>
         <div style="font-size:14px;line-height:1.6;"><b>보내기 · 저장</b> — <b>📤 카톡·문자로 보내기</b>로 사진과 함께 바로 전송하거나, <b>⬇ 이미지 저장</b>으로 A4 이미지를 내려받습니다.</div>
       </div>
       <div style="display:flex;gap:12px;align-items:flex-start;">
@@ -2490,7 +2741,7 @@ const WORK_TYPES = [
     hazards: '화재·폭발, 유해가스, 화상',
     law: [
       '용접 흄, 분진 및 유해광선 등의 유해성에 관한 사항',
-      '가스용접기, 압력조정기, 호스 및 취관두 등의 기기점검에 관한 사항',
+      '가스용접기, 압력조정기, 호스 및 취관두(불꽃이 나오는 용접기의 앞부분) 등의 기기점검에 관한 사항',
       '작업방법·순서 및 응급처치에 관한 사항',
       '안전기 및 보호구 취급에 관한 사항',
       '화재예방 및 초기대응에 관한 사항',
@@ -2574,7 +2825,7 @@ const WORK_TYPES = [
       '분말·원재료의 인체에 미치는 영향에 관한 사항',
       '저장탱크 내부작업 및 복장보호구 착용에 관한 사항',
       '작업의 지정·방법·순서 및 작업환경 점검에 관한 사항',
-      '팬·풍기 조작 및 취급에 관한 사항',
+      '팬·풍기(風旗) 조작 및 취급에 관한 사항',
       '분진 폭발에 관한 사항',
       '그 밖에 안전·보건관리에 필요한 사항',
     ]
@@ -2582,7 +2833,7 @@ const WORK_TYPES = [
   {
     no: 9, id: 'w09', constr: false,
     icon: '🔆', name: '가열·건조작업 (건조설비)',
-    sub: '위험물 관련 설비, 연료·전력 열원 사용 설비',
+    sub: '속부피 1㎥ 이상 위험물 관련 설비, 또는 연료 시간당 10kg 이상·전력 10kW 이상 열원 설비',
     hazards: '화재, 폭발, 고열',
     law: [
       '건조설비 내외면 및 기기기능의 점검에 관한 사항',
@@ -2594,7 +2845,7 @@ const WORK_TYPES = [
   {
     no: 10, id: 'w10', constr: false,
     icon: '🪵', name: '집재장치 조립·해체·운반작업',
-    sub: '원목 등 운반 집재장치 조립·해체·변경·수리',
+    sub: '집재장치 조립·해체·변경·수리 (출력 7.5kW 초과, 지간 경사거리 합계 350m 이상, 최대사용하중 200kg 이상)',
     hazards: '협착, 낙하, 장비 결함',
     law: [
       '기계의 브레이크 비상정지장치 및 운반경로, 각종 기능 점검에 관한 사항',
@@ -2667,7 +2918,7 @@ const WORK_TYPES = [
       '방호장치의 기능 및 사용에 관한 사항',
       '기계, 기구, 달기체인 및 와이어 등의 점검에 관한 사항',
       '화물의 권상·권하 작업방법 및 안전작업 지도에 관한 사항',
-      '기계·기구의 특성 및 동작원리에 관한 사항',
+      '기계·기구에 특성 및 동작원리에 관한 사항',
       '신호방법 및 공동작업에 관한 사항',
       '그 밖에 안전·보건관리에 필요한 사항',
     ]
@@ -2873,7 +3124,7 @@ const WORK_TYPES = [
   {
     no: 31, id: 'w31', constr: false,
     icon: '🔥', name: '보일러 설치·취급작업',
-    sub: '소형 보일러 등 제외 기준 초과 보일러',
+    sub: '소형 보일러 및 규칙 별표 5 제31호 가~라목 소규모 보일러 제외',
     hazards: '폭발, 화상',
     law: [
       '기계 및 기기 점화장치 계측기의 점검에 관한 사항',
@@ -3202,9 +3453,61 @@ function permanentDeleteTrashItem(kind, id) {
 }
 
 /* ══════════════ SCREEN NAV ══════════════ */
+function wtMono(wt) { const n = String((wt && wt.name) || '').replace(/^[\s(·★]+/, ''); return `<span class="mono">${escapeHtml(n.charAt(0) || '·')}</span>`; }
 function goScreen(id) {
   document.querySelectorAll('.screen').forEach(s => s.classList.remove('show'));
   document.getElementById(id).classList.add('show');
+  window.scrollTo(0, 0);
+  if (id === 'scNewRisk') riskStepGo(1);
+}
+/* 위험성평가 입력: 3단계(기본 정보 → 위험요인·조치 → 참여·공유·저장). 입력칸은 그대로 두고 보이는 단계만 바꿈 */
+
+/* 보고서(A4) 안의 그림 문자 제거 — 공문 서식에 맞춤. 체크·별·도형 기호는 남김 */
+const _RPT_KEEP = '✓✔✗✘☑☐★☆▲▼●○◯×';
+const _RPT_EMO = /[\p{Extended_Pictographic}\uFE0F\u200D]/gu;
+function stripReportEmoji(root) {
+  if (!root) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const list = []; while (w.nextNode()) list.push(w.currentNode);
+  list.forEach(n => {
+    const v = n.nodeValue; if (!v || !_RPT_EMO.test(v)) { _RPT_EMO.lastIndex = 0; return; } _RPT_EMO.lastIndex = 0;
+    const nv = v.replace(_RPT_EMO, ch => _RPT_KEEP.includes(ch) ? ch : '').replace(/^[ \u00a0]{2,}/, ' ').replace(/(^|\s)\s+/g, '$1');
+    if (nv !== v) n.nodeValue = nv;
+  });
+}
+(function () {
+  const sel = '[class^="rd-"],[class^="rrd-"],[class*=" rd-"],[class*=" rrd-"]';
+  let t = null;
+  new MutationObserver(muts => {
+    clearTimeout(t);
+    t = setTimeout(() => {
+      document.querySelectorAll(sel).forEach(el => { if (!el.parentElement || !el.parentElement.closest(sel)) stripReportEmoji(el); });
+    }, 30);
+  }).observe(document.documentElement, { childList: true, subtree: true });
+})();
+
+let _riskStep = 1;
+function riskStepHas2() {
+  const a = document.getElementById('riskHazardSection'), b = document.getElementById('actionEvidenceSection');
+  return !!((a && a.style.display !== 'none') || (b && b.style.display !== 'none'));
+}
+function riskStepGo(n) {
+  const has2 = riskStepHas2();
+  if (n === 'next') n = _riskStep + 1;
+  if (n === 'prev') n = _riskStep - 1;
+  if (n === 2 && !has2) n = (_riskStep === 3) ? 1 : 3;
+  n = Math.max(1, Math.min(3, n));
+  _riskStep = n;
+  const body = document.querySelector('#scNewRisk .scroll-body');
+  if (body) body.dataset.step = String(n);
+  const isAct = curRiskType === 'action';
+  const names = ['기본 정보', isAct ? '조치 확인' : '위험요인', '참여·저장'];
+  const bar = document.getElementById('rstepBar');
+  if (bar) {
+    let seq = 0;
+    bar.innerHTML = names.map((t, i) => { if (i === 1 && !has2) return ''; seq++;
+      return `<button type="button" class="rstep${(i+1) === n ? ' on' : ''}" onclick="riskStepGo(${i+1})"><b>${seq}</b><span>${t}</span></button>`; }).join('');
+  }
   window.scrollTo(0, 0);
 }
 
@@ -3234,12 +3537,12 @@ function toast(msg, dur=2200) {
 /* ══════════════ HOME ══════════════ */
 function renderHome() {
   const now = new Date();
-  const thisMonth = [...DB.reports, ...DB.risks].filter(r => {
-    const d = new Date(r.savedAt);
-    return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth();
-  }).length;
+  const ym = now.getFullYear() + '.' + String(now.getMonth() + 1).padStart(2, '0');
+  const thisMonth = [...DB.reports, ...DB.risks].filter(r => String(r.reportDate || '').startsWith(ym)).length;
+  chkEnsure();
+  const checkDays = new Set(DB.checks.filter(c => String(c.date || '').startsWith(ym) && c.items.some(i => i.result)).map(c => c.siteId + c.date)).size;
   document.getElementById('statSites').textContent = DB.sites.length;
-  document.getElementById('statReports').textContent = DB.reports.length + DB.risks.length;
+  document.getElementById('statReports').textContent = checkDays;
   document.getElementById('statThisMonth').textContent = thisMonth;
   document.getElementById('siteCount').textContent = DB.sites.length + ' 곳';
 
@@ -3401,7 +3704,7 @@ function renderSiteScreen(id) {
   const totalEdu  = DB.reports.filter(r => r.siteId === id).length;
   const catRisk = document.getElementById('catRiskCounts');
   const catEdu  = document.getElementById('catEduCounts');
-  if(catRisk) catRisk.innerHTML = `<span class="badge badge-red">${riskCnt.initial}건 최초</span><span class="badge badge-yellow">${riskCnt.periodic}건 수시</span><span class="badge badge-green">${riskCnt.action}건 조치</span>`;
+  if(catRisk) catRisk.innerHTML = `<span class="badge badge-red">${riskCnt.initial}건 최초</span><span class="badge badge-yellow">${riskCnt.periodic}건 정기·수시</span><span class="badge badge-green">${riskCnt.action}건 조치</span>`;
   if(catEdu)  catEdu.innerHTML  = `<span class="badge badge-blue">${totalEdu}건 기록</span>`;
   const _safetyName = s.hasSafetyManager === false ? '' : (s.safetyLabel || s.safety || '');
   document.getElementById('siteHeaderCard').innerHTML = `
@@ -3423,10 +3726,28 @@ function renderSiteScreen(id) {
       lacCard.innerHTML = `<div class="lac-icon">📋</div><div class="lac-text">아직 위험성평가를 실시하지 않았습니다. <b>최초 위험성평가</b>를 등록해 주십시오.</div><button type="button" class="lac-off" onclick="setLastAssessOff(true)" aria-label="이 안내 끄기">끄기 ✕</button>`;
     } else {
       const latest = assessments[0];
-      const daysAgo = Math.floor((Date.now() - new Date(latest.reportDate.replace(/\./g,'-')).getTime()) / (24*60*60*1000));
+      const dayMs = 24*60*60*1000;
+      const toT = d => new Date(d.replace(/\./g,'-')).getTime();
+      const daysAgo = Math.floor((Date.now() - toT(latest.reportDate)) / dayMs);
+      // 정기평가: 시행규칙 제37조제2항제2호 — 최초평가 다음 연도부터 매년 1회 이상 (지침 제14조). 종류 구분이 없던 예전 수시 기록은 정기평가로 인정
+      const regs = assessments.filter(x => x.rtype === 'initial' || (x.rtype === 'periodic' && x.evalKind !== 'ondemand'));
       let cls = 'ok', msg = `마지막 위험성평가: <b>${daysAgo}일 전</b> (${latest.reportDate})`;
-      if (daysAgo > 60) { cls = 'late'; msg += ' — 재평가가 필요할 수 있습니다'; }
-      else if (daysAgo > 30) { cls = 'warn'; msg += ' — 재평가를 고려해 보십시오'; }
+      const conts = assessments.filter(x => x.rtype === 'periodic' && x.evalKind === 'continuous');
+      if (regs.length) {
+        // 시행규칙 제37조제2항제2호: 최초평가를 실시한 연도의 다음 연도부터 매년 1회 이상 → 기준 연도의 12월 31일까지
+        const baseY = new Date(toT(regs[0].reportDate)).getFullYear();
+        const dueYear = baseY + 1;
+        const dueT = new Date(dueYear, 11, 31).getTime();
+        const left = Math.ceil((dueT - Date.now()) / dayMs);
+        const dueTxt = dueYear + '.12.31';
+        if (left < 0) { cls = 'late'; msg += `<br>정기평가 기한(${dueTxt})이 지났습니다. 정기평가는 최초평가 다음 연도부터 매년 1회 이상 실시해야 합니다.`; }
+        else if (left <= 30) { cls = 'warn'; msg += `<br>${dueYear}년 정기평가 기한: ${dueTxt} (${left}일 남음)`; }
+        else { msg += `<br>다음 정기평가: ${dueYear}년 중 (${dueTxt}까지)`; }
+      } else { cls = 'warn'; msg += '<br>정기평가 기록이 없습니다. 최초평가 다음 연도부터 매년 1회 이상 정기평가를 실시해야 합니다.'; }
+      if (conts.length) {   // 상시평가를 운영 중이면 매월 1회 이상 실시했는지 확인 (지침 제16조)
+        const cAgo = Math.floor((Date.now() - toT(conts[0].reportDate)) / dayMs);
+        if (cAgo > 31) { if (cls === 'ok') cls = 'warn'; msg += `<br>상시평가는 매월 1회 이상 실시해야 합니다. 마지막 상시평가 ${cAgo}일 전`; }
+      }
       lacCard.style.display = '';
       lacCard.className = `last-assess-card ${cls}`;
       lacCard.innerHTML = `<div class="lac-icon">${cls==='ok'?'✅':cls==='warn'?'⏰':'⚠️'}</div><div class="lac-text">${msg}</div><button type="button" class="lac-off" onclick="setLastAssessOff(true)" aria-label="이 안내 끄기">끄기 ✕</button>`;
@@ -3515,7 +3836,7 @@ function renderEduFilterChips() {
   html += usedTypes.map(wt => {
     const cnt = allReports.filter(r => r.workId === wt.id).length;
     return `<div class="edu-filter-chip ${eduFilterWorkId===wt.id?'active':''}" onclick="setEduFilter('${wt.id}')">
-      ${wt.constr?'<span class="star">★</span>':''}${wt.icon} ${wt.name} (${cnt})
+      ${wt.constr?'<span class="star">★</span>':''}${wt.name} (${cnt})
     </div>`;
   }).join('');
   wrap.innerHTML = html;
@@ -3549,7 +3870,7 @@ function renderEduAllListItems() {
     const photos = r.photos ? r.photos.length : 0;
     const att = r.attendees ? r.attendees.length : 0;
     return `<div class="report-item" onclick="curWorkId='${r.workId}';openReport('${r.id}')">
-      <div class="report-item-icon">${wt.icon || '📋'}</div>
+      <div class="report-item-icon">${wtMono(wt)}</div>
       <div class="report-item-info">
         <div class="report-item-date">📅 ${r.reportDate} &nbsp;<span class="badge badge-blue">${wt.name||'교육'}</span> ${wt.constr?'<span style="color:var(--c-orange);font-size:11px;">★</span>':''}</div>
         <div class="report-item-meta">👷 ${att}명 (관리자 ${(r.attendees||[]).filter(a=>a.role==='관리자').length}·대표 ${(r.attendees||[]).filter(a=>a.role==='근로자대표').length}·근로자 ${(r.attendees||[]).filter(a=>a.role!=='관리자'&&a.role!=='근로자대표').length}) · 📷${photos}장 · ⏱${durText(r)}</div>
@@ -4086,7 +4407,7 @@ function buildReportDoc(r) {
 
     <div class="rd-footer">
       ${recordStampHtml(r)}
-      본 확인서는 현장수첩(대구지방고용노동청 건설산재예방감독과)에 의해 자동 생성되었습니다.<br>
+      본 확인서는 현장수첩으로 작성되었습니다.<br>
       산업안전보건법 제29조(근로자에 대한 안전보건교육) 및 같은 법 시행규칙 제26조·별표5 라목(특별교육 대상 작업별 교육) 준수
     </div>`;
 }
@@ -4429,7 +4750,7 @@ let hazardRows  = [];
 
 const RISK_LABELS = {
   initial:  { name: '최초 위험성평가', icon: '🔍', badge: 'badge-red',    color: '#EF4565' },
-  periodic: { name: '수시 위험성평가', icon: '🔄', badge: 'badge-yellow', color: '#FFD166' },
+  periodic: { name: '정기·수시 위험성평가', icon: '🔄', badge: 'badge-yellow', color: '#FFD166' },
   action:   { name: '조치결과', icon: '✅', badge: 'badge-green', color: '#06D6A0' }
 };
 
@@ -4450,6 +4771,8 @@ function renderRiskScreen() {
   document.getElementById('cntPeriodic').textContent     = cnt.periodic     + '건';
   document.getElementById('cntRemediation').textContent  = cnt.remediation  + '건';
   document.getElementById('cntMeetingShare').textContent = cnt.meetingshare + '건';
+  { const st = DB.sites.find(x => x.id === curSiteId) || {}, c = document.getElementById('cntRule');
+    if (c) c.textContent = (st.rule && st.rule.skip) ? '생략 대상' : (st.rule && st.rule.date) ? '작성 ' + st.rule.date : '미작성'; }
   // Recent list (last 5)
   const recent = [...risks].sort((a,b) => b.savedAt.localeCompare(a.savedAt)).slice(0,5);
   const wrap = document.getElementById('riskRecentList');
@@ -4551,8 +4874,8 @@ function setPresetBanner(rtype) {
   if (open) { open.textContent = ini ? '공종·위험요인 직접 고르기' : '📋 자동 입력'; open.className = ini ? 'btn btn-outline btn-sm' : 'btn btn-primary btn-sm'; }
   if (tt) tt.textContent = ini ? '착공 전 전체 공종을 한 번에 평가' : '위험요인 예시 자동 입력';
   if (d) d.textContent = rtype === 'periodic'
-    ? '새로 시작하거나 바뀐 작업에 해당하는 공종만 골라, 필요한 위험요인만 불러오십시오.'
-    : '건축(아파트·주택·근생) 또는 토목(도로·하천·댐)을 고르면 위험요인과 예정 감소대책이 한 번에 작성됩니다. 해당 없는 공종만 빼면 됩니다.';
+    ? '새로 시작하거나 바뀐 작업에 해당하는 공종만 골라, 필요한 위험요인만 불러오십시오. 정기평가는 매년 1회 이상, 수시평가는 관련 작업을 시작하기 전까지 실시합니다. 중대재해가 발생하면 그 원인 요인을 수시평가하고, 아차사고도 평가 대상에 포함합니다(지침 제10조·제14조·제15조).'
+    : '건축(아파트·주택·근생) 또는 토목(도로·하천·댐)을 고르면 위험요인과 예정 감소대책이 한 번에 작성됩니다. 해당 없는 공종만 빼면 됩니다. 최초평가는 작업을 시작하기 전까지 실시하며, 실시규정을 함께 작성해야 합니다(상시근로자 5인 미만 또는 공사금액 1억원 미만 건설공사는 생략 가능, 지침 제13조·제19조).';
 }
 function goNewRiskEntry() {
   if (curRiskType === 'action') {
@@ -4640,6 +4963,10 @@ function goNewRisk() {
   _editingRiskId = null;
   selectedSharedRiskIds = [];
   timePairSet('rInpStart','rInpEnd','mtgDurText','','');
+  applyEvalKindRecommend();
+  document.getElementById('evalKindField').style.display = (curRiskType === 'periodic') ? '' : 'none';
+  document.getElementById('rInpParticipation').value = '순회점검';
+  document.getElementById('rInpShareMethod').selectedIndex = 0;
   // linkedSourceId는 여기서 초기화하지 않음 — 호출자(selectLinkedRisk, goActionFromReport 등)가
   // 미리 설정해둔 연계 정보를 유지해야 하므로, 초기화는 각 호출부에서 책임짐
   actionEvidenceItems = [];
@@ -4671,6 +4998,8 @@ function goNewRisk() {
   document.getElementById('hazardClearBtn').style.display = 'none';
   document.getElementById('riskMemoLabel').textContent = isAction ? '조치 내용 / 메모' : curRiskType==='initial' ? '평가 총평 (종합 의견)' : '평가 결과 / 메모';
   updateRiskPhotoSectionLabel(isAction);
+  document.getElementById('rInpMemo').placeholder = (isAction && (curActionKind === 'meeting' || curActionKind === 'share')) ? '회의·공유한 내용과 근로자 의견을 입력하십시오'
+    : isAction ? '조치한 내용을 입력하십시오' : '평가 결과와 총평을 입력하십시오';
   document.getElementById('rInpWork').placeholder = isAction ? '예: 낙하 위험 개선조치, 안전난간 설치' : '예: 철근 배근, 거푸집 조립, 비계 설치';
   document.getElementById('hazardList').innerHTML = '';
   resetWorkNameField();
@@ -4833,6 +5162,7 @@ function updateRiskPhotoSectionLabel(isAction) {
 
 function addHazardRow() {
   const id = Date.now();
+  if (hazardRows.length >= 2) hazardRows.forEach(h => { h._col = true; });   // 칸이 많아지면 앞의 칸은 접어서 한 줄 요약으로
   hazardRows.push({ id, desc: '', freq: 2, severity: 2, checks: [], checkedItems: [], measure: '' });
   if (riskPlanMode) hazardGroupOpen['✏️ 직접 추가'] = true;   // 묶음 보기에서도 새 칸이 바로 보이도록
   renderHazardList();
@@ -4840,6 +5170,67 @@ function addHazardRow() {
   const btn = document.getElementById('hazardClearBtn');
   if (btn) btn.style.display = '';
 }
+
+/* 지난 평가에서 위험요인 불러오기 · 카드 복제 · 요약 */
+let _copyHzSrc = null;
+function openCopyHazards() {
+  const list = DB.risks.filter(r => r.siteId === curSiteId && r.rtype !== 'action' && !r.deletedAt && (r.hazards || []).some(h => (h.desc || '').trim()) && r.id !== _editingRiskId)
+    .sort((a, b) => String(b.reportDate).localeCompare(String(a.reportDate)));
+  _copyHzSrc = null;
+  document.getElementById('copyHzBtn').style.display = 'none';
+  document.getElementById('copyHzBody').innerHTML = list.length ? list.map(r => {
+    const n = r.hazards.filter(h => (h.desc || '').trim()).length;
+    return `<button class="chz-rec" onclick="pickCopyHazardsSrc('${r.id}')"><b>${escapeHtml(riskNameOf(r))}</b><span>${escapeHtml(r.reportDate || '')} · ${escapeHtml(r.workName || '전체 공종')} · 위험요인 ${n}건</span></button>`;
+  }).join('') : '<div style="padding:18px 6px;text-align:center;color:var(--c-muted);font-size:13px;">이 현장에 불러올 수 있는 이전 평가가 없습니다.</div>';
+  openModal('modalCopyHz');
+}
+function pickCopyHazardsSrc(id) {
+  const r = DB.risks.find(x => x.id === id); if (!r) return;
+  _copyHzSrc = r;
+  const hs = r.hazards.filter(h => (h.desc || '').trim());
+  document.getElementById('copyHzBody').innerHTML =
+    `<button class="chz-back" onclick="openCopyHazards()">‹ 다른 평가 선택</button>
+     <label class="chz-all"><input type="checkbox" checked onchange="document.querySelectorAll('.chz-ck').forEach(c=>c.checked=this.checked)"> 전체 선택 (${hs.length}건)</label>` +
+    hs.map((h, i) => { const sc = (h.freq || 1) * (h.severity || 1);
+      return `<label class="chz-item"><input type="checkbox" class="chz-ck" value="${r.hazards.indexOf(h)}" checked><span>${escapeHtml(h.desc)}<em>위험도 ${sc}점 · ${getRLText(sc)}</em></span></label>`; }).join('');
+  document.getElementById('copyHzBtn').style.display = '';
+}
+function applyCopyHazards() {
+  if (!_copyHzSrc) return;
+  const idx = [...document.querySelectorAll('.chz-ck:checked')].map(c => +c.value);
+  if (!idx.length) { toast('❌ 가져올 위험요인을 선택하십시오'); return; }
+  hazardRows = hazardRows.filter(h => (h.desc || '').trim() || (h.checkedItems || []).length);
+  hazardRows.forEach(h => { h._col = true; });
+  idx.forEach((k, n) => { const h = _copyHzSrc.hazards[k];
+    hazardRows.push({ id: Date.now() + n, desc: h.desc, cat: h.cat, freq: h.freq, severity: h.severity, checks: [...(h.checks || [])], checkedItems: [], measure: h.measure || '', _col: true }); });
+  closeModal('modalCopyHz');
+  renderHazardList();
+  toast(idx.length + '건을 불러왔습니다. 내용을 확인하고 필요하면 고쳐 주십시오');
+}
+function dupHazardRow(id) {
+  const k = hazardRows.findIndex(x => x.id === id); if (k < 0) return;
+  const h = hazardRows[k];
+  hazardRows.forEach(x => { x._col = true; });
+  hazardRows.splice(k + 1, 0, { id: Date.now(), desc: h.desc, cat: h.cat, freq: h.freq, severity: h.severity, checks: [...(h.checks || [])], checkedItems: [], measure: h.measure || '', _col: false });
+  renderHazardList();
+}
+function setAllHazardCollapsed(c) { hazardRows.forEach(h => { h._col = c; }); renderHazardList(); }
+function removeEmptyHazards() {
+  const n = hazardRows.length;
+  hazardRows = hazardRows.filter(h => (h.desc || '').trim() || (h.checkedItems || []).length);
+  renderHazardList();
+  toast((n - hazardRows.length) + '개 빈 칸을 지웠습니다');
+}
+function updateHzSummary() {
+  const el = document.getElementById('hzSummary'); if (!el) return;
+  const filled = hazardRows.filter(h => (h.desc || '').trim());
+  if (!hazardRows.length) { el.style.display = 'none'; return; }
+  const hi = filled.filter(h => h.freq * h.severity >= 5).length;
+  el.style.display = '';
+  el.innerHTML = `<span>입력 ${filled.length}건 / 전체 ${hazardRows.length}건` + (hi ? ` · <b>높음 이상 ${hi}건</b>` : '') + `</span>` +
+    (hazardRows.length >= 3 ? `<span class="hz-sum-act"><button type="button" onclick="setAllHazardCollapsed(true)">모두 접기</button><button type="button" onclick="setAllHazardCollapsed(false)">모두 펼치기</button>` + (filled.length < hazardRows.length ? `<button type="button" onclick="removeEmptyHazards()">빈 칸 정리</button>` : '') + `</span>` : '');
+}
+function toggleHazardCard(id) { const h = hazardRows.find(x => x.id === id); if (!h) return; h._col = !h._col; renderHazardList(); }
 function removeHazardRow(id) {
   hazardRows = hazardRows.filter(h => h.id !== id);
   renderHazardList();
@@ -4869,13 +5260,16 @@ function renderHazardList() {
       ? `<span style="font-size:10px;font-family:var(--font-mono);color:${doneCk===totalCk?'var(--c-green)':'var(--c-yellow)'};">${doneCk}/${totalCk} 이행</span>`
       : '';
     return `
-    <div class="hazard-card" id="hr_${h.id}">
+    <div class="hazard-card${h._col ? ' collapsed' : ''}" id="hr_${h.id}">
       <div class="hazard-card-header">
         <span class="hazard-num">No.${i+1}</span>${h.cat ? `<span class="hazard-cat">${escapeHtml(h.cat)}</span>` : ''}
         <div class="risk-level-badge ${rlc}" id="rl_${i}" style="padding:2px 8px;font-size:10px;">${rlt}&nbsp;(${s}점)</div>
         ${ckBadge}
-        <button class="hazard-del" onclick="removeHazardRow(${h.id})">✕ 삭제</button>
+        <span class="hz-acts"><button class="hazard-tg" onclick="toggleHazardCard(${h.id})">${h._col ? '펼치기' : '접기'}</button>
+        <button class="hazard-tg" onclick="dupHazardRow(${h.id})">복제</button>
+        <button class="hazard-del" onclick="removeHazardRow(${h.id})">삭제</button></span>
       </div>
+      ${h._col ? `<div class="hz-sum" onclick="toggleHazardCard(${h.id})">${escapeHtml((h.desc || '').trim().slice(0, 60)) || '(내용 없음)'}</div>` : ''}
       <div class="hazard-body">
 
         <!-- ① 유해·위험요인 -->
@@ -4947,6 +5341,7 @@ function renderHazardList() {
     </div>`;
   });
   document.getElementById('hazardList').innerHTML = riskPlanMode ? groupHazardCards(_cards) : _cards.join('');
+  updateHzSummary();
 }
 
 function toggleHazardCheck(hi, ci, checked) {
@@ -5005,6 +5400,7 @@ function getRLText(s)  { if(s<=2) return '허용 가능'; if(s<=4) return '낮�
 let _hazardInputTimers = {};  // 행별 디바운스 타이머
 
 function onHazardDescInput(i, value) {
+  setTimeout(updateHzSummary, 0);
   if (hazardRows[i]) hazardRows[i].desc = value;  // 타이핑 중에도 값 즉시 반영 (렌더는 안 함)
   clearTimeout(_hazardInputTimers[i]);
   _hazardInputTimers[i] = setTimeout(() => renderHazardSuggestions(i, value), 250);
@@ -5060,6 +5456,44 @@ function addSuggestedCheck(i, checkText) {
 function getRLClass_rpt(s) { if(s<=2) return 'rrd-rl-low'; if(s<=4) return 'rrd-rl-mid'; if(s<=6) return 'rrd-rl-high'; return 'rrd-rl-very'; }
 
 /* Risk attendees */
+
+/* 평가 종류 자동 추천 — 소장이 고르지 않아도 되도록 현장 기록을 보고 한 줄로 안내 */
+function recommendEvalKind() {
+  const list = DB.risks.filter(r => r.siteId === curSiteId && r.rtype !== 'action' && !r.deletedAt);
+  const regs = list.filter(r => r.rtype === 'initial' || (r.rtype === 'periodic' && r.evalKind !== 'ondemand'))
+    .sort((a, b) => String(b.reportDate).localeCompare(String(a.reportDate)));
+  const yr = new Date().getFullYear();
+  if (!regs.length) return { kind: 'ondemand', msg: '이 현장은 최초 위험성평가 기록이 없습니다. 먼저 최초평가를 등록해 주십시오.' };
+  const baseY = parseInt(String(regs[0].reportDate).slice(0, 4), 10);
+  if (yr >= baseY + 1) return { kind: 'regular', msg: yr + '년 정기평가를 아직 하지 않았습니다. 정기평가로 선택해 두었습니다.' };
+  return { kind: 'ondemand', msg: '올해 정기평가는 필요하지 않습니다. 작업·설비가 바뀌어 새 위험이 생겼을 때는 수시평가를 하십시오.' };
+}
+function applyEvalKindRecommend() {
+  const r = recommendEvalKind();
+  document.getElementById('rInpEvalKind').value = r.kind;
+  const h = document.getElementById('evalKindHint'); if (h) h.textContent = r.msg;
+}
+/* 참석자 빠른 입력 */
+function copyLastAttendees() {
+  const prev = DB.risks.filter(r => r.siteId === curSiteId && !r.deletedAt && (r.attendees || []).length && r.id !== _editingRiskId)
+    .sort((a, b) => String(b.savedAt || b.createdAt).localeCompare(String(a.savedAt || a.createdAt)))[0];
+  if (!prev) { toast('불러올 이전 참석자가 없습니다'); return; }
+  let n = 0;
+  prev.attendees.forEach(a => { if (!riskAttendees.some(x => x.name === a.name)) { riskAttendees.push({ name: a.name, work: a.work || '', role: a.role || '근로자' }); n++; } });
+  renderRiskAttendees();
+  toast(n ? n + '명을 불러왔습니다' : '이미 모두 들어 있습니다');
+}
+function addAttendeesByCount() {
+  const el = document.getElementById('riskAttendeeCount');
+  const k = parseInt(el.value, 10);
+  if (!k || k < 1 || k > 200) { toast('❌ 인원 수를 1~200 사이로 입력하십시오'); return; }
+  const work = document.getElementById('riskAttendeeInputWork').value.trim();
+  const start = riskAttendees.filter(a => /^근로자 \d+$/.test(a.name)).length;
+  for (let i = 1; i <= k; i++) riskAttendees.push({ name: '근로자 ' + (start + i), work, role: '근로자' });
+  el.value = '';
+  renderRiskAttendees();
+  toast(k + '명을 추가했습니다. 이름은 서명부에 직접 받으십시오');
+}
 function addRiskAttendee() {
   const name = document.getElementById('riskAttendeeInputName').value.trim();
   if (!name) { toast('❌ 이름을 입력하십시오'); return; }
@@ -5110,17 +5544,17 @@ function saveRisk() {
   const workName = document.getElementById('rInpWork').value.trim();
   const planInit = curRiskType === 'initial' && riskPlanMode;
   const isMeetingOrShare = curRiskType === 'action' && (curActionKind === 'meeting' || curActionKind === 'share');
-  if (planInit && !hazardRows.some(h => (h.desc || '').trim())) { toast('❌ 위험요인이 없습니다. "공사 종류로 한 번에 작성"을 눌러 주십시오'); return; }
-  if (!workName && !isMeetingOrShare && !planInit) { toast('❌ 작업·공정명을 입력하십시오'); return; }
+  if (planInit && !hazardRows.some(h => (h.desc || '').trim())) { riskStepGo(2); toast('❌ 위험요인이 없습니다. "공사 종류로 한 번에 작성"을 눌러 주십시오'); return; }
+  if (!workName && !isMeetingOrShare && !planInit) { riskStepGo(1); toast('❌ 작업·공정명을 입력하십시오'); return; }
 
   const isRemediation = curRiskType === 'action' && curActionKind === 'remediation';
   if (!isRemediation && !document.getElementById('rInpDate').value) {
-    toast('❌ 날짜를 입력하십시오'); return;
+    riskStepGo(1); toast('❌ 날짜를 입력하십시오'); return;
   }
   if (isMeetingOrShare) {
     const st = document.getElementById('rInpStart').value, en = document.getElementById('rInpEnd').value;
-    if (!st || !en) { toast('❌ 시작·종료 시각을 입력하십시오'); return; }
-    if (timeDiff(st, en) <= 0) { toast('❌ 종료 시각이 시작 시각보다 늦어야 합니다'); return; }
+    if (!st || !en) { riskStepGo(1); toast('❌ 시작·종료 시각을 입력하십시오'); return; }
+    if (timeDiff(st, en) <= 0) { riskStepGo(1); toast('❌ 종료 시각이 시작 시각보다 늦어야 합니다'); return; }
   }
 
   // 조치결과(action)인데 위험요인이 있고 시정 후 사진이 하나도 없으면 확인 요청
@@ -5166,10 +5600,13 @@ function saveRiskConfirmed() {
     evaluator:   document.getElementById('rInpEvaluator').value.trim(),
     supervisor:  document.getElementById('rInpSupervisor').value.trim(),
     actionType:  curRiskType==='action' ? document.getElementById('rInpActionType').value : null,
+    evalKind:    curRiskType==='periodic' ? document.getElementById('rInpEvalKind').value : null,
+    participation: document.getElementById('rInpParticipation').value,
+    shareMethod: isMtgShareNow ? document.getElementById('rInpShareMethod').value : '',
     startTime:   isMtgShareNow ? document.getElementById('rInpStart').value : '',
     endTime:     isMtgShareNow ? document.getElementById('rInpEnd').value : '',
     plan:        curRiskType==='initial' ? !!riskPlanMode : false,
-    hazards:     curRiskType!=='action' ? hazardRows.map(h=>({...h, checkedItems:[...(h.checkedItems||[])]})) : [],
+    hazards:     curRiskType!=='action' ? hazardRows.map(h=>({...h, _col: undefined, checkedItems:[...(h.checkedItems||[])]})) : [],
     actionEvidence: curRiskType==='action' ? serializeActionEvidence() : [],
     memo:        document.getElementById('rInpMemo').value.trim(),
     attendees:   [...riskAttendees],
@@ -5271,6 +5708,7 @@ function showLinkedActions(riskId) {
 }
 
 function openRiskReport(id) {
+  _ruleReport = false;
   curRiskId = id;
   const r = DB.risks.find(x => x.id === id);
   if (!r) return;
@@ -5300,9 +5738,80 @@ function openRiskReport(id) {
   goScreen('scRiskReport');
 }
 
+
+/* ── 위험성평가 실시규정 (지침 제19조): 현장별로 저장, A4 보고서로 출력 ── */
+const RULE_DEFAULT = {
+  p: '이 규정은 「산업안전보건법」 제36조, 같은 법 시행규칙 제37조부터 제37조의4까지 및 「사업장 위험성평가에 관한 지침」에 따라 이 현장의 유해·위험 요인을 파악하고 위험성을 줄여 근로자의 부상과 질병을 예방하는 것을 목적으로 한다. 평가는 빈도·강도법 또는 체크리스트법으로 실시한다.',
+  r: '총괄 관리는 현장소장이 맡는다. 유해·위험 요인의 파악과 개선대책 이행은 관리감독자(공종별 작업반장)가 맡는다. 안전관리자·보건관리자가 선임된 경우 기술적인 사항에 대해 지도·조언한다. 기계·기구·설비와 관련된 평가에는 해당 분야의 전문 지식을 갖춘 사람을 참여시킨다.',
+  t: '최초평가는 작업을 시작하기 전까지, 정기평가는 매년 1회 이상 실시한다. 수시평가는 설비·작업방법의 신규 도입 또는 변경 등으로 새로운 위험이 생길 때 관련 작업을 시작하기 전까지 실시한다. 중대재해가 발생하면 그 원인이 되는 유해·위험 요인을 수시평가하고 기존 평가 결과의 유효성을 다시 확인한다.',
+  a: '해당 작업에 실제 종사하는 근로자를 사업장 순회 점검의 방법으로 참여시킨다. 순회 점검에 참여시킬 수 없는 특별한 사정이 있으면 설문조사·면담 등으로 참여시킨다. 근로자대표가 요구하면 참여 일정·범위·방법을 협의하여 참여시킨다.',
+  s: '평가 실시 전에는 실시 일정을, 실시 후에는 파악한 유해·위험 요인, 위험성 결정 결과, 개선대책 수립 내용 및 이행 결과를 작업 전 안전점검회의(TBM), 안전보건교육, 현장 게시 등의 방법으로 근로자에게 알린다. 신규 채용 등으로 공유받지 못한 근로자에게는 작업을 시작하기 전에 알린다.',
+  k: '평가 실시 시기 및 담당자, 참여한 근로자 및 근로자대표, 파악한 유해·위험 요인과 위험성 결정 결과, 개선대책 수립 내용 및 이행 결과를 기록하여 3년간 보존한다. 보존기간은 개선대책 수립을 완료한 다음 날부터 계산하며, 전자문서로 보존할 수 있다.'
+};
+const RULE_IDS = { p:'ruleP', r:'ruleR', t:'ruleT', a:'ruleA', s:'ruleS', k:'ruleK' };
+function ruleSkipChange() {
+  const f = document.getElementById('ruleFields'); if (f) f.style.display = document.getElementById('ruleSkip').checked ? 'none' : '';
+}
+function openRuleModal() {
+  const st = DB.sites.find(x => x.id === curSiteId); if (!st) return;
+  const ru = st.rule || {};
+  Object.keys(RULE_IDS).forEach(k => { document.getElementById(RULE_IDS[k]).value = ru[k] || RULE_DEFAULT[k]; });
+  document.getElementById('ruleSkip').checked = !!ru.skip; ruleSkipChange();
+  openModal('modalRule');
+}
+function saveRule(showReport) {
+  const st = DB.sites.find(x => x.id === curSiteId); if (!st) return;
+  const skip = document.getElementById('ruleSkip').checked;
+  const ru = { skip, date: (st.rule && st.rule.date) || todayStr(), updatedAt: new Date().toISOString() };
+  Object.keys(RULE_IDS).forEach(k => { ru[k] = document.getElementById(RULE_IDS[k]).value.trim() || RULE_DEFAULT[k]; });
+  if (!skip) ru.date = todayStr();
+  st.rule = ru; saveDB(); renderRiskScreen(); closeModal('modalRule');
+  toast('✅ 실시규정이 저장되었습니다');
+  if (showReport && !skip) openRuleReport();
+}
+let _ruleReport = false;
+function buildRuleDoc() {
+  const st = DB.sites.find(x => x.id === curSiteId) || {}, ru = st.rule || {};
+  const rows = [['1. 평가의 목적 및 방법', ru.p], ['2. 평가담당자 및 책임자의 역할', ru.r], ['3. 평가 시기', ru.t], ['4. 근로자 및 근로자대표의 참여 방법', ru.a], ['5. 근로자에 대한 공유 방법', ru.s], ['6. 결과의 기록·보존 방법', ru.k]]
+    .map(([h, v]) => `<tr><th style="width:28%;text-align:left;vertical-align:top;">${h}</th><td class="tl" style="line-height:1.8;font-size:11.5px;">${escapeHtml(v || '').replace(/\n/g, '<br>')}</td></tr>`).join('');
+  document.getElementById('riskReportDoc').innerHTML = `
+    <div class="rrd-header"><div>
+      <div style="font-size:12px;font-weight:700;color:#0A4C94;">현장수첩</div>
+      <div style="font-size:10px;color:#888;">${escapeHtml(st.company) || ''}</div></div>
+      <div style="text-align:right;"><div class="rrd-title">위험성평가 실시규정</div>
+      <div style="font-size:10px;color:#888;margin-top:4px;">작성일 ${ru.date || todayStr()}</div></div></div>
+    <table class="rrd-info"><tr><th>현장명</th><td>${escapeHtml(st.name) || '—'}</td><th>시공사</th><td>${escapeHtml(st.company) || '—'}</td></tr>
+      <tr><th>현장소장</th><td>${escapeHtml(st.manager) || '—'}</td><th>안전관리자</th><td>${escapeHtml(st.safety) || '—'}</td></tr></table>
+    <div class="rrd-section"><div class="rrd-section-title">실시규정 (「사업장 위험성평가에 관한 지침」 제19조 각 호)</div>
+      <table class="rrd-hazard-table" style="table-layout:fixed;"><tbody>${rows}</tbody></table></div>
+    <table class="rrd-sign"><tr><td><span class="sl">작성 (현장소장)</span><div class="sign-row"><span class="sr-label">성명</span><span class="sr-line"></span></div><div class="sign-row sig"><span class="sr-label">서명</span><span class="sr-line"></span></div></td>
+      <td><span class="sl">확인 (안전관리자)</span><div class="sign-row"><span class="sr-label">성명</span><span class="sr-line"></span></div><div class="sign-row sig"><span class="sr-label">서명</span><span class="sr-line"></span></div></td></tr></table>
+    <div class="rrd-footer">본 규정은 현장수첩으로 작성되었습니다.<br>산업안전보건법 제36조 · 「사업장 위험성평가에 관한 지침」(고용노동부고시 제2026-73호) 제19조</div>`;
+}
+function openRuleReport() {
+  const st = DB.sites.find(x => x.id === curSiteId); if (!st || !st.rule) return;
+  _ruleReport = true; curRiskId = null;
+  document.getElementById('scRiskReportTitle').textContent = '위험성평가 실시규정';
+  document.getElementById('scRiskReportSub').textContent = st.name || '';
+  buildRuleDoc();
+  const scale = Math.min((window.innerWidth - 40) / 794, 1);
+  const wrap = document.getElementById('riskReportScaleWrap');
+  const clone = document.getElementById('riskReportDoc').cloneNode(true);
+  clone.style.cssText = `transform:scale(${scale});transform-origin:top left;display:block;`;
+  wrap.innerHTML = ''; wrap.appendChild(clone);
+  requestAnimationFrame(() => { wrap.style.height = (clone.offsetHeight * scale + 20) + 'px'; });
+  document.getElementById('rapEval').style.display = 'none';
+  document.getElementById('rapAction').style.display = 'none';
+  goScreen('scRiskReport');
+}
+
+function riskNameOf(r) {
+  if (r.rtype === 'periodic') return r.evalKind === 'regular' ? '정기 위험성평가' : r.evalKind === 'continuous' ? '상시 위험성평가' : r.evalKind === 'ondemand' ? '수시 위험성평가' : '정기·수시 위험성평가';
+  return (RISK_LABELS[r.rtype] || {}).name || '';
+}
 function buildRiskReportDoc(r) {
   const site = DB.sites.find(x => x.id === r.siteId) || {};
-  const lbl  = r.rtype !== 'action' ? (RISK_LABELS[r.rtype] || {})
+  const lbl  = r.rtype !== 'action' ? ({ ...(RISK_LABELS[r.rtype] || {}), name: riskNameOf(r) })
     : r.actionType === '안전회의' ? { name: '안전회의', icon: '👥' }
     : r.actionType === '근로자공유' ? { name: '근로자공유(TBM)', icon: '📢' }
     : { name: '조치결과', icon: '✅' };
@@ -5407,7 +5916,7 @@ function buildRiskReportDoc(r) {
   document.getElementById('riskReportDoc').innerHTML = `
     <div class="rrd-header">
       <div>
-        <div style="font-size:12px;font-weight:700;color:#EF4565;">현장수첩</div>
+        <div style="font-size:12px;font-weight:700;color:#0A4C94;">현장수첩</div>
         <div style="font-size:10px;color:#888;">${escapeHtml(site.company)||''}</div>
       </div>
       <div style="text-align:right;">
@@ -5580,6 +6089,11 @@ function buildRiskReportDoc(r) {
       <div class="rrd-photos">${photosHtml}</div>
     </div>` : ''}
     ${(r.attendees||[]).length>0 && !(r.rtype==='action' && r.linkedRiskId) ? `<div class="rrd-section"><div class="rrd-section-title">${r.actionType==='안전회의'?'회의 참석자':r.actionType==='근로자공유'?'공유 참석자':'참석자'} 인원</div><div style="font-size:11px;color:#555;">총 <strong>${(r.attendees||[]).length}명</strong> (관리자 ${(r.attendees||[]).filter(a=>a.role==='관리자').length}명 / 근로자대표 ${(r.attendees||[]).filter(a=>a.role==='근로자대표').length}명 / 근로자 ${(r.attendees||[]).filter(a=>a.role!=='관리자'&&a.role!=='근로자대표').length}명) — 참석자 서명은 뒷장(서명지) 참조</div></div>` : ''}
+    ${(r.rtype !== 'action' || r.actionType === '안전회의' || r.actionType === '근로자공유') ? `<div class="rrd-section"><div class="rrd-section-title">지침 이행 사항</div><table class="rrd-impl">
+      ${r.evalKind ? `<tr><th>평가 종류</th><td>${r.evalKind === 'regular' ? '정기평가 — 매년 1회 이상 (사업장 위험성평가에 관한 지침 제14조)' : r.evalKind === 'continuous' ? '상시평가 — 매월 1회 이상 근로자 참여 (같은 지침 제16조)' : '수시평가 (같은 지침 제15조)'}</td></tr>` : ''}
+      ${r.participation ? `<tr><th>근로자 참여 방법</th><td>${({순회점검:'사업장 순회 점검',설문조사:'설문조사',면담:'면담',기타:'그 밖에 의견을 수렴할 수 있는 방법'})[r.participation] || escapeHtml(r.participation)} (같은 지침 제6조)</td></tr>` : ''}
+      ${r.shareMethod ? `<tr><th>근로자 공유 방법</th><td>${escapeHtml(r.shareMethod)} (같은 지침 제17조)</td></tr>` : ''}
+    </table></div>` : ''}
     <table class="rrd-sign">
       <tr>
         <td>
@@ -5599,7 +6113,7 @@ function buildRiskReportDoc(r) {
         </td>
       </tr>
     </table>
-    <div class="rrd-footer">${recordStampHtml(r)}본 보고서는 현장수첩(대구지방고용노동청 건설산재예방감독과)에 의해 자동 생성되었습니다.<br>산업안전보건법 제36조 위험성평가 · 고용노동부 고시 제2023-19호(위험성평가 고시) · KOSHA GUIDE G-30-2023 준수</div>
+    <div class="rrd-footer">${recordStampHtml(r)}본 보고서는 현장수첩으로 작성되었습니다.<br>산업안전보건법 제36조 위험성평가 · 「사업장 위험성평가에 관한 지침」(고용노동부고시 제2026-73호) · KOSHA GUIDE G-30-2023 준수</div>
     ${(r.attendees||[]).length>0 && !(r.rtype==='action' && r.linkedRiskId) ? `
     <div class="rd-signsheet-page">
       <div class="rrd-attendees">${attHtml}</div>
@@ -5607,6 +6121,7 @@ function buildRiskReportDoc(r) {
 }
 
 async function downloadRiskReport() {
+  if (_ruleReport) { buildRuleDoc(); await captureAndDownloadA4('riskReportDoc', `위험성평가_실시규정_${todayStr()}`); return; }
   if (!curRiskId) return;
   const r = DB.risks.find(x => x.id === curRiskId);
   if (!r) return;
@@ -5904,7 +6419,7 @@ function confirmDeleteRisk() {
   const r = DB.risks.find(x => x.id === curRiskId);
   const linkedCnt = DB.risks.filter(a => a.linkedRiskId === curRiskId).length;
   const retentionNote = (r && (r.rtype==='initial'||r.rtype==='periodic'))
-    ? ' ※ 산업안전보건법 제36조제5항에 따라 위험성평가 결과는 3년간 보존해야 합니다.'
+    ? ' ※ 산업안전보건법 제36조제5항 및 같은 법 시행규칙 제37조의4제2항에 따라 위험성평가 결과는 3년간(개선대책 수립 완료 다음 날부터 기산, 지침 제21조) 보존해야 합니다.'
     : '';
   const msg = linkedCnt > 0
     ? `이 위험성평가에는 연계된 조치결과가 ${linkedCnt}건 있습니다. 평가를 삭제해도 조치결과 기록 자체는 남지만, 연계 정보(어떤 평가에 대한 조치인지)는 사라집니다. 그래도 삭제하시겠습니까?${retentionNote}`
@@ -5922,7 +6437,7 @@ function confirmDeleteRiskQuick(id) {
     : r.actionType === '근로자공유' ? { name: '근로자공유' }
     : { name: '조치결과' };
   const retentionNote = (r.rtype==='initial'||r.rtype==='periodic')
-    ? ' ※ 산업안전보건법 제36조제5항에 따라 위험성평가 결과는 3년간 보존해야 합니다.'
+    ? ' ※ 산업안전보건법 제36조제5항 및 같은 법 시행규칙 제37조의4제2항에 따라 위험성평가 결과는 3년간(개선대책 수립 완료 다음 날부터 기산, 지침 제21조) 보존해야 합니다.'
     : '';
   const msg = linkedCnt > 0
     ? `이 위험성평가에는 연계된 조치결과가 ${linkedCnt}건 있습니다. 그래도 "${lbl.name||''} (${r.reportDate})" 기록을 삭제하시겠습니까?${retentionNote}`
@@ -6003,6 +6518,10 @@ function goEditRisk() {
     document.getElementById('rInpActionType').value = r.actionType;
   }
   timePairSet('rInpStart','rInpEnd','mtgDurText',r.startTime,r.endTime);
+  document.getElementById('rInpEvalKind').value = r.evalKind || 'ondemand';
+  document.getElementById('evalKindField').style.display = (r.rtype === 'periodic') ? '' : 'none';
+  document.getElementById('rInpParticipation').value = r.participation || '순회점검';
+  { const sm = document.getElementById('rInpShareMethod'); sm.value = r.shareMethod || sm.options[0].value; if (!sm.value) sm.selectedIndex = 0; }
   const isAction = r.rtype === 'action';
   _editingRiskId = curRiskId;  // applyActionKindFields(→renderSharedRiskSelector)보다 먼저 설정해야
                                 // 수정 중인 기록 자신이 선택 목록에 나타나지 않음
@@ -6322,7 +6841,7 @@ function renderWorkTypesScreen() {
         ${wt.constr?'<span class="wt-star">★</span>':''}
         ${cnt>0?`<span class="badge badge-orange" style="font-size:10px;padding:2px 6px;">${cnt}건</span>`:''}
       </div>
-      <div class="wt-icon">${wt.icon}</div>
+      <div class="wt-icon">${wtMono(wt)}</div>
       <div class="wt-name">${wt.name}</div>
       <div class="wt-count">${wt.sub}</div>
     </div>`;
@@ -6369,7 +6888,7 @@ const KOSHA_HAZARDS = [
       { desc:'이동식 비계 바퀴 잠금 해제 상태에서 이동·전도', f:2, s:3,
         checks:['작업 전 바퀴(caster) 잠금 확인','수평·수직도 확인','과부하 금지 표지 부착','이동 시 근로자 탑승 금지'] },
       { desc:'강풍·폭우 시 비계 위 작업 중 추락 또는 비계 전도', f:2, s:4,
-        checks:['강풍 등 악천후 시 작업 중지(안전보건규칙 규칙 제37조·풍속 기준은 작업계획서에 정함)','기상 예보 사전 확인','강풍 대비 비계 결박 보강','악천후 대피 절차 수립'] },
+        checks:['강풍 등 악천후 시 작업 중지(규칙 제37조·풍속 기준은 작업계획서에 정함)','기상 예보 사전 확인','강풍 대비 비계 결박 보강','악천후 대피 절차 수립'] },
       { desc:'비계 위 자재 과적으로 인한 발판 파손·추락', f:2, s:3,
         checks:['작업발판 최대적재하중을 정하고 초과 적재 금지(규칙 제55조)','자재 분산 적재','발판 파손 여부 점검','작업 하중 계산서 비치'] },
       { desc:'개구부 덮개 미설치·불량으로 인한 추락', f:3, s:4,
@@ -6539,7 +7058,7 @@ const KOSHA_HAZARDS = [
       { desc:'해체 폐기물 처리 중 날카로운 철근에 의한 찔림', f:4, s:2,
         checks:['찔림방지 안전화 착용', '두꺼운 가죽장갑 착용', '철근 단부 정리 후 이동', '보행 동선과 작업 구역 분리'] },
       { desc:'강풍 시 해체 작업 중 구조물 예상치 못한 붕괴', f:2, s:4,
-        checks:['강풍 등 악천후 시 작업 중지(안전보건규칙 규칙 제37조·풍속 기준은 작업계획서에 정함)', '기상 조건 사전 확인', '구조물 안정성 사전 검토', '임시 보강재 설치'] },
+        checks:['강풍 등 악천후 시 작업 중지(규칙 제37조·풍속 기준은 작업계획서에 정함)', '기상 조건 사전 확인', '구조물 안정성 사전 검토', '임시 보강재 설치'] },
       { desc:'야간·악천후 해체 작업 시 조명 불량으로 인한 재해', f:2, s:3,
         checks:['조도 75럭스 이상 확보', '반사조끼 착용 의무화', '야간 작업 최소화 원칙', '악천후 시 야외 해체 중지'] },
     ]
@@ -6557,7 +7076,7 @@ const KOSHA_HAZARDS = [
       { desc:'비계 최상부 조립 중 발판 미설치 상태 작업으로 추락', f:3, s:4,
         checks:['선행 발판 설치 후 상부 작업','임시 안전난간 설치','안전대 부착설비 확보','작업 순서 준수 교육'] },
       { desc:'악천후(강풍) 중 비계 조립·해체로 인한 전도·추락', f:2, s:4,
-        checks:['강풍 등 악천후 시 작업 중지(안전보건규칙 규칙 제37조·풍속 기준은 작업계획서에 정함)','기상 예보 사전 확인','강풍 대비 임시 결속 보강','작업 중지 기준 게시'] },
+        checks:['강풍 등 악천후 시 작업 중지(규칙 제37조·풍속 기준은 작업계획서에 정함)','기상 예보 사전 확인','강풍 대비 임시 결속 보강','작업 중지 기준 게시'] },
       { desc:'과부하 자재 적재로 인한 비계 발판 파손·추락', f:2, s:3,
         checks:['작업발판 최대적재하중을 정하고 초과 적재 금지(규칙 제55조)','자재 분산 적재','적재 하중 표지 부착','작업 전 발판 상태 점검'] },
       { desc:'비계 기둥 침하로 인한 비계 변형·붕괴', f:2, s:4,
@@ -6577,11 +7096,11 @@ const KOSHA_HAZARDS = [
       { desc:'철골 건립 중 가볼트 수량 부족으로 인한 철골 전도', f:2, s:4,
         checks:['가볼트 최소 수량 기준 준수','본조임 전 안정성 확보','건립 순서 계획 준수','작업 전 구조 검토'] },
       { desc:'강풍 시 인양 철골 흔들림으로 인한 근로자 충돌', f:2, s:3,
-        checks:['풍속 기준 초과 시 인양작업 중지','유도로프 사용','작업 반경 내 통제','기상 상황 사전 확인'] },
+        checks:['풍속 초당 10m 이상, 강우 시간당 1mm 이상, 강설 시간당 1cm 이상이면 철골작업 중지(규칙 제383조)','유도로프 사용','작업 반경 내 통제','기상 상황 사전 확인'] },
       { desc:'용접·볼트 미완료 부재 위 작업으로 인한 부재 이탈·추락', f:2, s:4,
         checks:['완전 고정 확인 후 상부 작업','임시 지지대 설치','작업 전 안전 점검','미완료 부재 표시 관리'] },
       { desc:'철골 표면 기름·이슬로 미끄러워 추락', f:3, s:4,
-        checks:['작업 전 표면 청소','미끄럼 방지 신발 착용','안전대 착용 철저','우천·결빙 시 작업 자제'] },
+        checks:['작업 전 표면 청소','미끄럼 방지 신발 착용','안전대 착용 철저','우천·결빙 시 작업 중지 여부 판단(규칙 제383조 기준 확인)'] },
       { desc:'인양 철골 선회 중 주변 작업자 충돌', f:2, s:3,
         checks:['신호수 배치','선회 반경 내 출입 통제','유도로프 사용','신호 체계 사전 교육'] },
       { desc:'철골 절단 시 그라인더 파편 비산으로 인한 눈 부상', f:3, s:2,
@@ -6637,7 +7156,7 @@ const KOSHA_HAZARDS = [
       { desc:'정격하중 초과 인양으로 인한 크레인 전도·붕괴', f:2, s:4,
         checks:['인양 전 중량 확인(계산서)', '정격하중 스티커 부착 및 준수', '과부하 방지장치 작동 확인', '인양 계획서 작성 및 공유'] },
       { desc:'와이어로프·슬링벨트 파단으로 인한 인양물 낙하', f:2, s:4,
-        checks:['달기구 사용 전 점검(와이어로프 지름 감소가 공칭지름의 7% 초과면 사용 금지, 규칙 제63조)', '슬링 각도 준수', '킹크·손상부 발견 시 즉시 교체', '안전계수 확인(탑승 운반구 지지 10 이상, 화물 직접 지지 5 이상, 규칙 제163조)'] },
+        checks:['달기구 사용 전 점검(와이어로프 지름 감소가 공칭지름의 7% 초과면 사용 금지, 규칙 제166조·제63조제1항제1호)', '슬링 각도 준수', '킹크·손상부 발견 시 즉시 교체', '안전계수 확인(탑승 운반구 지지 10 이상, 화물 직접 지지 5 이상, 규칙 제163조)'] },
       { desc:'인양물 편하중으로 인한 흔들림·충돌', f:3, s:3,
         checks:['무게중심 확인 및 균형 잡기', '유도 로프 사용', '신호수와 운전원 신호 체계 확립', '위험 구역 출입 통제'] },
       { desc:'타워크레인 마스트 볼트 불량으로 인한 붕괴', f:1, s:4,
@@ -6683,7 +7202,7 @@ const KOSHA_HAZARDS = [
     keywords:['항타기','항발기','파일','기초','케이싱','천공'],
     hazards:[
       { desc:'항타기 작업 중 붐대 전도로 인한 근로자 충돌·협착', f:2, s:4,
-        checks:['붐대 인양 전 지반 지지력 확인', '아웃트리거 완전 전개', '작업 반경 내 근로자 통제', '강풍 등 악천후 시 작업 중지(안전보건규칙 규칙 제37조·풍속 기준은 작업계획서에 정함)'] },
+        checks:['붐대 인양 전 지반 지지력 확인', '아웃트리거 완전 전개', '작업 반경 내 근로자 통제', '강풍 등 악천후 시 작업 중지(규칙 제37조·풍속 기준은 작업계획서에 정함)'] },
       { desc:'파일 인양·건입 시 파일 전도로 인한 근로자 협착', f:2, s:4,
         checks:['파일 하부 고임목 설치', '유도 로프 사용', '인양 구역 근로자 통제', '파일 세우기 전 지지 확인'] },
       { desc:'항타기 작업 반경 내 근로자 진입으로 인한 충돌', f:3, s:4,
@@ -6874,7 +7393,7 @@ function openPresetModal() {
   body.innerHTML = KOSHA_HAZARDS.map((wt, wi) => `
     <div class="preset-work-item">
       <button class="preset-work-toggle" onclick="togglePresetWork(${wi},this)">
-        <span class="pw-icon">${wt.icon}</span>
+        <span class="pw-icon">${wtMono(wt)}</span>
         <span class="pw-name">${wt.name}</span>
         <span class="pw-cnt">${wt.hazards.length}개 위험요인</span>
         <span class="pw-arr">›</span>
@@ -7000,7 +7519,7 @@ function renderInitialBulk() {
   const avail = bulkAvailable();
   const total = avail.filter(c => bulkCats.includes(c)).reduce((n, c) => n + kCat(c).hazards.length, 0);
   const chips = INITIAL_BUNDLES.map(b => `<button type="button" class="ibk-bundle ${bulkBundles.includes(b.id) ? 'on' : ''}" onclick="toggleBulkBundle('${b.id}')">
-      <span class="ibk-ic">${b.icon}</span><span class="ibk-nm">${b.name}</span><span class="ibk-sub">${b.sub}</span>
+      <span class="ibk-ic">${wtMono(b)}</span><span class="ibk-nm">${b.name}</span><span class="ibk-sub">${b.sub}</span>
       <span class="ibk-chk">${bulkBundles.includes(b.id) ? '✔ 선택됨' : '눌러서 선택'}</span></button>`).join('');
   let list = '';
   if (!avail.length) {
@@ -7201,57 +7720,93 @@ function showPdfSavedGuide() {
    · 당일 기록만 수정 가능, 지난 기록은 조회와 조치 완료 입력만 가능
 ══════════════════════════════════════════════════════ */
 const CHECK_SETS = [
-  { id: 'common', icon: '🦺', name: '기본 5가지', items: [
+  { id: 'common', icon: '🦺', name: '기본 5가지', law: '안전보건규칙 제13조(안전난간)·제42조(추락의 방지)·제43조(개구부 등의 방호)·제200조(차량계 건설기계 접촉 방지)', items: [
     '개구부·단부에 덮개 또는 안전난간이 설치되어 있다',
     '작업발판·사다리가 튼튼하게 설치되어 있다',
     '작업자가 안전모·안전대 등 보호구를 착용했다',
     '중장비 작업반경에 사람이 들어가지 못하게 통제한다',
     '전선·가스·화기 주변이 정리되어 있고 소화기가 있다'
   ]},
-  { id: 'height', icon: '⬆️', name: '고소·비계·거푸집', items: [
-    '비계·작업발판이 튼튼하고 벽이음·발판 고정이 되어 있다',
+  { id: 'height', icon: '⬆️', name: '고소·비계·추락', law: '안전보건규칙 제13조(안전난간)·제42조(추락의 방지)·제43조(개구부 등의 방호)·제59조(강관비계 조립)', items: [
+    '비계에 벽이음(또는 버팀)이 되어 있다',
+    '작업발판이 튼튼하게 고정되어 있다',
     '안전난간(상부·중간·발끝막이)이 설치되어 있다',
-    '개구부 덮개가 고정되어 있고 표시가 되어 있다',
+    '개구부 덮개가 고정되어 있고 개구부 표시가 되어 있다',
     '추락방호망 또는 안전대 걸이 설비가 있다',
     '높은 곳 작업자가 안전대를 걸고 작업한다'
+  ]},
+  { id: 'form', icon: '🧱', name: '거푸집·동바리·타설', law: '안전보건규칙 제332조(동바리 조립 시의 안전조치)·제334조(콘크리트의 타설작업)·제335조(콘크리트 타설장비)', items: [
+    '동바리 아래에 받침목·깔판을 대고 침하·미끄러짐을 막았다',
+    '위·아래 동바리가 같은 수직선 위에 있고 깔판·받침목에 고정되어 있다',
+    '동바리 접속부·교차부를 볼트·클램프 등 전용철물로 단단히 연결했다',
+    '타설 전에 거푸집·동바리의 변형·변위와 지반 침하를 점검했다',
+    '타설 중 감시자가 거푸집·동바리의 변형·침하를 계속 확인한다',
+    '콘크리트를 한쪽에 몰리지 않게 골고루 나누어 타설한다',
+    '펌프카 등 타설장비가 넘어지지 않게 지반이 단단하고 아웃트리거가 안정적이다'
+  ]},
+  { id: 'steel', icon: '🔩', name: '철골', law: '안전보건규칙 제380조(철골조립 시의 위험 방지)·제381조(승강로)·제382조(가설통로)·제383조(작업의 제한)', items: [
+    '접합부를 볼트로 체결하기 전에는 들어 올린 철골을 걸이로프에서 풀지 않는다',
+    '수직으로 오르내리는 철골부재에 답단 간격 30cm 이내의 고정 승강로가 있다',
+    '수평·수직 철골 연결 부분에 연결작업용 작업발판이 있다',
+    '주요 이동통로에 고정된 가설통로 또는 안전대 부착설비가 있다',
+    '풍속 초당 10m 이상, 비 시간당 1mm 이상, 눈 시간당 1cm 이상이면 철골작업을 하지 않는다'
+  ]},
+  { id: 'demo', icon: '🔨', name: '해체·철거', law: '안전보건규칙 제38조(사전조사 및 작업계획서)·제14조(낙하물에 의한 위험의 방지)·제384조(해체작업 시 준수사항)', items: [
+    '해체 전에 구조물 상태를 사전조사하고 작업계획서를 작성했다',
+    '무너뜨리기 전에 넘어지는 위치·파편 비산거리를 고려해 작업 반경 안에 사람이 없는지 확인했다',
+    '무너뜨리는 동안 관계 근로자가 아닌 사람의 출입을 막고 있다',
+    '건축물 해체는 해체계획서대로 하고 있고, 붕괴 우려가 있으면 작업을 멈춘다',
+    '낙하물 방지망·방호선반·출입금지구역 등 낙하물 방호조치를 했다'
   ]},
   { id: 'ladder', icon: '🪜', name: '사다리', law: '안전보건규칙 제24조(사다리식 통로 등의 구조)·제42조(추락의 방지)', items: [
     '사다리가 미끄러지거나 넘어지지 않게 고정되어 있다',
     '발판 간격이 일정하고, 벽과 발판 사이가 15cm 이상 떨어져 있다',
     '사다리 윗부분이 딛고 오르는 곳보다 60cm 이상 올라와 있다',
     '사다리가 부러지거나 휜 곳 없이 튼튼하고, 접이식은 벌어지지 않게 잠겨 있다',
-    '작업자가 맨 위 2칸에 올라서지 않고, 높이 2m 이상이면 안전대 등 추락방지조치를 했다'
+    '작업자가 사다리 맨 위 2칸에 올라서지 않는다',
+    '높이 2m 이상 사다리 작업은 안전대 등 추락방지조치를 했다'
   ]},
   { id: 'mscaf', icon: '🏗️', name: '이동식비계', law: '안전보건규칙 제68조(이동식비계)', items: [
-    '바퀴에 브레이크·쐐기를 걸어 고정했고, 필요하면 아웃트리거를 설치했다',
+    '바퀴에 브레이크·쐐기를 걸어 고정했다',
+    '필요한 경우 아웃트리거를 설치했다',
     '오르내리는 사다리가 비계에 견고하게 설치되어 있다',
     '맨 위 작업발판에 안전난간이 설치되어 있다',
     '작업발판에 최대적재하중(250kg 이하)을 표시했고 그 이상 올리지 않았다',
     '작업발판 위에서 받침대·사다리를 쓰지 않는다',
     '비계를 옮길 때는 작업자가 모두 내려와 있다'
   ]},
-  { id: 'dig', icon: '⛏️', name: '굴착·토공', items: [
+  { id: 'dig', icon: '⛏️', name: '굴착·토공', law: '안전보건규칙 제339조(굴착면의 붕괴 등에 의한 위험방지)·제340조(굴착작업 시 위험방지)·제341조(매설물 등 파손에 의한 위험방지)', items: [
     '흙막이·사면에 균열이나 붕괴 조짐이 없다',
     '굴착면 가장자리에 자재·장비를 쌓아두지 않았다',
     '굴착 구간에 출입통제와 안전난간이 있다',
     '장비 진입로가 안전하고 유도자가 배치되어 있다',
     '지하 매설물(가스·전기·상하수도) 확인을 마쳤다'
   ]},
-  { id: 'heavy', icon: '🚜', name: '중장비·양중·운반', items: [
+  { id: 'mach', icon: '🚜', name: '굴착기 등 건설기계', law: '안전보건규칙 제199조(전도 등의 방지)·제200조(접촉 방지)·제201조(이송)·제202조(승차석 외 탑승금지)·제203조(안전도 등의 준수)', items: [
+    '지반이 단단하고 갓길이 무너질 위험이 없으며 유도자가 있다',
+    '운전 중인 기계에 부딪칠 곳에는 사람이 들어가지 못하게 하고 유도자가 있다',
+    '승차석이 아닌 곳에는 사람을 태우지 않는다',
+    '기계의 최대사용하중과 안전도를 지켜 작업한다',
+    '화물차에 싣거나 내릴 때는 평탄하고 견고한 곳에서 하고 발판이 튼튼하다'
+  ]},
+  { id: 'heavy', icon: '🚜', name: '중장비·양중·운반', law: '안전보건규칙 제40조(신호)·제146조(크레인 작업 시의 조치)·제163조(와이어로프 등 달기구의 안전계수)·제200조(접촉 방지)', items: [
     '장비 작업반경 안에 사람이 들어가지 못하게 통제한다',
     '신호수(유도자)가 배치되어 있다',
     '후진경보기·브레이크 등 장비 상태가 이상 없다',
-    '양중물이 단단히 묶여 있고 줄걸이 상태가 좋다',
+    '양중물이 단단히 묶여 있다',
+    '줄걸이 도구(와이어로프·슬링 등) 상태가 좋다',
     '양중물 아래에 사람이 없다',
     '같은 장소에서 다른 공종이 동시에 일하지 않거나, 구역을 나누고 신호수가 있다'
   ]},
-  { id: 'fire', icon: '⚡', name: '전기·용접·화재', items: [
+  { id: 'fire', icon: '⚡', name: '전기·용접·화재', law: '안전보건규칙 제241조(화재위험작업 시의 준수사항)·제241조의2(화재감시자)·제304조(누전차단기)', items: [
     '분전반 접지와 누전차단기가 정상이다',
     '전선이 물·바닥에 방치되어 있지 않다',
-    '용접·용단 작업 장소에 불티 방지와 소화기가 있다',
+    '용접·용단 작업 장소에 불티 방지 조치(방화포·덮개 등)를 했다',
+    '용접·용단 작업 장소에 소화기가 있다',
     '가스용기가 넘어지지 않게 세워 고정되어 있다',
     '밀폐·환기 불량 장소 작업 시 환기를 확인했다',
-    '화기작업 중 감시자가 있고, 작업이 끝난 뒤 잔불을 확인한다'
+    '화기작업 중 화재감시자가 있다',
+    '화기작업이 끝난 뒤 잔불을 확인한다'
   ]},
   { id: 'roof', icon: '🏠', name: '지붕·채광창', law: '안전보건규칙 제42조(추락의 방지)·제45조(지붕 위에서의 위험 방지)', items: [
     '지붕 가장자리에 안전난간 또는 추락방호망이 설치되어 있다',
@@ -7265,31 +7820,94 @@ const CHECK_SETS = [
     '탑승자가 안전대를 착용하고 걸이에 걸었다',
     '작업대의 안전난간과 출입문이 정상이고 닫혀 있다',
     '과상승 방지·과부하 방지·비상정지 장치가 정상이다',
-    '작업대 아래에 사람이 들어오지 못하게 통제하고, 이동 시 신호수가 있다'
+    '작업대 아래에 사람이 들어오지 못하게 통제하고 있다',
+    '작업대를 이동할 때 신호수가 있다'
   ]},
-  { id: 'heat', icon: '🌡️', name: '폭염 관리', items: [
+  { id: 'heat', icon: '🌡️', name: '폭염 관리', law: '안전보건규칙 제562조(고열·폭염장해 예방 조치)·제566조(휴식 등)·제567조(휴게시설의 설치)', items: [
     '시원한 물을 작업 장소 가까이에 충분히 준비했다',
     '그늘지고 시원한 휴식 장소를 마련했다',
     '더운 오후 시간대에는 작업을 줄이거나 쉬는 시간을 늘렸다',
     '두통·어지럼증·구토 등 이상 증상이 있는 근로자가 없는지 수시로 확인한다',
     '고령·기저질환 등 더위에 약한 근로자를 확인하고 작업을 조정했다'
   ]},
-  { id: 'cold', icon: '🥶', name: '한파 관리', items: [
-    '따뜻한 휴식 장소와 따뜻한 음료를 마련했다',
-    '방한복·장갑 등 방한 보호구를 착용했다',
-    '비계·통로·계단의 결빙과 미끄럼 위험을 확인하고 조치했다',
-    '난방기구 주변 화기와 환기(일산화탄소)를 확인했다',
-    '고령·기저질환 등 추위에 약한 근로자를 확인하고 작업을 조정했다'
+  { id: 'cold', icon: '🥶', name: '한파 관리', law: '고용노동부·질병관리청 「한랭질환 예방수칙」(한파안전 5대 기본수칙) — 건강장해 예방 권고 점검 (규칙 제566조 휴식 참고)', items: [
+    '따뜻한 옷과 방한모·장갑을 착용했다',
+    '보온·방수 신발을 신었고 여분의 양말을 준비했다',
+    '작업 장소와 가까운 곳에 따뜻한 쉼터가 있다',
+    '쉼터에서 화재와 유해가스(일산화탄소) 중독 예방조치를 했다',
+    '깨끗하고 따뜻한 물을 제공했다',
+    '한랭질환 증상과 응급조치 요령을 근로자에게 미리 알렸다',
+    '한랭질환자가 생기면 즉시 119에 신고하도록 정해 두었다',
+    '한파특보 때는 작업시간대를 조정하거나 줄이고, 새벽 옥외작업을 줄였다',
+    '고령자·고혈압·당뇨·심혈관질환자·신규 배치자 등 민감군을 확인하고 자주 쉬게 했다',
+    '빙판·눈 쌓인 곳은 제설하고 모래를 뿌렸다',
+    '미끄럼 방지용 안전화를 착용했다',
+    '양생에 갈탄을 쓸 때는 산소·유해가스 농도를 재고 환기하며 보호구를 썼다(가능하면 열풍기 사용)'
   ]}
 ];
 
 /* 불량(×)일 때 TBM·공유·미조치 목록에 쓰는 짧은 문구 (점검 문구는 "~있다" 형태라 불량일 때 읽기 어색함) */
 const CHECK_BAD = {
- "따뜻한 휴식 장소와 따뜻한 음료를 마련했다": "한파: 따뜻한 휴식 장소·음료 없음",
- "방한복·장갑 등 방한 보호구를 착용했다": "한파: 방한 보호구 미착용",
- "비계·통로·계단의 결빙과 미끄럼 위험을 확인하고 조치했다": "한파: 결빙·미끄럼 위험 미조치",
- "난방기구 주변 화기와 환기(일산화탄소)를 확인했다": "한파: 난방기구 화기·환기 확인 안 됨",
- "고령·기저질환 등 추위에 약한 근로자를 확인하고 작업을 조정했다": "한파: 추위 취약 근로자 확인·조정 안 됨",
+ "따뜻한 옷과 방한모·장갑을 착용했다": "한파: 따뜻한 옷·방한모·장갑 미착용",
+ "보온·방수 신발을 신었고 여분의 양말을 준비했다": "한파: 보온·방수 신발·여분 양말 미준비",
+ "작업 장소와 가까운 곳에 따뜻한 쉼터가 있다": "한파: 작업장소 가까운 쉼터 없음",
+ "쉼터에서 화재와 유해가스(일산화탄소) 중독 예방조치를 했다": "한파: 쉼터 화재·유해가스 예방조치 미흡",
+ "깨끗하고 따뜻한 물을 제공했다": "한파: 따뜻한 물 미제공",
+ "한랭질환 증상과 응급조치 요령을 근로자에게 미리 알렸다": "한파: 한랭질환 증상·응급조치 요령 미안내",
+ "한랭질환자가 생기면 즉시 119에 신고하도록 정해 두었다": "한파: 한랭질환자 119 신고 체계 미정",
+ "한파특보 때는 작업시간대를 조정하거나 줄이고, 새벽 옥외작업을 줄였다": "한파특보 시 작업시간대 조정·새벽 옥외작업 축소 안 됨",
+ "고령자·고혈압·당뇨·심혈관질환자·신규 배치자 등 민감군을 확인하고 자주 쉬게 했다": "한파: 민감군 확인·휴식 부여 안 됨",
+ "빙판·눈 쌓인 곳은 제설하고 모래를 뿌렸다": "빙판·적설 구간 제설·모래 살포 안 됨",
+ "미끄럼 방지용 안전화를 착용했다": "미끄럼 방지 안전화 미착용",
+ "양생에 갈탄을 쓸 때는 산소·유해가스 농도를 재고 환기하며 보호구를 썼다(가능하면 열풍기 사용)": "양생 갈탄 사용 시 농도 측정·환기·보호구 미흡",
+
+ "근로자가 따뜻한 옷·방한모·장갑을 착용했다": "한파: 방한복·방한모·장갑 미착용",
+ "보온·방수 신발을 신었고, 젖을 때를 대비해 여분의 양말을 준비했다": "한파: 보온·방수 신발·여분 양말 미준비",
+ "작업장소와 가까운 곳에 따뜻한 쉼터가 있다": "한파: 가까운 곳에 따뜻한 쉼터 없음",
+ "쉼터에서 화재와 일산화탄소 등 유해가스 중독을 막는 조치를 했다": "한파: 쉼터 화재·유해가스 중독 예방조치 미흡",
+ "깨끗하고 따뜻한 물을 제공했다": "한파: 따뜻한 물 미제공",
+ "한파특보 때는 적절한 휴식을 준다": "한파: 특보 시 휴식 부여 안 됨",
+ "한파주의보에는 작업시간대를 조정·단축하고, 한파경보에는 추운 시간대(새벽) 옥외작업을 중지하거나 최소화한다": "한파: 특보 시 작업시간대 조정·새벽 옥외작업 중지 안 됨",
+ "고령자·고혈압·당뇨 등 한랭질환 민감군과 신규 배치자를 확인해 쉼터에서 자주 쉬게 한다": "한파: 한랭질환 민감군 확인·휴식 부여 안 됨",
+ "빙판·눈이 쌓인 곳은 제설하고 모래 등을 뿌렸으며, 미끄럼 방지 안전화를 신었다": "한파: 빙판 제설·미끄럼 방지 미흡",
+ "한랭질환 증상·예방·응급조치 요령을 미리 알렸고, 환자가 생기면 즉시 119에 신고하기로 했다": "한파: 한랭질환 응급조치·119 신고 교육 안 됨",
+ "비계에 벽이음(또는 버팀)이 되어 있다": "비계 벽이음(버팀) 미설치",
+ "작업발판이 튼튼하게 고정되어 있다": "작업발판 고정 불량",
+ "개구부 덮개가 고정되어 있고 개구부 표시가 되어 있다": "개구부 덮개 미고정 또는 표시 없음",
+ "동바리 아래에 받침목·깔판을 대고 침하·미끄러짐을 막았다": "동바리 받침목·깔판 미설치(침하·미끄러짐 위험)",
+ "위·아래 동바리가 같은 수직선 위에 있고 깔판·받침목에 고정되어 있다": "동바리 수직선 불일치 또는 미고정",
+ "동바리 접속부·교차부를 볼트·클램프 등 전용철물로 단단히 연결했다": "동바리 접속부·교차부 연결 불량",
+ "타설 전에 거푸집·동바리의 변형·변위와 지반 침하를 점검했다": "타설 전 거푸집·동바리 점검 안 함",
+ "타설 중 감시자가 거푸집·동바리의 변형·침하를 계속 확인한다": "타설 중 감시자 없음",
+ "콘크리트를 한쪽에 몰리지 않게 골고루 나누어 타설한다": "콘크리트 편심 타설",
+ "펌프카 등 타설장비가 넘어지지 않게 지반이 단단하고 아웃트리거가 안정적이다": "타설장비 지반·아웃트리거 불안정",
+ "접합부를 볼트로 체결하기 전에는 들어 올린 철골을 걸이로프에서 풀지 않는다": "철골 접합부 체결 전 걸이로프 해체",
+ "수직으로 오르내리는 철골부재에 답단 간격 30cm 이내의 고정 승강로가 있다": "철골 승강로(답단 30cm 이내) 없음",
+ "수평·수직 철골 연결 부분에 연결작업용 작업발판이 있다": "철골 연결부 작업발판 없음",
+ "주요 이동통로에 고정된 가설통로 또는 안전대 부착설비가 있다": "철골 이동통로 가설통로·안전대 부착설비 없음",
+ "풍속 초당 10m 이상, 비 시간당 1mm 이상, 눈 시간당 1cm 이상이면 철골작업을 하지 않는다": "악천후(강풍·강우·강설) 철골작업 중지 안 함",
+ "해체 전에 구조물 상태를 사전조사하고 작업계획서를 작성했다": "해체 사전조사·작업계획서 미작성",
+ "무너뜨리기 전에 넘어지는 위치·파편 비산거리를 고려해 작업 반경 안에 사람이 없는지 확인했다": "해체 전 작업 반경 내 사람 확인 안 함",
+ "무너뜨리는 동안 관계 근로자가 아닌 사람의 출입을 막고 있다": "해체 중 관계자 외 출입 통제 안 됨",
+ "건축물 해체는 해체계획서대로 하고 있고, 붕괴 우려가 있으면 작업을 멈춘다": "해체계획서 미준수 또는 붕괴 우려 미조치",
+ "낙하물 방지망·방호선반·출입금지구역 등 낙하물 방호조치를 했다": "해체 낙하물 방호조치 미흡",
+ "작업자가 사다리 맨 위 2칸에 올라서지 않는다": "사다리 맨 위 2칸 작업",
+ "높이 2m 이상 사다리 작업은 안전대 등 추락방지조치를 했다": "사다리 2m 이상 작업 추락방지조치 미흡",
+ "바퀴에 브레이크·쐐기를 걸어 고정했다": "이동식비계 바퀴 고정 불량",
+ "필요한 경우 아웃트리거를 설치했다": "이동식비계 아웃트리거 미설치",
+ "지반이 단단하고 갓길이 무너질 위험이 없으며 유도자가 있다": "건설기계 지반·갓길 불안정 또는 유도자 없음",
+ "운전 중인 기계에 부딪칠 곳에는 사람이 들어가지 못하게 하고 유도자가 있다": "건설기계 접촉 위험 구역 출입통제·유도자 미흡",
+ "승차석이 아닌 곳에는 사람을 태우지 않는다": "건설기계 승차석 외 탑승",
+ "기계의 최대사용하중과 안전도를 지켜 작업한다": "건설기계 최대사용하중·안전도 초과",
+ "화물차에 싣거나 내릴 때는 평탄하고 견고한 곳에서 하고 발판이 튼튼하다": "건설기계 상·하차 장소·발판 불량",
+ "양중물이 단단히 묶여 있다": "양중물 결속 불량",
+ "줄걸이 도구(와이어로프·슬링 등) 상태가 좋다": "줄걸이 도구 상태 불량",
+ "용접·용단 작업 장소에 불티 방지 조치(방화포·덮개 등)를 했다": "용접·용단 불티 방지 조치 없음",
+ "용접·용단 작업 장소에 소화기가 있다": "용접·용단 장소 소화기 없음",
+ "화기작업 중 화재감시자가 있다": "화기작업 화재감시자 없음",
+ "화기작업이 끝난 뒤 잔불을 확인한다": "화기작업 후 잔불 미확인",
+ "작업대 아래에 사람이 들어오지 못하게 통제하고 있다": "고소작업대 아래 출입통제 안 됨",
+ "작업대를 이동할 때 신호수가 있다": "고소작업대 이동 시 신호수 없음",
  "시원한 물을 작업 장소 가까이에 충분히 준비했다": "폭염: 시원한 물 준비 부족",
  "그늘지고 시원한 휴식 장소를 마련했다": "폭염: 그늘·휴식 장소 없음",
  "더운 오후 시간대에는 작업을 줄이거나 쉬는 시간을 늘렸다": "폭염: 더운 시간대 작업·휴식 조정 안 됨",
@@ -7374,11 +7992,30 @@ function chkNewRecord(setId) {
       key: set.id + i, label, result: null, photo: null, memo: '',
       assignee: '', due: '',
       fixedAt: null, fixNote: '', fixPhoto: null
-    })),
+    })).concat(chkSiteCustomItems(set.id)),
     createdAt: new Date().toISOString(),
     savedAt: null,
     weather: wxForRecord()
   };
+}
+
+/* 이 현장만의 점검 항목(계속 포함) — 폭염·한파 세트를 뺀 모든 세트 끝에 붙는다 */
+function chkSiteCustomItems(setId) {
+  if (setId === 'heat' || setId === 'cold') return [];
+  const site = DB.sites.find(x => x.id === curSiteId);
+  return ((site && site.customChecks) || []).map(c => ({
+    key: 'cu' + c.id, label: c.label, custom: true, result: null, photo: null, memo: '',
+    assignee: '', due: '', fixedAt: null, fixNote: '', fixPhoto: null
+  }));
+}
+function removeSiteCustomCheck(id) {
+  const site = DB.sites.find(x => x.id === curSiteId);
+  if (!site || !site.customChecks) return;
+  site.customChecks = site.customChecks.filter(c => c.id !== id);
+  if (curCheck && !curCheckReadonly) curCheck.items = curCheck.items.filter(i => !(i.key === 'cu' + id && !i.result));
+  saveDB();
+  toast('이 항목을 앞으로 점검에서 뺐습니다');
+  renderCheckScreen();
 }
 function chkNewAddRecord(setId) {
   const rec = chkNewRecord(setId);
@@ -7581,7 +8218,7 @@ function renderCheckScreen() {
         return `<div class="chk-open-item">
           ${item.photo ? `<img class="chk-open-thumb" src="${item.photo}" onclick="chkViewPhoto('${rec.id}','${item.key}','photo')" alt="점검 사진">` : ''}
           <div class="chk-open-info">
-            <div class="chk-open-meta">${rec.date}${rec.kind === 'add' ? ' ' + escapeHtml(rec.time || '') + ' 추가' : ''} · ${set.icon} ${escapeHtml(set.name)}</div>
+            <div class="chk-open-meta">${rec.date}${rec.kind === 'add' ? ' ' + escapeHtml(rec.time || '') + ' 추가' : ''} · ${escapeHtml(set.name)}</div>
             <div class="chk-open-label">${escapeHtml(chkBad(item))}</div>
             ${item.memo ? `<div class="chk-open-memo">📝 ${escapeHtml(item.memo)}</div>` : ''}
             ${chkDueText(item) ? `<div class="chk-open-memo">${chkDueText(item)}</div>` : ''}
@@ -7600,7 +8237,7 @@ function renderCheckScreen() {
   const spec = s => (s.id === 'heat' && hotNow) || (s.id === 'cold' && coldNow) ? 1 : 0;
   setList.sort((a, b) => spec(b) - spec(a));
   document.getElementById('chkSetWrap').innerHTML = setList.map(s =>
-    `<div class="chk-set-chip ${s.id === 'heat' ? 'heat ' : s.id === 'cold' ? 'cold ' : ''}${s.id === curCheckSetId ? 'active' : ''}" onclick="setCheckSet('${s.id}')">${s.icon} ${escapeHtml(s.name)}${spec(s) ? ' · 추천' : ''}</div>`
+    `<div class="chk-set-chip ${s.id === 'heat' ? 'heat ' : s.id === 'cold' ? 'cold ' : ''}${s.id === curCheckSetId ? 'active' : ''}" onclick="setCheckSet('${s.id}')">${escapeHtml(s.name)}${spec(s) ? ' · 추천' : ''}</div>`
   ).join('');
   renderHeatBanner();
 
@@ -7615,7 +8252,7 @@ function renderCheckScreen() {
   const totalN = curCheck.items.filter(i => !i.extra).length;
   const savedAt = curCheck.savedAt ? new Date(curCheck.savedAt) : null;
   const timeTxt = savedAt ? ` · 마지막 저장 ${String(savedAt.getHours()).padStart(2,'0')}:${String(savedAt.getMinutes()).padStart(2,'0')}` : '';
-  const head = `<div class="label-sm" style="margin-bottom:10px;">${chkSetById(curCheck.setId).icon} ${escapeHtml(chkSetById(curCheck.setId).name)} — ${isAdd ? `${curCheck.time || ''} 추가 점검 · 불량 ${done}건` : `${done}/${totalN}개 확인`}${timeTxt}${chkSetById(curCheck.setId).law ? `<div style="margin-top:4px;font-weight:400;opacity:.85;">근거: ${escapeHtml(chkSetById(curCheck.setId).law)}</div>` : ''}</div>${ro ? '' : (isAdd ? `<div style="font-size:14px;line-height:1.5;margin:-2px 0 12px;color:var(--c-muted);"><b style="color:var(--c-text);">문제가 생긴 항목만 ×</b>를 누르십시오. 나머지는 그대로 두면 됩니다.</div>` : `<div style="font-size:14px;line-height:1.5;margin:-2px 0 12px;color:var(--c-muted);">현장을 한 바퀴 돌며 <b style="color:var(--c-text);">모두 확인했으면 ○</b>, <b style="color:var(--c-text);">한 곳이라도 문제면 ×</b>를 누르십시오.</div>`)}`;
+  const head = `<div class="label-sm" style="margin-bottom:10px;">${escapeHtml(chkSetById(curCheck.setId).name)} — ${isAdd ? `${curCheck.time || ''} 추가 점검 · 불량 ${done}건` : `${done}/${totalN}개 확인`}${timeTxt}${chkSetById(curCheck.setId).law ? `<div style="margin-top:4px;font-weight:400;opacity:.85;">근거: ${escapeHtml(chkSetById(curCheck.setId).law)}</div>` : ''}</div>${ro ? '' : (isAdd ? `<div style="font-size:14px;line-height:1.5;margin:-2px 0 12px;color:var(--c-muted);"><b style="color:var(--c-text);">문제가 생긴 항목만 ×</b>를 누르십시오. 나머지는 그대로 두면 됩니다.</div>` : `<div style="font-size:14px;line-height:1.5;margin:-2px 0 12px;color:var(--c-muted);">현장을 한 바퀴 돌며 <b style="color:var(--c-text);">모두 확인했으면 ○</b>, <b style="color:var(--c-text);">한 곳이라도 문제면 ×</b>를 누르십시오.</div>`)}`;
   const itemsHtml = curCheck.items.filter(it => !(isAdd && ro && !it.result)).map(it => {
     const cls = it.result === 'ng' ? 'ng' : it.result === 'ok' ? 'ok' : '';
     const photoBtn = it.photo
@@ -7648,12 +8285,13 @@ function renderCheckScreen() {
       more = `<div style="display:flex;gap:8px;margin-top:10px;"><button class="btn btn-outline btn-sm" style="flex:1;min-height:46px;font-size:15px;" onclick="chkAddSpot('${it.key}')">+ 불량 한 곳 더</button>` +
         (it.extra ? `<button class="btn btn-outline btn-sm" style="min-height:46px;font-size:15px;" onclick="chkRemoveSpot('${it.key}')">🗑 이 줄 지우기</button>` : '') + `</div>`;
     }
-    return `<div class="chk-item ${cls}" ${it.extra ? 'style="margin-left:14px;"' : ''}><div class="chk-label">${it.extra ? '↳ (같은 항목, 다른 위치) ' : ''}${escapeHtml(it.label)}</div>${btns}${extra}${more}</div>`;
+    return `<div class="chk-item ${cls}" ${it.extra ? 'style="margin-left:14px;"' : ''}><div class="chk-label">${it.extra ? '↳ (같은 항목, 다른 위치) ' : ''}${escapeHtml(it.label)}${(!ro && it.custom && String(it.key).startsWith('cu') && !it.result) ? ` <button type="button" class="chk-cu-del" onclick="removeSiteCustomCheck('${String(it.key).slice(2)}')">앞으로 빼기</button>` : ''}</div>${btns}${extra}${more}</div>`;
   }).join('');
   const addBox = ro ? '' : `<div class="chk-extra" style="margin-bottom:10px;display:flex;gap:8px;">
       <input type="text" id="chkCustomInput" placeholder="이 현장만의 점검 항목 직접 추가">
       <button class="btn btn-outline btn-sm" style="flex-shrink:0;" onclick="addCheckCustom()">+ 추가</button>
-    </div>`;
+    </div>
+    <label class="chk-keep"><input type="checkbox" id="chkCustomKeep" checked> 다음 점검부터 계속 포함</label>`;
   const wxTxt = wxRecText(curCheck, !ro);
   document.getElementById('chkWxWrap').innerHTML = wxTxt ? `<div class="chk-wx-line">🌡 ${escapeHtml(wxTxt).replace(/(\d+(?:\.\d+)?[℃%])/g, '<b>$1</b>')}</div>` : '';
   document.getElementById('chkItemsWrap').innerHTML = head + itemsHtml + addBox;
@@ -7692,7 +8330,7 @@ function renderCheckScreen() {
         const openN = c.items.filter(i => i.result === 'ng' && !i.fixedAt).length;
         return `<div class="chk-hist-item" onclick="openPastCheck('${c.id}')">
           <div style="flex:1;min-width:0;">
-            <div style="font-size:14px;font-weight:700;">${c.date}${c.kind === 'add' ? ' · ➕ 추가 ' + escapeHtml(c.time || '') : ''} · ${set.icon} ${escapeHtml(set.name)}</div>
+            <div style="font-size:14px;font-weight:700;">${c.date}${c.kind === 'add' ? ' · ➕ 추가 ' + escapeHtml(c.time || '') : ''} · ${escapeHtml(set.name)}</div>
             <div style="font-size:12px;color:var(--c-muted);margin-top:3px;">${c.kind === 'add' ? '' : `양호 ${okN} · `}불량 ${ngN}${openN ? ` · <span style="color:var(--c-red);font-weight:700;">미조치 ${openN}</span>` : ''}</div>
           </div>
           <div class="cat-arrow">›</div></div>`;
@@ -7723,6 +8361,18 @@ function addCheckCustom() {
   const inp = document.getElementById('chkCustomInput');
   const label = (inp.value || '').trim();
   if (!label) { toast('❌ 추가할 점검 내용을 입력하십시오'); return; }
+  const keep = document.getElementById('chkCustomKeep');
+  if (keep && keep.checked && curCheckSetId !== 'heat' && curCheckSetId !== 'cold') {
+    const site = DB.sites.find(x => x.id === curSiteId);
+    if (site) {
+      site.customChecks = site.customChecks || [];
+      const id = Date.now().toString(36);
+      site.customChecks.push({ id, label });
+      curCheck.items.push({ key: 'cu' + id, label, custom: true, result: null, photo: null, memo: '', assignee: '', due: '', fixedAt: null, fixNote: '', fixPhoto: null });
+      saveDB(); toast('다음 점검부터도 계속 나옵니다');
+      renderCheckScreen(); return;
+    }
+  }
   curCheck.items.push({
     key: 'c' + Date.now().toString(36), label, result: null, photo: null, memo: '',
     assignee: '', due: '',
@@ -7931,14 +8581,14 @@ function buildCheckReportDoc(rec) {
       <div class="sign-row sig"><span class="sr-label">서명</span><span class="sr-line"></span></div></td>`;
   const hasSafety = site.hasSafetyManager !== false;
   document.getElementById('checkReportDoc').innerHTML = `
-    <div class="rrd-header" style="border-bottom-color:#06b88a;">
+    <div class="rrd-header">
       <div>
-        <div style="font-size:12px;font-weight:700;color:#EF4565;">현장수첩</div>
+        <div style="font-size:12px;font-weight:700;color:#0A4C94;">현장수첩</div>
         <div style="font-size:10px;color:#888;">${escapeHtml(site.company) || ''}</div>
       </div>
       <div style="text-align:right;">
         <div class="rrd-title">${isAddRec ? '추가 안전점검표' : '작업 전 안전점검표'}</div>
-        <span class="rrd-type-badge rrd-action">${set.icon} ${escapeHtml(set.name)}</span><br>${set.law ? `<span style="font-size:10px;color:#666;">근거: ${escapeHtml(set.law)}</span><br>` : ''}
+        <span class="rrd-type-badge rrd-action">${escapeHtml(set.name)}</span><br>${set.law ? `<span style="font-size:10px;color:#666;">근거: ${escapeHtml(set.law)}</span><br>` : ''}
         <span style="font-size:10px;color:#aaa;">${docNo}</span>
       </div>
     </div>
@@ -7958,7 +8608,7 @@ function buildCheckReportDoc(rec) {
     <table class="rrd-sign">
       <tr>${signCell('점검자', inspector)}${signCell('현장소장 확인', site.manager)}${hasSafety ? signCell('안전관리자 확인', site.safety || '') : ''}</tr>
     </table>
-    <div class="rrd-footer">${recordStampHtml(rec)}본 점검표는 현장수첩(대구지방고용노동청 건설산재예방감독과)에 의해 자동 생성되었습니다.<br>점검자·현장소장이 확인 서명하여 보관하시기 바랍니다.</div>`;
+    <div class="rrd-footer">${recordStampHtml(rec)}본 점검표는 현장수첩으로 작성되었습니다.<br>점검자·현장소장이 확인 서명하여 보관하시기 바랍니다.</div>`;
 }
 
 function openCheckReport() {
@@ -7970,7 +8620,7 @@ function openCheckReport() {
   const scale = Math.min((window.innerWidth - 40) / 794, 1);
   const wrap = document.getElementById('checkReportScaleWrap');
   const clone = document.getElementById('checkReportDoc').cloneNode(true);
-  clone.removeAttribute('id');
+  clone.id = 'checkReportPreview';
   clone.style.cssText = `transform:scale(${scale});transform-origin:top left;display:block;width:794px;background:#fff;`;
   wrap.innerHTML = '';
   wrap.appendChild(clone);
@@ -8169,6 +8819,12 @@ function eduShareLine(r) {
   return `📋 특별안전보건교육 — ${wt.name || ''}${n ? ' · ' + n + '명' : ''}`;
 }
 async function shareRiskById(id) {
+  if (_ruleReport) {
+    const st = DB.sites.find(x => x.id === curSiteId) || {};
+    try { toast('📄 보고서 이미지 만드는 중...', 6000); buildRuleDoc(); const files = await docToFiles('riskReportDoc', `위험성평가_실시규정_${todayStr()}`); await shareContent(`${st.name || '현장'} 위험성평가 실시규정`, `[${st.name || '현장'}] 위험성평가 실시규정`, files); }
+    catch (e) { toast('❌ 공유 실패: ' + e.message, 4000); }
+    return;
+  }
   const r = DB.risks.find(x => x.id === id); if (!r) return;
   const site = DB.sites.find(x => x.id === r.siteId) || {};
   try {
@@ -8280,8 +8936,8 @@ function buildTodayChecksText(recs) {
     const set = chkSetById(rec.setId);
     const ok = rec.items.filter(i => i.result === 'ok').length;
     const ngs = rec.items.filter(i => i.result === 'ng');
-    if (rec.kind === 'add') lines.push(`➕ 추가 점검 ${rec.time || ''} · ${set.icon} ${set.name} — 불량 ${ngs.length}`);
-    else lines.push(`${set.icon} ${set.name} — ` + (ngs.length ? `양호 ${ok} · 불량 ${ngs.length}` : (ok ? '전부 양호' : '미확인')));
+    if (rec.kind === 'add') lines.push(`➕ 추가 점검 ${rec.time || ''} · ${set.name} — 불량 ${ngs.length}`);
+    else lines.push(`${set.name} — ` + (ngs.length ? `양호 ${ok} · 불량 ${ngs.length}` : (ok ? '전부 양호' : '미확인')));
     ngs.forEach(i => lines.push(` ↳ ${chkBadLine(i)}${i.fixedAt ? ' (조치 완료)' : ' (미조치)'}`));
   });
   return lines.join('\n');
@@ -8445,8 +9101,23 @@ function icSkip(n) {
   }
   return false;
 }
+const _UI_KEEP = '✓✔✗✘☑☐★☆▲▼●○◯×✕➕⬇⬆';
+const _UI_EMO = /[\p{Extended_Pictographic}\uFE0F\u200D]/gu;
+function stripLeftoverEmoji(root) {
+  if (!root) return;
+  const base = root.nodeType === 3 ? root.parentNode : root; if (!base) return;
+  const w = document.createTreeWalker(base, NodeFilter.SHOW_TEXT); const list = []; let n;
+  while ((n = w.nextNode())) { if (root.nodeType === 3 && n !== root) continue; list.push(n); }
+  list.forEach(t => {
+    const v = t.nodeValue; _UI_EMO.lastIndex = 0; if (!v || !_UI_EMO.test(v)) return; _UI_EMO.lastIndex = 0;
+    if (t.parentElement && t.parentElement.closest('.ic,script,style,textarea,input')) return;
+    const nv = v.replace(_UI_EMO, ch => _UI_KEEP.includes(ch) ? ch : '');
+    if (nv !== v) t.nodeValue = nv.replace(/^\s{2,}/, ' ');
+  });
+}
 function iconize(root) {
   if (!root) return;
+  setTimeout(() => stripLeftoverEmoji(root), 0);
   const w = document.createTreeWalker(root.nodeType === 3 ? root.parentNode : root, NodeFilter.SHOW_TEXT);
   const hits = []; let n;
   while ((n = w.nextNode())) { if (root.nodeType === 3 && n !== root) continue; IC_RE.lastIndex = 0; if (IC_RE.test(n.nodeValue) && !icSkip(n)) hits.push(n); }
@@ -8839,10 +9510,20 @@ document.addEventListener('visibilitychange', () => {
 /* ══════════════ 날씨 · 폭염 관리 ══════════════
    - 앱을 열 때 현재 위치의 기온·습도를 받아 기상청 여름철 체감온도 공식으로 체감온도를 계산함
    - 체감온도 31℃ 이상이면 "폭염 관리 대상": 오늘 점검에 '폭염 관리' 항목이 나타나고, 점검표에 기온이 기록됨
-   - 한파는 법으로 정해진 기준이 없어 기온(과 체감온도)만 보여줌
+   - 한파: 기상청 한파특보 기준(주의보·경보)에 해당할 것으로 예상되면 한파 관리 점검을 알림. 아니면 기온·습도만 보여줌
    - 위치는 소수 둘째 자리로 줄여서(약 1km 단위) 날씨 서버(Open-Meteo)에 보내고, 내 폰에도 마지막 위치만 저장 */
 const HEAT_FEELS = 31;
-const COLD_MIN = -5;                     // 오늘 예상 최저기온이 이 값 이하이면 '추위 주의' (법적 기준 아님, 현장 관리용)
+/* 한파특보 기준(기상청, 아침 최저기온) — 예보 기온으로 '예상'만 한다. 실제 특보는 기상청에서 확인
+   주의보: 최저 -12℃ 이하가 2일 이상 지속 예상 / 전날보다 10℃ 이상 하강해 3℃ 이하 예상
+   경보 : 최저 -15℃ 이하가 2일 이상 지속 예상 / 전날보다 15℃ 이상 하강해 3℃ 이하 예상 */
+function coldLevelOf(w) {
+  if (!w || w.tmin == null) return null;
+  const d = w.tprev != null ? w.tprev - w.tmin : 0;
+  const run = th => w.tmin <= th && ((w.tprev != null && w.tprev <= th) || (w.tnext != null && w.tnext <= th));
+  if (run(-15) || (w.tmin <= 3 && d >= 15)) return '경보';
+  if (run(-12) || (w.tmin <= 3 && d >= 10)) return '주의보';
+  return null;
+}
 const WX_FRESH_MS = 20 * 60 * 1000;      // 이 시간 안이면 다시 받지 않음
 const WX_HOT_MS = 6 * 3600 * 1000;       // 폭염 판단에 쓰는 최대 경과시간
 const WX_REC_MS = 3 * 3600 * 1000;       // 점검표에 기록할 수 있는 최대 경과시간
@@ -8866,14 +9547,14 @@ function wxIsHot() { const w = wxCache(); return !!(w && wxAge(w) <= WX_HOT_MS &
 function wxForRecord() {
   const w = wxCache();
   if (!w || wxAge(w) > WX_REC_MS) return null;
-  return { t: w.t, feels: w.feels, rh: w.rh, at: w.at, tmin: w.tmin == null ? null : w.tmin };
+  return { t: w.t, feels: w.feels, rh: w.rh, at: w.at, tmin: w.tmin == null ? null : w.tmin, tprev: w.tprev == null ? null : w.tprev, tnext: w.tnext == null ? null : w.tnext };
 }
 function wxHm(iso) { const d = new Date(iso); return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
 function wxText(w) {
   if (!w) return '';
   return `체감 ${Math.round(w.feels)}℃ · 기온 ${Math.round(w.t)}℃` + (w.rh != null ? ` · 습도 ${Math.round(w.rh)}%` : '') +
     ` (${wxHm(w.at)} 기준${w.feels >= HEAT_FEELS ? ' · 폭염 관리 대상' : ''})` +
-    (w.tmin != null && w.tmin <= COLD_MIN ? ` · 오늘 예상 최저 ${Math.round(w.tmin)}℃ (추위 주의)` : '');
+    (coldLevelOf(w) ? ` · 오늘 예상 최저 ${Math.round(w.tmin)}℃ (한파${coldLevelOf(w)} 수준 예상)` : '');
 }
 
 function wxGetPos() {
@@ -8902,7 +9583,7 @@ async function wxRefresh(byTap) {
     let j;
     try {
       const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}` +
-        `&current=temperature_2m,relative_humidity_2m,wind_speed_10m&daily=temperature_2m_min&forecast_days=1&wind_speed_unit=kmh&timezone=Asia%2FSeoul`, { signal: ctl.signal });
+        `&current=temperature_2m,relative_humidity_2m,wind_speed_10m&daily=temperature_2m_min&past_days=1&forecast_days=2&wind_speed_unit=kmh&timezone=Asia%2FSeoul`, { signal: ctl.signal });
       if (!r.ok) throw new Error('http ' + r.status);
       j = await r.json();
     } finally { clearTimeout(to); }
@@ -8912,9 +9593,10 @@ async function wxRefresh(byTap) {
     let feels = t;
     if (rh != null && t >= 10) feels = kmaFeelsLike(t, rh);
     else if (t < 10 && typeof wind === 'number') feels = windChillFeels(t, wind);
-    const dm = j.daily && Array.isArray(j.daily.temperature_2m_min) ? j.daily.temperature_2m_min[0] : null;
-    const tmin = typeof dm === 'number' ? dm : null;
-    DB.settings.weather = { at: new Date().toISOString(), t, rh, wind, feels, lat, lon, tmin };
+    const dm = j.daily && Array.isArray(j.daily.temperature_2m_min) ? j.daily.temperature_2m_min : [];
+    const num = v => (typeof v === 'number' ? v : null);
+    const tprev = num(dm[0]), tmin = num(dm[1]), tnext = num(dm[2]);   // 어제·오늘·내일 최저기온 (한파특보 기준과 비교용)
+    DB.settings.weather = { at: new Date().toISOString(), t, rh, wind, feels, lat, lon, tmin, tprev, tnext };
     DB.settings.weatherOn = true;
     saveDB(); wxState = 'ok';
   } catch (e) {
@@ -8935,12 +9617,12 @@ function renderWeatherCard() {
   if (!on && !fresh && wxState !== 'denied' && wxState !== 'loading' && wxState !== 'error') {
     el.className = 'wx-card'; el.style.display = '';
     el.innerHTML = `<div class="wx-row"><div class="wx-icon">🌡</div><div class="wx-info">
-      <div class="wx-title">현재 위치 날씨 · 폭염 확인</div>
-      <div class="wx-desc">체감온도가 높으면 폭염 관리 점검을 알려 드립니다</div></div></div>
+      <div class="wx-title">현재 위치 날씨 · 폭염·한파 확인</div>
+      <div class="wx-desc">폭염이나 한파가 예상되면 관리 점검을 알려 드립니다</div></div></div>
       <button class="wx-btn" onclick="wxEnableByTap()">📍 위치 허용하고 날씨 보기</button>`;
     return;
   }
-  // 폭염일 때만 글자가 보이게: 확인 중·불러오기 실패·평소 날씨는 조용히 숨김
+  // 폭염·한파일 때만 점검을 알리고, 평소에는 기온·습도 한 줄만 보임
   const hideCard = () => { el.style.display = 'none'; el.innerHTML = ''; el.className = 'wx-card'; };
   el.style.display = '';
   if (wxState === 'loading' && !fresh) { hideCard(); return; }
@@ -8997,16 +9679,24 @@ function renderHeatBanner() {
   if (!curCheckReadonly && coldActive()) {
     const onCold = curCheckSetId === 'cold';
     const cw = wxCache();
-    html += `<div class="chk-cold-banner">🥶 <b>추위 주의</b> (오늘 예상 최저 ${Math.round(cw.tmin)}℃)` +
+    html += `<div class="chk-cold-banner">🥶 <b>한파${coldLevelOf(cw)} 수준 예상</b> (오늘 예상 최저 ${Math.round(cw.tmin)}℃)` +
       (onCold ? '<br>아래 한파 관리 항목을 점검하십시오.' : `<br>작업 점검과 함께 <b>한파 관리</b>도 점검하십시오.<button class="wx-btn cold" style="margin-top:8px;" onclick="setCheckSet('cold')">🥶 한파 관리 점검하기</button>`) + `</div>`;
   }
+  if (!curCheckReadonly && (curCheckSetId === 'cold' || coldActive())) html += coldFirstAidHtml();
   el.innerHTML = html;
+}
+function coldFirstAidHtml() {
+  return `<details class="cold-aid"><summary>한랭질환 증상과 응급조치 보기</summary>
+    <div><b>저체온증</b> — 심부체온 35℃ 미만. 몸 떨림, 피로감, 착란, 어눌한 말투, 졸림. 체온이 35℃ 미만이거나 의식이 없으면 즉시 119에 신고하고, 따뜻한 곳으로 옮기고 젖은 옷을 벗겨 담요로 감쌉니다.</div>
+    <div><b>동상</b> — 피부가 흰색·누런 회색으로 변하고 단단해지며 감각이 없어집니다. 따뜻한 곳으로 옮기고 언 부위를 따뜻한 물에 20~40분간 담급니다.</div>
+    <div><b>동창</b> — 피부가 붉게 변하고 가렵고 저립니다. 언 부위를 따뜻한 물로 데우고 긁지 말고 청결·보습하며, 젖은 신발·양말은 벗습니다.</div>
+    <div class="cold-aid-src">출처: 고용노동부·질병관리청 「한랭질환 예방수칙」</div></details>`;
 }
 
 /* ── 추위 주의: 오늘 예상 최저기온이 COLD_MIN 이하일 때 (기상청 특보와는 별개의 현장 관리용 기준) ── */
 function coldActive() {
   const w = wxCache();
-  return !!(w && w.tmin != null && w.tmin <= COLD_MIN && new Date(w.at).toDateString() === new Date().toDateString());
+  return !!(coldLevelOf(w) && new Date(w.at).toDateString() === new Date().toDateString());
 }
 function openColdCheck() {
   if (DB.sites.length !== 1) { toast('현장에 들어가서 오늘 점검의 \'한파 관리\'를 선택하십시오', 3500); return; }
@@ -9021,9 +9711,9 @@ function renderColdCard() {
   const one = DB.sites.length === 1;
   el.style.display = ''; el.className = 'wx-card cold';
   el.innerHTML = `<div class="wx-row"><div class="wx-icon">🥶</div><div class="wx-info">
-    <div class="wx-title">추위 주의 — 오늘 예상 최저 ${Math.round(w.tmin)}℃</div>
-    <div class="wx-desc">예상 최저기온 ${COLD_MIN}℃ 이하</div></div></div>
-    <div class="wx-tip">따뜻한 <b>휴식 장소·음료</b>, <b>방한 보호구</b>, <b>결빙·미끄럼</b>을 챙기십시오.</div>` +
+    <div class="wx-title">한파${coldLevelOf(w)} 수준 예상 — 오늘 예상 최저 ${Math.round(w.tmin)}℃</div>
+    <div class="wx-desc">기상청 특보가 아니라 예보 기온으로 계산한 예상입니다 · <a href="https://www.weather.go.kr" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">기상청에서 특보 확인</a></div></div></div>
+    <div class="wx-tip"><b>따뜻한 옷 · 따뜻한 쉼터 · 따뜻한 물 · 119 신고 · 작업시간대 조정</b>을 점검하십시오.` + (coldLevelOf(w) === '경보' ? ' 새벽 옥외작업은 중지하거나 최소화해 주십시오.' : ' 작업시간대를 조정하거나 단축해 주십시오.') + `</div>` +
     (one ? `<button class="wx-btn cold" onclick="openColdCheck()">🥶 한파 관리 점검하기</button>`
          : `<div class="wx-tip" style="margin-top:6px;">현장에 들어가서 오늘 점검의 <b>'한파 관리'</b>를 선택하십시오.</div>`);
 }
