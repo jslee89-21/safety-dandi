@@ -1598,6 +1598,9 @@ b,strong{font-weight:700}
 .chk-pick{display:flex;align-items:center;gap:10px;margin:0 0 10px;padding:8px 10px;border:1.5px dashed var(--c-border);border-radius:10px;font-size:14px;cursor:pointer}
 .chk-pick input{width:22px;height:22px;flex-shrink:0}
 .chk-pick.on{border-style:solid;border-color:var(--c-blue);background:rgba(74,158,255,.1)}
+.chk-multi-sec{margin:0 0 22px;padding-top:6px;border-top:3px solid var(--c-border)}
+.chk-multi-sec:first-of-type{border-top:0;padding-top:0}
+.chk-multi-title{display:inline-block;margin:6px 0 10px;padding:5px 12px;border-radius:999px;background:var(--c-blue);color:#fff;font-size:14.5px;font-weight:800}
 .chk-restok{width:100%;min-height:52px;margin:4px 0 14px;font-size:16px;font-weight:700}
 .chk-keep{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--c-muted);margin:-2px 0 12px}
 .chk-keep input{width:20px;height:20px}
@@ -2500,7 +2503,7 @@ b,strong{font-weight:700}
       중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구<br>
       <b style="color:var(--c-text);">대구지방고용노동청 건설산재예방감독과</b> 제작·배포
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261214_33</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261214_35</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
     </div>
@@ -7762,7 +7765,8 @@ function showPdfSavedGuide() {
    · 당일 기록만 수정 가능, 지난 기록은 조회와 조치 완료 입력만 가능
 ══════════════════════════════════════════════════════ */
 const CHECK_SETS = [
-  { id: 'common', icon: '🦺', name: '기본 5가지', law: '안전보건규칙 제13조(안전난간)·제42조(추락의 방지)·제43조(개구부 등의 방호)·제200조(차량계 건설기계 접촉 방지)', items: [
+  { id: 'common', icon: '🦺', name: '기본 점검', law: '안전보건규칙 제13조(안전난간)·제42조(추락의 방지)·제43조(개구부 등의 방호)·제200조(차량계 건설기계 접촉 방지)', items: [
+    '작업 전 TBM을 실시해 작업 내용·위험요인과 전날 지적사항의 재발 방지를 근로자에게 알렸다',
     '개구부·단부에 덮개 또는 안전난간이 설치되어 있다',
     '작업발판·사다리가 튼튼하게 설치되어 있다',
     '작업자가 안전모·안전대 등 보호구를 착용했다',
@@ -7893,6 +7897,7 @@ const CHECK_SETS = [
 
 /* 불량(×)일 때 TBM·공유·미조치 목록에 쓰는 짧은 문구 (점검 문구는 "~있다" 형태라 불량일 때 읽기 어색함) */
 const CHECK_BAD = {
+ "작업 전 TBM을 실시해 작업 내용·위험요인과 전날 지적사항의 재발 방지를 근로자에게 알렸다": "TBM: 작업 전 TBM 미실시(재발 방지 미전달)",
  "차량계 건설기계 작업은 사전조사를 하고 작업계획서를 작성해 근로자에게 알렸다": "건설기계: 사전조사·작업계획서 미작성(미공유)",
  "타워크레인 설치·해체, 지게차 등 하역운반기계, 중량물 취급 작업은 작업계획서를 작성해 근로자에게 알렸다": "양중·운반: 작업계획서 미작성(미공유)",
  "굴착면 높이 2m 이상 굴착은 사전조사를 하고 작업계획서를 작성해 근로자에게 알렸다": "굴착: 사전조사·작업계획서 미작성(미공유)",
@@ -8140,7 +8145,7 @@ function renderCheckStartCard(siteId) {
   const openList = chkOpenItems(siteId);
   const open = openList.length;
   const overdue = openList.filter(x => chkIsOverdue(x.item)).length;
-  const desc = chkTodayDesc(st, '작업 시작 전, 현장을 돌며 핵심 5가지를 확인하십시오');
+  const desc = chkTodayDesc(st, '작업 시작 전, TBM을 하고 현장을 돌며 핵심 항목을 확인하십시오');
   card.innerHTML = chkCardInner(desc, open, overdue, (st.ok + st.ng) > 0, st.unfixed, false);
 }
 function chkCardInner(desc, open, overdue, started, todayUnfixed, home) {
@@ -8206,6 +8211,7 @@ function startCheckFromHome(mode) {
 function openTodayCheck() {
   chkAddMode = false;
   if (!CHECK_SETS.some(s => s.id === curCheckSetId)) curCheckSetId = 'common';
+  chkMultiSets = [curCheckSetId];
   chkLoadToday();
   goScreen('scCheck');
   renderCheckScreen();
@@ -8226,7 +8232,19 @@ function setCheckMode(mode) {
 }
 function setCheckSet(id) {
   if (curCheckReadonly) chkAddMode = false;
-  curCheckSetId = id;
+  if (!chkAddMode && !curCheckReadonly) {
+    // 전체 점검: 작업을 여러 개 고를 수 있음 (다시 누르면 뺌, 최소 1개는 남김)
+    if (!chkMultiSets.length) chkMultiSets = [curCheckSetId];
+    if (chkMultiSets.includes(id)) {
+      if (chkMultiSets.length > 1) { chkMultiSets = chkMultiSets.filter(x => x !== id); if (curCheckSetId === id) curCheckSetId = chkMultiSets[0]; }
+    } else {
+      chkMultiSets.push(id); curCheckSetId = id;
+    }
+    chkSelMode = false; chkSel = new Set();
+  } else {
+    chkMultiSets = [id];
+    curCheckSetId = id;
+  }
   chkLoadToday();
   renderCheckScreen();
 }
@@ -8247,6 +8265,7 @@ function renderCheckScreen() {
   const site = DB.sites.find(x => x.id === curSiteId) || {};
   const isAdd = !!(curCheck && curCheck.kind === 'add');
   const addEdit = isAdd && !curCheckReadonly;
+  if (isAdd || curCheckReadonly || !chkMultiSets.length || !chkMultiSets.every(id => CHECK_SETS.some(x => x.id === id))) chkMultiSets = [curCheck ? curCheck.setId : curCheckSetId];
   if (!curCheck || chkSelFor !== curCheck.id || isAdd || curCheckReadonly) { chkSelMode = false; chkSel = new Set(); chkSelFor = curCheck && curCheck.id; }
   document.getElementById('scCheckTitle').textContent = isAdd ? '➕ 추가 점검' : '✅ 오늘 점검';
   document.getElementById('chkSetTitle').textContent = isAdd ? '문제가 생긴 작업을 고르십시오' : '오늘 하는 작업을 고르십시오';
@@ -8282,11 +8301,11 @@ function renderCheckScreen() {
 
   // 2) 작업 종류 선택
   const hotNow = wxIsHot(), coldNow = coldActive();
-  const setList = CHECK_SETS.filter(s => (s.id !== 'heat' || hotNow || curCheckSetId === 'heat') && (s.id !== 'cold' || coldNow || curCheckSetId === 'cold'));
+  const setList = CHECK_SETS.filter(s => (s.id !== 'heat' || hotNow || chkMultiSets.includes('heat') || curCheckSetId === 'heat') && (s.id !== 'cold' || coldNow || chkMultiSets.includes('cold') || curCheckSetId === 'cold'));
   const spec = s => (s.id === 'heat' && hotNow) || (s.id === 'cold' && coldNow) ? 1 : 0;
   setList.sort((a, b) => spec(b) - spec(a));
   document.getElementById('chkSetWrap').innerHTML = setList.map(s =>
-    `<div class="chk-set-chip ${s.id === 'heat' ? 'heat ' : s.id === 'cold' ? 'cold ' : ''}${s.id === curCheckSetId ? 'active' : ''}" onclick="setCheckSet('${s.id}')">${escapeHtml(s.name)}${spec(s) ? ' · 추천' : ''}</div>`
+    `<div class="chk-set-chip ${s.id === 'heat' ? 'heat ' : s.id === 'cold' ? 'cold ' : ''}${(!isAdd && !curCheckReadonly ? chkMultiSets.includes(s.id) : s.id === curCheckSetId) ? 'active' : ''}" onclick="setCheckSet('${s.id}')">${escapeHtml(s.name)}${spec(s) ? ' · 추천' : ''}</div>`
   ).join('');
   renderHeatBanner();
 
@@ -8297,20 +8316,22 @@ function renderCheckScreen() {
     : (curCheck.items.some(i => i.result === 'ng' && !i.fixedAt)
         ? `<div class="chk-tip">💡 불량은 <b>바로 조치하고, 위쪽 목록에서 '조치 완료'를 눌러 기록</b>해 두는 것이 가장 좋습니다. 조치 기록까지 남아 있으면 점검의 가치가 가장 큽니다.</div>`
         : '');
-  const done = isAdd ? curCheck.items.filter(i => i.result === 'ng').length : curCheck.items.filter(i => i.result && !i.extra).length;
-  const totalN = curCheck.items.filter(i => !i.extra).length;
+  const multiIds = (!isAdd && !ro && chkMultiSets.length > 1) ? chkMultiSets.slice() : null;
+  const buildSection = () => {
+  const done = isAdd ? curCheck.items.filter(i => i.result === 'ng').length : curCheck.items.filter(i => i.result && !i.extra && !(chkHideCustom && i.custom)).length;
+  const totalN = curCheck.items.filter(i => !i.extra && !(chkHideCustom && i.custom)).length;
   const savedAt = curCheck.savedAt ? new Date(curCheck.savedAt) : null;
   const timeTxt = savedAt ? ` · 마지막 저장 ${String(savedAt.getHours()).padStart(2,'0')}:${String(savedAt.getMinutes()).padStart(2,'0')}` : '';
   const head = `<div class="label-sm" style="margin-bottom:10px;">${escapeHtml(chkSetById(curCheck.setId).name)} — ${isAdd ? `${curCheck.time || ''} 추가 점검 · 불량 ${done}건` : `${done}/${totalN}개 확인`}${timeTxt}${chkSetById(curCheck.setId).law ? `<div style="margin-top:4px;font-weight:400;opacity:.85;">근거: ${escapeHtml(chkSetById(curCheck.setId).law)}</div>` : ''}</div>${ro ? '' : (isAdd ? `<div style="font-size:14px;line-height:1.5;margin:-2px 0 12px;color:var(--c-muted);"><b style="color:var(--c-text);">문제가 생긴 항목만 ×</b>를 누르십시오. 나머지는 그대로 두면 됩니다.</div>` : `<div style="font-size:14px;line-height:1.5;margin:-2px 0 12px;color:var(--c-muted);">현장을 한 바퀴 돌며 <b style="color:var(--c-text);">모두 확인했으면 ○</b>, <b style="color:var(--c-text);">한 곳이라도 문제면 ×</b>를 누르십시오.</div>`)}`;
   const unN = chkUnchecked().length;
   const canBulk = !ro && !isAdd && unN > 0;
-  const selBar = !canBulk && !chkSelMode ? '' : (chkSelMode
+  const selBar = multiIds ? '' : !canBulk && !chkSelMode ? '' : (chkSelMode
     ? `<div class="chk-selbar"><div class="sb-info"><b>양호인 항목을 눌러 고르십시오</b> (선택 ${chkSel.size}개)</div>
         <button class="btn btn-outline btn-sm" onclick="chkSelAll()">${chkSel.size >= unN && unN ? '선택 해제' : '전체 선택'}</button>
         <button class="btn btn-primary btn-sm" style="flex:1;" ${chkSel.size ? '' : 'disabled'} onclick="chkSelApply()">○ 선택한 ${chkSel.size}개 양호</button>
         <button class="btn btn-outline btn-sm" onclick="chkSelToggleMode()">닫기</button></div>`
     : `<button class="btn btn-outline btn-sm" style="width:100%;min-height:46px;margin:0 0 12px;font-size:15px;" onclick="chkSelToggleMode()">☑ 여러 개 한 번에 양호 표시</button>`);
-  const itemsHtml = curCheck.items.filter(it => !(isAdd && ro && !it.result)).map(it => {
+  const itemsHtml = curCheck.items.filter(it => !(isAdd && ro && !it.result) && !(chkHideCustom && it.custom)).map(it => {
     const cls = it.result === 'ng' ? 'ng' : it.result === 'ok' ? 'ok' : '';
     const photoBtn = it.photo
       ? `<button class="chk-photo-btn has" onclick="chkViewPhoto('${curCheck.id}','${it.key}','photo')" aria-label="사진 보기"><img src="${it.photo}" alt=""></button>`
@@ -8342,26 +8363,48 @@ function renderCheckScreen() {
       more = `<div style="display:flex;gap:8px;margin-top:10px;"><button class="btn btn-outline btn-sm" style="flex:1;min-height:46px;font-size:15px;" onclick="chkAddSpot('${it.key}')">+ 불량 한 곳 더</button>` +
         (it.extra ? `<button class="btn btn-outline btn-sm" style="min-height:46px;font-size:15px;" onclick="chkRemoveSpot('${it.key}')">🗑 이 줄 지우기</button>` : '') + `</div>`;
     }
+    let tbmHint = '';
+    if (!ro && !isAdd && it.label === CHK_TBM_LABEL) {
+      const rn = chkRecentNg();
+      if (rn) tbmHint = `<div class="chk-tip" style="margin:10px 0 0;">💡 <b>${rn.date.slice(5).replace('.', '/')}</b> 점검에서 불량 <b>${rn.n}건</b>이 있었습니다. 원인과 <b>재발 방지 방법</b>을 오늘 TBM에서 알려 주십시오. 사진도 남겨 두면 좋습니다.</div>`;
+    }
     const pick = (chkSelMode && !it.result && !it.extra) ? `<div class="chk-pick ${chkSel.has(it.key) ? 'on' : ''}" onclick="chkSelPick('${it.key}')"><input type="checkbox" ${chkSel.has(it.key) ? 'checked' : ''} tabindex="-1" style="pointer-events:none;"> 이 항목 선택</div>` : '';
-    return `<div class="chk-item ${cls}" ${it.extra ? 'style="margin-left:14px;"' : ''}>${pick}<div class="chk-label">${it.extra ? '↳ (같은 항목, 다른 위치) ' : ''}${escapeHtml(it.label)}${(!ro && it.custom && String(it.key).startsWith('cu') && !it.result) ? ` <button type="button" class="chk-cu-del" onclick="removeSiteCustomCheck('${String(it.key).slice(2)}')">앞으로 빼기</button>` : ''}</div>${btns}${extra}${more}</div>`;
+    return `<div class="chk-item ${cls}" ${it.extra ? 'style="margin-left:14px;"' : ''}>${pick}<div class="chk-label">${it.extra ? '↳ (같은 항목, 다른 위치) ' : ''}${escapeHtml(it.label)}${(!ro && it.custom && String(it.key).startsWith('cu') && !it.result) ? ` <button type="button" class="chk-cu-del" onclick="removeSiteCustomCheck('${String(it.key).slice(2)}')">앞으로 빼기</button>` : ''}</div>${btns}${tbmHint}${extra}${more}</div>`;
   }).join('');
   const addBox = ro ? '' : `<div class="chk-extra" style="margin-bottom:10px;display:flex;gap:8px;">
       <input type="text" id="chkCustomInput" placeholder="이 현장만의 점검 항목 직접 추가">
       <button class="btn btn-outline btn-sm" style="flex-shrink:0;" onclick="addCheckCustom()">+ 추가</button>
     </div>
     <label class="chk-keep"><input type="checkbox" id="chkCustomKeep" checked> 다음 점검부터 계속 포함</label>`;
+  const restBtn = (canBulk && !chkSelMode) ? `<button class="btn btn-outline chk-restok" onclick="chkRestOk()">○ 나머지 ${unN}개 모두 양호</button>` : '';
+  return head + selBar + itemsHtml + restBtn + (chkHideCustom ? '' : addBox);
+  };
   const wxTxt = wxRecText(curCheck, !ro);
   document.getElementById('chkWxWrap').innerHTML = wxTxt ? `<div class="chk-wx-line">🌡 ${escapeHtml(wxTxt).replace(/(\d+(?:\.\d+)?[℃%])/g, '<b>$1</b>')}</div>` : '';
-  const restBtn = (canBulk && !chkSelMode) ? `<button class="btn btn-outline chk-restok" onclick="chkRestOk()">○ 나머지 ${unN}개 모두 양호</button>` : '';
-  document.getElementById('chkItemsWrap').innerHTML = head + selBar + itemsHtml + restBtn + addBox;
+  let secHtml;
+  if (!multiIds) { chkHideCustom = false; secHtml = buildSection(); }
+  else {
+    const activeId = multiIds.includes(curCheckSetId) ? curCheckSetId : multiIds[0];
+    const owner = multiIds.find(id => id !== 'heat' && id !== 'cold');
+    secHtml = `<div class="chk-tip" style="margin-bottom:12px;">💡 작업 ${multiIds.length}개를 한 화면에 보여 드립니다. 아래로 내려가며 작업별로 확인하십시오. (위에서 작업을 다시 누르면 뺄 수 있습니다)</div>` +
+      multiIds.map(id => {
+        curCheckSetId = id; chkLoadToday();
+        chkHideCustom = id !== owner;
+        const inner = buildSection().replace(/ onclick="/g, ` onclick="chkAct('${id}');`).replace(/ oninput="/g, ` oninput="chkAct('${id}');`);
+        return `<div class="chk-multi-sec"><div class="chk-multi-title">${escapeHtml(chkSetById(id).name)}</div>${inner}</div>`;
+      }).join('');
+    chkHideCustom = false;
+    curCheckSetId = activeId; chkLoadToday();
+  }
+  document.getElementById('chkItemsWrap').innerHTML = secHtml;
 
   // 4) 오늘 발견된 불량 → 근로자공유(TBM)로 연결
   const ngItems = curCheck.items.filter(i => i.result === 'ng');
   document.getElementById('chkTbmWrap').innerHTML = (ngItems.length && !ro)
     ? `<div class="pending-overview-card" style="background:rgba(74,158,255,.08);border-color:rgba(74,158,255,.35);" onclick="startTbmFromCheck()">
         <div class="poc-icon">📢</div>
-        <div class="poc-info"><div class="poc-title" style="color:var(--c-blue);">발견된 위험을 TBM으로 알리기</div>
-        <div class="poc-desc">불량 ${ngItems.length}건 내용이 근로자공유 기록에 자동으로 채워집니다</div></div>
+        <div class="poc-info"><div class="poc-title" style="color:var(--c-blue);">재발 방지를 TBM에서 알리기</div>
+        <div class="poc-desc">불량 ${ngItems.length}건을 알릴 내용으로 근로자공유(TBM) 기록에 미리 채워 둡니다. 보통은 다음 날 TBM에서 알리므로, 원할 때만 남기십시오</div></div>
         <div class="cat-arrow">›</div></div>`
     : '';
 
@@ -8374,7 +8417,7 @@ function renderCheckScreen() {
   // 4-3) 점검 기록 지우기(초기화)
   chkEnsure();
   const saved = curCheck && DB.checks.includes(curCheck);
-  document.getElementById('chkDeleteWrap').innerHTML = saved
+  document.getElementById('chkDeleteWrap').innerHTML = (saved && !multiIds)
     ? `<button class="btn btn-outline" style="margin-top:8px;min-height:50px;color:var(--c-red);border-color:rgba(239,69,101,.4);" onclick="confirmDeleteCheck()">${curCheckReadonly ? '🗑 이 날 점검 기록 삭제' : (isAdd ? '🗑 이 추가 점검 지우기' : '↺ 오늘 이 점검 지우고 다시 하기')}</button>` : '';
 
   // 5) 지난 점검 기록
@@ -8410,7 +8453,31 @@ function setCheckResult(key, res) {
 }
 /* 여러 항목 한 번에 양호 처리 (선택 모드 / 나머지 모두 양호) — 점검자가 직접 눌러야만 양호가 됨 */
 let chkSelMode = false, chkSel = new Set(), chkSelFor = null;
-function chkUnchecked() { return (curCheck ? curCheck.items : []).filter(i => !i.result && !i.extra); }
+let chkMultiSets = [];          // 오늘 점검에서 한꺼번에 고른 작업(여러 개)
+let chkHideCustom = false;      // 여러 작업을 고른 때, 이 현장 고유 항목이 겹쳐 보이지 않게 첫 작업에만 보임
+const CHK_TBM_LABEL = '작업 전 TBM을 실시해 작업 내용·위험요인과 전날 지적사항의 재발 방지를 근로자에게 알렸다';
+/* 오늘 이전에 불량이 나온 가장 최근 점검일(7일 이내) — TBM에서 재발 방지를 알릴 근거 */
+function chkRecentNg() {
+  chkEnsure();
+  const today = todayStr();
+  const toD = x => { const p = x.split('.'); return new Date(+p[0], +p[1] - 1, +p[2]); };
+  let best = null;
+  DB.checks.filter(c => c.siteId === curSiteId && c.date < today).forEach(c => {
+    const n = c.items.filter(i => i.result === 'ng').length;
+    if (!n) return;
+    if ((toD(today) - toD(c.date)) / 864e5 > 7) return;
+    if (!best || c.date > best.date) best = { date: c.date, n: n };
+    else if (c.date === best.date) best.n += n;
+  });
+  return best;
+}
+function chkUnchecked() { return (curCheck ? curCheck.items : []).filter(i => !i.result && !i.extra && !(chkHideCustom && i.custom)); }
+/* 여러 작업이 한 화면에 있을 때, 누른 항목이 속한 작업의 기록으로 바꿔 줌 (이후 기존 처리 함수가 그대로 동작) */
+function chkAct(setId) {
+  if (curCheck && curCheck.setId === setId && curCheck.kind !== 'add') return;
+  curCheckSetId = setId;
+  chkLoadToday();
+}
 function chkSelToggleMode() {
   chkSelMode = !chkSelMode; chkSel = new Set(); chkSelFor = curCheck && curCheck.id;
   renderCheckScreen();
