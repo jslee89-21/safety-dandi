@@ -1592,6 +1592,13 @@ b,strong{font-weight:700}
 .home-stats.compact .stat-box{padding:8px 4px}
 .home-stats.compact .stat-num{font-size:20px}
 .home-stats.compact .stat-lbl{font-size:10.5px}
+.chk-selbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;padding:10px 12px;border:1.5px solid var(--c-blue);border-radius:12px;background:rgba(74,158,255,.08)}
+.chk-selbar .sb-info{flex:1 1 100%;font-size:14px;line-height:1.4}
+.chk-selbar button{min-height:44px;font-size:14.5px}
+.chk-pick{display:flex;align-items:center;gap:10px;margin:0 0 10px;padding:8px 10px;border:1.5px dashed var(--c-border);border-radius:10px;font-size:14px;cursor:pointer}
+.chk-pick input{width:22px;height:22px;flex-shrink:0}
+.chk-pick.on{border-style:solid;border-color:var(--c-blue);background:rgba(74,158,255,.1)}
+.chk-restok{width:100%;min-height:52px;margin:4px 0 14px;font-size:16px;font-weight:700}
 .chk-keep{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--c-muted);margin:-2px 0 12px}
 .chk-keep input{width:20px;height:20px}
 .chk-cu-del{background:none;border:1px solid var(--c-border2);color:var(--c-muted);border-radius:4px;font:inherit;font-size:11px;padding:2px 7px;margin-left:6px;cursor:pointer;white-space:nowrap}
@@ -2493,7 +2500,7 @@ b,strong{font-weight:700}
       중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구<br>
       <b style="color:var(--c-text);">대구지방고용노동청 건설산재예방감독과</b> 제작·배포
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261214_32</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261214_33</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
     </div>
@@ -8240,6 +8247,7 @@ function renderCheckScreen() {
   const site = DB.sites.find(x => x.id === curSiteId) || {};
   const isAdd = !!(curCheck && curCheck.kind === 'add');
   const addEdit = isAdd && !curCheckReadonly;
+  if (!curCheck || chkSelFor !== curCheck.id || isAdd || curCheckReadonly) { chkSelMode = false; chkSel = new Set(); chkSelFor = curCheck && curCheck.id; }
   document.getElementById('scCheckTitle').textContent = isAdd ? '➕ 추가 점검' : '✅ 오늘 점검';
   document.getElementById('chkSetTitle').textContent = isAdd ? '문제가 생긴 작업을 고르십시오' : '오늘 하는 작업을 고르십시오';
   document.getElementById('chkModeWrap').innerHTML = curCheckReadonly ? '' :
@@ -8294,6 +8302,14 @@ function renderCheckScreen() {
   const savedAt = curCheck.savedAt ? new Date(curCheck.savedAt) : null;
   const timeTxt = savedAt ? ` · 마지막 저장 ${String(savedAt.getHours()).padStart(2,'0')}:${String(savedAt.getMinutes()).padStart(2,'0')}` : '';
   const head = `<div class="label-sm" style="margin-bottom:10px;">${escapeHtml(chkSetById(curCheck.setId).name)} — ${isAdd ? `${curCheck.time || ''} 추가 점검 · 불량 ${done}건` : `${done}/${totalN}개 확인`}${timeTxt}${chkSetById(curCheck.setId).law ? `<div style="margin-top:4px;font-weight:400;opacity:.85;">근거: ${escapeHtml(chkSetById(curCheck.setId).law)}</div>` : ''}</div>${ro ? '' : (isAdd ? `<div style="font-size:14px;line-height:1.5;margin:-2px 0 12px;color:var(--c-muted);"><b style="color:var(--c-text);">문제가 생긴 항목만 ×</b>를 누르십시오. 나머지는 그대로 두면 됩니다.</div>` : `<div style="font-size:14px;line-height:1.5;margin:-2px 0 12px;color:var(--c-muted);">현장을 한 바퀴 돌며 <b style="color:var(--c-text);">모두 확인했으면 ○</b>, <b style="color:var(--c-text);">한 곳이라도 문제면 ×</b>를 누르십시오.</div>`)}`;
+  const unN = chkUnchecked().length;
+  const canBulk = !ro && !isAdd && unN > 0;
+  const selBar = !canBulk && !chkSelMode ? '' : (chkSelMode
+    ? `<div class="chk-selbar"><div class="sb-info"><b>양호인 항목을 눌러 고르십시오</b> (선택 ${chkSel.size}개)</div>
+        <button class="btn btn-outline btn-sm" onclick="chkSelAll()">${chkSel.size >= unN && unN ? '선택 해제' : '전체 선택'}</button>
+        <button class="btn btn-primary btn-sm" style="flex:1;" ${chkSel.size ? '' : 'disabled'} onclick="chkSelApply()">○ 선택한 ${chkSel.size}개 양호</button>
+        <button class="btn btn-outline btn-sm" onclick="chkSelToggleMode()">닫기</button></div>`
+    : `<button class="btn btn-outline btn-sm" style="width:100%;min-height:46px;margin:0 0 12px;font-size:15px;" onclick="chkSelToggleMode()">☑ 여러 개 한 번에 양호 표시</button>`);
   const itemsHtml = curCheck.items.filter(it => !(isAdd && ro && !it.result)).map(it => {
     const cls = it.result === 'ng' ? 'ng' : it.result === 'ok' ? 'ok' : '';
     const photoBtn = it.photo
@@ -8326,7 +8342,8 @@ function renderCheckScreen() {
       more = `<div style="display:flex;gap:8px;margin-top:10px;"><button class="btn btn-outline btn-sm" style="flex:1;min-height:46px;font-size:15px;" onclick="chkAddSpot('${it.key}')">+ 불량 한 곳 더</button>` +
         (it.extra ? `<button class="btn btn-outline btn-sm" style="min-height:46px;font-size:15px;" onclick="chkRemoveSpot('${it.key}')">🗑 이 줄 지우기</button>` : '') + `</div>`;
     }
-    return `<div class="chk-item ${cls}" ${it.extra ? 'style="margin-left:14px;"' : ''}><div class="chk-label">${it.extra ? '↳ (같은 항목, 다른 위치) ' : ''}${escapeHtml(it.label)}${(!ro && it.custom && String(it.key).startsWith('cu') && !it.result) ? ` <button type="button" class="chk-cu-del" onclick="removeSiteCustomCheck('${String(it.key).slice(2)}')">앞으로 빼기</button>` : ''}</div>${btns}${extra}${more}</div>`;
+    const pick = (chkSelMode && !it.result && !it.extra) ? `<div class="chk-pick ${chkSel.has(it.key) ? 'on' : ''}" onclick="chkSelPick('${it.key}')"><input type="checkbox" ${chkSel.has(it.key) ? 'checked' : ''} tabindex="-1" style="pointer-events:none;"> 이 항목 선택</div>` : '';
+    return `<div class="chk-item ${cls}" ${it.extra ? 'style="margin-left:14px;"' : ''}>${pick}<div class="chk-label">${it.extra ? '↳ (같은 항목, 다른 위치) ' : ''}${escapeHtml(it.label)}${(!ro && it.custom && String(it.key).startsWith('cu') && !it.result) ? ` <button type="button" class="chk-cu-del" onclick="removeSiteCustomCheck('${String(it.key).slice(2)}')">앞으로 빼기</button>` : ''}</div>${btns}${extra}${more}</div>`;
   }).join('');
   const addBox = ro ? '' : `<div class="chk-extra" style="margin-bottom:10px;display:flex;gap:8px;">
       <input type="text" id="chkCustomInput" placeholder="이 현장만의 점검 항목 직접 추가">
@@ -8335,7 +8352,8 @@ function renderCheckScreen() {
     <label class="chk-keep"><input type="checkbox" id="chkCustomKeep" checked> 다음 점검부터 계속 포함</label>`;
   const wxTxt = wxRecText(curCheck, !ro);
   document.getElementById('chkWxWrap').innerHTML = wxTxt ? `<div class="chk-wx-line">🌡 ${escapeHtml(wxTxt).replace(/(\d+(?:\.\d+)?[℃%])/g, '<b>$1</b>')}</div>` : '';
-  document.getElementById('chkItemsWrap').innerHTML = head + itemsHtml + addBox;
+  const restBtn = (canBulk && !chkSelMode) ? `<button class="btn btn-outline chk-restok" onclick="chkRestOk()">○ 나머지 ${unN}개 모두 양호</button>` : '';
+  document.getElementById('chkItemsWrap').innerHTML = head + selBar + itemsHtml + restBtn + addBox;
 
   // 4) 오늘 발견된 불량 → 근로자공유(TBM)로 연결
   const ngItems = curCheck.items.filter(i => i.result === 'ng');
@@ -8381,6 +8399,7 @@ function renderCheckScreen() {
 
 function setCheckResult(key, res) {
   if (curCheckReadonly || !curCheck) return;
+  chkSel.delete(key);
   const it = curCheck.items.find(i => i.key === key);
   if (!it) return;
   it.result = (it.result === res) ? null : res;
@@ -8388,6 +8407,36 @@ function setCheckResult(key, res) {
   if (it.extra && it.result !== 'ng') curCheck.items = curCheck.items.filter(i => i.key !== key);
   chkPersist(curCheck);
   renderCheckScreen();
+}
+/* 여러 항목 한 번에 양호 처리 (선택 모드 / 나머지 모두 양호) — 점검자가 직접 눌러야만 양호가 됨 */
+let chkSelMode = false, chkSel = new Set(), chkSelFor = null;
+function chkUnchecked() { return (curCheck ? curCheck.items : []).filter(i => !i.result && !i.extra); }
+function chkSelToggleMode() {
+  chkSelMode = !chkSelMode; chkSel = new Set(); chkSelFor = curCheck && curCheck.id;
+  renderCheckScreen();
+}
+function chkSelPick(key) {
+  if (chkSel.has(key)) chkSel.delete(key); else chkSel.add(key);
+  renderCheckScreen();
+}
+function chkSelAll() {
+  const un = chkUnchecked();
+  if (chkSel.size >= un.length) chkSel = new Set(); else chkSel = new Set(un.map(i => i.key));
+  renderCheckScreen();
+}
+function chkApplyOk(keys) {
+  if (curCheckReadonly || !curCheck || !keys.length) return;
+  curCheck.items.forEach(i => { if (keys.includes(i.key) && !i.result) i.result = 'ok'; });
+  chkSelMode = false; chkSel = new Set();
+  chkPersist(curCheck);
+  toast('✅ ' + keys.length + '개를 양호로 표시했습니다');
+  renderCheckScreen();
+}
+function chkSelApply() { chkApplyOk([...chkSel]); }
+function chkRestOk() {
+  const un = chkUnchecked();
+  if (!un.length) return;
+  showConfirm('나머지 모두 양호', '아직 확인하지 않은 ' + un.length + '개 항목을 모두 양호로 처리합니다. 현장을 직접 확인하신 경우에만 누르십시오. (이미 ×로 표시한 항목은 그대로 둡니다)', '모두 양호로 처리', () => chkApplyOk(un.map(i => i.key)), 'btn-primary');
 }
 function chkSetMemo(key, v) {
   if (curCheckReadonly || !curCheck) return;
