@@ -2015,6 +2015,10 @@ b,strong{font-weight:700}
         <label id="workNameLabel">작업·공정명 *</label>
         <input type="text" id="rInpWork" placeholder="예: 철근 배근, 거푸집 조립, 비계 설치">
       </div>
+      <div class="field" id="locationField">
+        <label id="locationLabel">평가 장소 / 구역</label>
+        <input type="text" id="rInpLocation" placeholder="예: B동 3층 외벽">
+      </div>
       <div class="field" id="evalKindField" style="display:none;">
         <label>평가 종류 *</label>
         <select id="rInpEvalKind" onchange="evalKindExtraRender()">
@@ -2029,10 +2033,6 @@ b,strong{font-weight:700}
           <li><b>수시평가</b> · 설비·작업방법 변경 등 새로운 위험이 생길 때, 관련 작업을 시작하기 전까지 실시합니다. 중대재해가 발생하면 그 원인 요인을 수시평가하고, 현장 전체 평가가 아직 맞는지도 근로자와 다시 확인해야 합니다(지침 제15조③).</li>
           <li><b>상시평가</b> · 최초평가 후 매월 1회 이상 근로자가 참여해 평가하는 방식입니다. 이렇게 하면 <b>정기평가를 한 것으로 봅니다</b>. (매주 논의·공유, 매 작업일 작업 전 안전점검회의도 함께 해야 합니다.) 새로운 위험이 생기면 수시평가는 따로 해야 합니다.</li>
         </ul></details>
-      </div>
-      <div class="field" id="locationField">
-        <label id="locationLabel">평가 장소 / 구역</label>
-        <input type="text" id="rInpLocation" placeholder="예: B동 3층 외벽">
       </div>
       <div class="field" id="evaluatorField">
         <label id="evaluatorLabel">평가 실시자 (현장소장)</label>
@@ -2562,7 +2562,7 @@ b,strong{font-weight:700}
       중소규모 건설현장 근로자 안전을 위한 무료 안전관리 도구<br>
       <b style="color:var(--c-text);">대구지방고용노동청 건설산재예방감독과</b> 제작·배포
     </div>
-    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261217_50</div>
+    <div id="appBuildLabel" style="font-size:12px;color:var(--c-muted);text-align:center;margin-top:8px;letter-spacing:.3px;user-select:all;">build · 20261217_51</div>
     <div class="btn-row">
       <button class="btn btn-primary" onclick="saveSettings()">저장</button>
     </div>
